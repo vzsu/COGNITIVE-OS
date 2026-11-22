@@ -1,103 +1,191 @@
-import Image from "next/image";
+'use client';
+import Link from 'next/link';
+import { useLiveQuery } from 'dexie-react-hooks';
+import { useState } from 'react';
+import { Alert } from '@/components/ui/alert';
+import { Badge } from '@/components/ui/badge';
+import { Button } from '@/components/ui/button';
+import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
+import { Input } from '@/components/ui/input';
+import { Progress } from '@/components/ui/progress';
+import { ToggleGroup } from '@/components/ui/toggle-group';
+import { calibrationReport } from '@/lib/engine/calibration';
+import { bankHealth, eligible } from '@/lib/engine/exposure';
+import { dueForResolution } from '@/lib/engine/rep';
+import { blockWeek, dayBlocks, dayType, drillSize, isDeload, OVERRUN_MS } from '@/lib/engine/schedule';
+import { dayKey } from '@/lib/engine/streak';
+import type { Outcome } from '@/lib/engine/types';
+import { useNow, useReps, useSettingsOrDefault, useStreak } from '@/lib/hooks/data';
+import { getDB } from '@/lib/store/db';
+import { reps as repRepo, sessions } from '@/lib/store/repos';
+
+const DAY_LABEL = { A: 'Day A · intake', B: 'Day B · application', regression: 'Regression day' } as const;
 
 export default function Home() {
-  return (
-    <div className="font-sans grid grid-rows-[20px_1fr_20px] items-center justify-items-center min-h-screen p-8 pb-20 gap-16 sm:p-20">
-      <main className="flex flex-col gap-[32px] row-start-2 items-center sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={180}
-          height={38}
-          priority
-        />
-        <ol className="font-mono list-inside list-decimal text-sm/6 text-center sm:text-left">
-          <li className="mb-2 tracking-[-.01em]">
-            Get started by editing{" "}
-            <code className="bg-black/[.05] dark:bg-white/[.06] font-mono font-semibold px-1 py-0.5 rounded">
-              app/page.tsx
-            </code>
-            .
-          </li>
-          <li className="tracking-[-.01em]">
-            Save and see your changes instantly.
-          </li>
-        </ol>
+  const now = useNow();
+  const reps = useReps();
+  const settings = useSettingsOrDefault();
+  const streak = useStreak(now);
+  const today = useLiveQuery(() => sessions.today(now), [dayKey(now)]);
+  const pool = useLiveQuery(async () => {
+    const db = getDB();
+    const [items, states, learners] = await Promise.all([db.items.toArray(), db.itemState.toArray(), db.learnerState.toArray()]);
+    const unlocked = new Set(settings.unlockedSubjects);
+    return eligible({
+      items: items.filter((i) => unlocked.has(i.subject)),
+      state: new Map(states.map((s) => [s.itemId, s])),
+      theta: Object.fromEntries(learners.map((l) => [l.subject, l.theta])),
+      learnerN: Object.fromEntries(learners.map((l) => [l.subject, l.n])),
+      now,
+      cooldownDays: settings.cooldownDays,
+    }).pool.length;
+  }, [settings.unlockedSubjects.join(), settings.cooldownDays, dayKey(now)]);
 
-        <div className="flex gap-4 items-center flex-col sm:flex-row">
-          <a
-            className="rounded-full border border-solid border-transparent transition-colors flex items-center justify-center bg-foreground text-background gap-2 hover:bg-[#383838] dark:hover:bg-[#ccc] font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 sm:w-auto"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={20}
-              height={20}
-            />
-            Deploy now
-          </a>
-          <a
-            className="rounded-full border border-solid border-black/[.08] dark:border-white/[.145] transition-colors flex items-center justify-center hover:bg-[#f2f2f2] dark:hover:bg-[#1a1a1a] hover:border-transparent font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 w-full sm:w-auto md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Read our docs
-          </a>
-        </div>
-      </main>
-      <footer className="row-start-3 flex gap-[24px] flex-wrap items-center justify-center">
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/file.svg"
-            alt="File icon"
-            width={16}
-            height={16}
-          />
-          Learn
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/window.svg"
-            alt="Window icon"
-            width={16}
-            height={16}
-          />
-          Examples
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/globe.svg"
-            alt="Globe icon"
-            width={16}
-            height={16}
-          />
-          Go to nextjs.org →
-        </a>
-      </footer>
+  const type = dayType(now);
+  const week = settings.blockStart ? blockWeek(settings.blockStart, now) : 1;
+  const size = drillSize(week, type);
+  const due = reps ? dueForResolution(reps, now) : [];
+  const report = reps ? calibrationReport(reps) : null;
+  const health = pool == null ? null : bankHealth(pool, size);
+
+  const repToday = reps?.some((r) => dayKey(r.date) === dayKey(now)) ?? false;
+  const done = new Set<string>([
+    ...(today?.blocks.map((b) => b.name) ?? []),
+    ...(repToday ? ['Daily Rep'] : []),
+    ...(today?.itemsServed.length ? ['Adaptive drill', 'Regression drill'] : []),
+    ...(today?.shutdownNote ? ['Shutdown'] : []),
+    ...(due.length === 0 && repToday ? ['Resolve + log'] : []),
+  ]);
+  const blocks = dayBlocks(type);
+  const doneCount = blocks.filter((b) => done.has(b.name)).length;
+  const overran = today && !today.shutdownNote && now - today.date > OVERRUN_MS;
+  const exportStale = settings.lastExportAt == null ? (reps?.length ?? 0) >= 10 : now - settings.lastExportAt > 30 * 864e5;
+
+  return (
+    <div className="space-y-4">
+      <header className="flex items-baseline justify-between">
+        <h1 className="text-lg font-semibold tracking-tight">MINDOS</h1>
+        <span className="text-xs text-muted-foreground">
+          {new Date(now).toLocaleDateString(undefined, { weekday: 'short', day: 'numeric', month: 'short' })}
+        </span>
+      </header>
+
+      {due.length > 0 && <ResolutionQueue due={due} />}
+
+      <Card>
+        <CardHeader>
+          <div className="flex items-center justify-between">
+            <CardTitle>{DAY_LABEL[type]}</CardTitle>
+            <span className="text-xs text-muted-foreground">
+              Block week {week}
+              {isDeload(week) && ' · deload'}
+            </span>
+          </div>
+        </CardHeader>
+        <CardContent className="space-y-3">
+          <Progress value={(100 * doneCount) / blocks.length} label="Today's blocks done" />
+          <ul className="divide-y divide-border">
+            {blocks.map((b) => (
+              <li key={b.name}>
+                <Link href={b.href} className="flex min-h-12 items-center justify-between text-sm">
+                  <span className={done.has(b.name) ? 'text-muted-foreground line-through' : ''}>{b.name}</span>
+                  <span className="text-xs text-muted-foreground">
+                    {b.name.includes('drill') ? `${size} items · ` : ''}
+                    {b.minutes} min
+                  </span>
+                </Link>
+              </li>
+            ))}
+          </ul>
+          {type === 'B' && new Date(now).getDay() === 6 && (
+            <p className="text-xs text-muted-foreground">Saturday: weekly long rep — one problem, no phone, pen and paper.</p>
+          )}
+        </CardContent>
+      </Card>
+
+      {overran && <Alert>Over 45. Stop here, it still counts.</Alert>}
+      {health && health.level !== 'ok' && <Alert>{health.msg}</Alert>}
+      {report?.banners.map((b) => <Alert key={b}>{b}</Alert>)}
+      {exportStale && (
+        <Alert>
+          No export in the last month. There is no server — <Link href="/settings" className="underline">export a backup</Link>.
+        </Alert>
+      )}
+
+      <Shutdown key={today?.id ?? 'none'} initial={today?.shutdownNote ?? ''} dayType={type} />
+
+      {streak && (
+        <footer className="pt-2 text-center text-xs text-muted-foreground">
+          Streak {streak.current} · longest {streak.longest}
+          <br />
+          Never miss twice.
+        </footer>
+      )}
     </div>
+  );
+}
+
+function ResolutionQueue({ due }: { due: { id: string; who: string; inference: string; confidence: number }[] }) {
+  return (
+    <Card className="border-l-2 border-l-amber-500/60">
+      <CardHeader className="pb-2">
+        <CardTitle>Due to resolve · {due.length}</CardTitle>
+      </CardHeader>
+      <CardContent className="space-y-4">
+        {due.map((r) => (
+          <div key={r.id} className="space-y-2">
+            <p className="text-sm leading-snug">
+              <span className="text-muted-foreground">{r.who}</span> — {r.inference}
+              <Badge className="ml-2">{r.confidence}%</Badge>
+            </p>
+            <ToggleGroup<Outcome>
+              label={`Resolve: ${r.inference}`}
+              value={null}
+              onChange={(v) => repRepo.resolve(r.id, v)}
+              options={[
+                { value: 'right', label: 'Right' },
+                { value: 'wrong', label: 'Wrong' },
+                { value: 'cant_tell', label: "Can't tell" },
+              ]}
+            />
+          </div>
+        ))}
+      </CardContent>
+    </Card>
+  );
+}
+
+function Shutdown({ initial, dayType: dt }: { initial: string; dayType: 'A' | 'B' | 'regression' }) {
+  const [note, setNote] = useState(initial);
+  const [saved, setSaved] = useState(!!initial);
+  return (
+    <Card>
+      <CardHeader>
+        <CardTitle>Shutdown</CardTitle>
+      </CardHeader>
+      <CardContent>
+        <form
+          className="flex gap-2"
+          onSubmit={async (e) => {
+            e.preventDefault();
+            await sessions.upsertToday((s) => ({ ...s, shutdownNote: note.trim() }), dt);
+            setSaved(true);
+          }}
+        >
+          <Input
+            aria-label="What surprised you today?"
+            placeholder="What surprised you today?"
+            value={note}
+            onChange={(e) => {
+              setNote(e.target.value);
+              setSaved(false);
+            }}
+          />
+          <Button type="submit" variant="outline" disabled={!note.trim() || saved}>
+            {saved ? 'Saved' : 'Save'}
+          </Button>
+        </form>
+      </CardContent>
+    </Card>
   );
 }

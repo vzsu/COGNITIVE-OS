@@ -31,36 +31,35 @@ export interface Decomposition {
 }
 
 /**
- * Murphy's partition, binned on each distinct stated probability. Confidence is an
- * integer 50–99, so every forecast in a bin is identical and BS = REL − RES + UNC exactly.
+ * Murphy's partition, binned on the five display bands (50–59 … 90–99), using each bin's mean
+ * stated probability. Binning on every distinct value would leave one forecast per bin with
+ * sparse data, making reliability ≡ Brier and resolution ≡ uncertainty — technically exact and
+ * useless. With bands, BS = REL − RES + UNC + WBV − WBC, where the two within-bin terms are
+ * small when bands are narrow (Stephenson, Coelho & Jolliffe, Weather and Forecasting
+ * 23(4):752–757, 2008). `residual` reports that gap so nothing is hidden.
  */
-export function decompose(fs: Forecast[]): Decomposition | null {
+export function decompose(fs: Forecast[]): (Decomposition & { residual: number }) | null {
   const n = fs.length;
   if (n === 0) return null;
   const baseRate = fs.reduce((s, f) => s + f.o, 0) / n;
-  const bins = new Map<number, { n: number; hits: number }>();
-  for (const f of fs) {
-    const key = Math.round(f.p * 100);
-    const b = bins.get(key) ?? { n: 0, hits: 0 };
-    b.n++;
-    b.hits += f.o;
-    bins.set(key, b);
-  }
   let rel = 0;
   let res = 0;
-  for (const [key, b] of bins) {
-    const p = key / 100;
-    const obar = b.hits / b.n;
-    rel += b.n * (p - obar) ** 2;
-    res += b.n * (obar - baseRate) ** 2;
+  for (const [lo, hi] of BAND_EDGES) {
+    const bin = fs.filter((f) => {
+      const c = Math.round(f.p * 100);
+      return c >= lo && c <= hi;
+    });
+    if (bin.length === 0) continue;
+    const fbar = bin.reduce((s, f) => s + f.p, 0) / bin.length;
+    const obar = bin.reduce((s, f) => s + f.o, 0) / bin.length;
+    rel += bin.length * (fbar - obar) ** 2;
+    res += bin.length * (obar - baseRate) ** 2;
   }
-  return {
-    brier: brier(fs)!,
-    reliability: rel / n,
-    resolution: res / n,
-    uncertainty: baseRate * (1 - baseRate),
-    baseRate,
-  };
+  const bs = brier(fs)!;
+  const reliability = rel / n;
+  const resolution = res / n;
+  const uncertainty = baseRate * (1 - baseRate);
+  return { brier: bs, reliability, resolution, uncertainty, baseRate, residual: bs - (reliability - resolution + uncertainty) };
 }
 
 export interface BandRow {

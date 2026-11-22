@@ -1,26 +1,61 @@
 @import "tailwindcss";
 
+/* Dark by default (works in low light, cheaper on OLED). Light is opt-in from Settings. */
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #0b0b0c;
+  --foreground: #ececec;
+  --card: #141416;
+  --card-foreground: #ececec;
+  --muted: #232326;
+  --muted-foreground: #9a9aa0;
+  --border: #2a2a2e;
+  --primary: #ececec;
+  --primary-foreground: #0b0b0c;
+  --ring: #7dd3fc;
+  --chart-1: #34d399; /* actual */
+  --chart-2: #7dd3fc; /* stated */
+  color-scheme: dark;
+}
+:root[data-theme="light"] {
+  --background: #fafafa;
+  --foreground: #18181b;
+  --card: #ffffff;
+  --card-foreground: #18181b;
+  --muted: #f0f0f2;
+  --muted-foreground: #5f5f66;
+  --border: #e2e2e6;
+  --primary: #18181b;
+  --primary-foreground: #fafafa;
+  --ring: #0284c7;
+  --chart-1: #059669;
+  --chart-2: #0284c7;
+  color-scheme: light;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-border: var(--border);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-ring: var(--ring);
+  --font-sans: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, monospace;
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-sans);
+  -webkit-tap-highlight-color: transparent;
 }
+
+/* Light theme: tinted text tokens need more contrast than on dark. */
+:root[data-theme="light"] .text-emerald-400 { color: #047857; }
+:root[data-theme="light"] .text-sky-300 { color: #0369a1; }
+:root[data-theme="light"] .text-amber-300,
+:root[data-theme="light"] .text-amber-400 { color: #b45309; }

@@ -23,17 +23,25 @@ describe('brier', () => {
 });
 
 describe('Murphy decomposition', () => {
-  test('BS = reliability − resolution + uncertainty, exactly', () => {
+  test('exact when every forecast in a band is identical', () => {
     const fs = [f(0.6, 1), f(0.6, 0), f(0.6, 1), f(0.9, 1), f(0.9, 1), f(0.9, 0), f(0.7, 0), f(0.7, 1)];
     const d = decompose(fs)!;
     expect(d.reliability - d.resolution + d.uncertainty).toBeCloseTo(d.brier, 12);
+    expect(d.residual).toBeCloseTo(0, 12);
   });
   test('hand-worked values', () => {
-    // bin 0.6: n=2, obar=0.5 ; bin 0.9: n=2, obar=1 ; base rate 0.75
+    // band 60s: n=2, obar=0.5 ; band 90s: n=2, obar=1 ; base rate 0.75
     const d = decompose([f(0.6, 1), f(0.6, 0), f(0.9, 1), f(0.9, 1)])!;
     expect(d.uncertainty).toBeCloseTo(0.1875, 10);
     expect(d.reliability).toBeCloseTo((2 * 0.01 + 2 * 0.01) / 4, 10); // 0.01
     expect(d.resolution).toBeCloseTo((2 * 0.0625 + 2 * 0.0625) / 4, 10); // 0.0625
+  });
+  test('sparse distinct confidences do NOT collapse into reliability = Brier', () => {
+    const confs = [85, 88, 82, 86, 84, 87, 81, 89, 65, 62, 72, 55, 92, 95];
+    const fs = confs.map((c, i) => f(c / 100, (i % 3 ? 1 : 0) as 0 | 1));
+    const d = decompose(fs)!;
+    expect(d.reliability).toBeLessThan(d.brier - 0.05);
+    expect(Math.abs(d.residual)).toBeLessThan(0.01);
   });
   test('hedging everything to 60% gives near-zero resolution', () => {
     const fs = Array.from({ length: 20 }, (_, i) => f(0.6, (i % 5 < 3 ? 1 : 0) as 0 | 1));

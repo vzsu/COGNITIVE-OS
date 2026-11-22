@@ -99,9 +99,9 @@ export function loadContent(dir = CONTENT_DIR): { bundle: ContentBundle; issues:
 
   const subjRoot = path.join(dir, 'subjects');
   for (const subject of readdirSync(subjRoot).sort()) {
-    for (const module of readdirSync(path.join(subjRoot, subject)).sort()) {
-      const mdir = path.join(subjRoot, subject, module);
-      const where = `${subject}/${module}`;
+    for (const mod_ of readdirSync(path.join(subjRoot, subject)).sort()) {
+      const mdir = path.join(subjRoot, subject, mod_);
+      const where = `${subject}/${mod_}`;
       const metaPath = path.join(mdir, 'module.yaml');
       if (!existsSync(metaPath)) {
         err(where, 'module.yaml missing');
@@ -109,9 +109,9 @@ export function loadContent(dir = CONTENT_DIR): { bundle: ContentBundle; issues:
       }
       const meta = parse(readFileSync(metaPath, 'utf8')) ?? {};
       const mod: ModuleMeta = {
-        id: `${subject}-${module}`,
+        id: `${subject}-${mod_}`,
         subject,
-        module,
+        module: mod_,
         title: squash(meta.title),
         objective: squash(meta.objective),
         status: meta.status === 'live' ? 'live' : 'draft',
@@ -124,7 +124,7 @@ export function loadContent(dir = CONTENT_DIR): { bundle: ContentBundle; issues:
         const card: ConceptCard = {
           id: String(data.id ?? ''),
           subject,
-          module,
+          module: mod_,
           title: squash(data.title),
           mechanism: squash(body),
           source: {
@@ -157,7 +157,7 @@ export function loadContent(dir = CONTENT_DIR): { bundle: ContentBundle; issues:
           const item: Item = {
             id: String(r.id ?? ''),
             subject,
-            module,
+            module: mod_,
             conceptCard: String(r.conceptCard ?? ''),
             band: String(r.band ?? '') as Band,
             seedB: Number(r.difficulty_b),
@@ -185,7 +185,7 @@ export function loadContent(dir = CONTENT_DIR): { bundle: ContentBundle; issues:
           const c: CaseStudy = {
             id: String(r.id ?? ''),
             subject,
-            module: String(r.module ?? module),
+            module: String(r.module ?? mod_),
             level: Number(r.level) as CaseStudy['level'],
             title: squash(r.title),
             situation: squash(r.situation),
