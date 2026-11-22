@@ -1,0 +1,37 @@
+# Subject registry. `block` = the 8-week block where it becomes primary.
+- id: S1
+  title: Observation & inference
+  grade: B
+  block: 1
+- id: S2
+  title: Memory palace
+  grade: A
+  block: 2
+- id: S3
+  title: Calibration & forecasting
+  grade: A
+  block: 1   # secondary in block 1, primary in block 3
+- id: S4
+  title: Structured analysis (ACH)
+  grade: C
+  block: 4
+- id: S5
+  title: Reading people & rooms
+  grade: B/D
+  block: 5
+- id: S6
+  title: Questions, silence, elicitation defence
+  grade: C
+  block: 5
+- id: S7
+  title: Leadership & command
+  grade: A/C
+  block: 6
+- id: S8
+  title: Incentives & self-interest
+  grade: B
+  block: 4
+- id: S9
+  title: Non-reaction under pressure
+  grade: A/C
+  block: 6

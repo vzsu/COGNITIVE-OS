@@ -46,6 +46,10 @@ export interface RubricDimension {
   two: string;
 }
 
+/** What the write phase may see. The key (analysis, rubric, emotional read) is a separate file. */
+export type CasePrompt = Pick<CaseStudy, 'id' | 'subject' | 'module' | 'level' | 'title' | 'situation' | 'dialogue' | 'wrongLog' | 'needsReview'>;
+export type CaseKey = Pick<CaseStudy, 'id' | 'betterObservations' | 'analysis' | 'betterMove' | 'emotionalRead' | 'rubric'>;
+
 export interface CaseStudy {
   id: string;
   subject: string;

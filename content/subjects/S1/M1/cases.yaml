@@ -1,0 +1,122 @@
+# S1 worked cases. Both come from the S1 syllabus. needs_review stays true until you have read
+# Part 7 (the emotional read) yourself — generated or copied cases do not skip the human pass.
+
+- id: S1-CASE-A
+  module: M1
+  level: 1
+  title: The Durg roofing contractor who "wasn't interested"
+  needs_review: true
+  situation: >
+    You cold-call a roofing contractor in Durg about the OSF voice agent. You get 6 minutes. He asks
+    two questions about price — once at minute 2, again at minute 5. There is vehicle noise behind
+    him and a second voice calling a name. He closes the call himself.
+  dialogue: >
+    "Haan haan, theek hai bhai, main dekh ke batata hoon. Abhi thoda site pe hoon."
+  wrong_log: >
+    obs: "interested nahi tha, jaldi mein tha, brush off kiya" — you deprioritise him.
+  better_observations:
+    - He asked the monthly price twice — once at minute 2, again at minute 5.
+    - "Background: vehicle noise and a second voice calling a name."
+    - He said "main dekh ke batata hoon" and did not ask for a follow-up time.
+  analysis: >
+    S1-C1 (Heuer, Psychology of Intelligence Analysis, 1999, Ch. 2): "jaldi mein tha" compressed
+    away the most diagnostic fact in the call — he asked price twice. Repeated price questions are
+    the opposite of disinterest. State the inference properly: claim — he will not respond to a
+    follow-up this week; hetu — he gave no callback window; udaharana — prospects who name no window
+    don't call back. Is that rule true? Check your own outreach ledger: how many who said "dekh ke
+    batata hoon" eventually converted? You stored your conclusion and deleted the evidence that
+    contradicted it.
+  better_move: >
+    Log the three observations. Call back next morning before site hours with the price written
+    out: "Bhai kal aapne monthly do baar poocha tha — ek line mein bhej doon WhatsApp pe, aap site
+    se free hoke dekh lena?"
+  emotional_read:
+    feeling: >
+      Not dismissal — the discomfort of being pitched on site, in front of his own crew, about
+      something he didn't want to look uncertain about in public.
+    protecting: >
+      His status in front of his labour. Being seen to hesitate on a purchase in front of the men
+      he directs.
+    cost: >
+      He went to the bottom of your list. The one prospect who asked about money twice got less
+      follow-up than three who asked zero times.
+  rubric:
+    - name: Observations
+      zero: Adjectives or motives logged as observations
+      one: Some events, mixed with judgement words
+      two: Three events a second observer would record identically
+    - name: Diagnostic fact
+      zero: Repeated price question not noticed
+      one: Noticed but not weighted
+      two: Named as the most diagnostic fact and used against the first read
+    - name: Inference
+      zero: No testable claim
+      one: Claim stated without its hidden general rule
+      two: Claim + hetu + udaharana, with a way to check the rule
+    - name: Next move
+      zero: Drop him or chase him generically
+      one: Follow up without using what he asked
+      two: Concrete follow-up built on the price question and his site constraint
+    - name: Emotional read
+      zero: Generic emotion label
+      one: Feeling named, but not what he was protecting
+      two: Feeling, what he was protecting, and the concrete cost of the misread
+
+- id: S1-CASE-B
+  module: M1
+  level: 3
+  title: Your father and the Balod plot
+  needs_review: true
+  situation: >
+    At home in Balod you bring up the station-side plot with your father. Within a minute he changes
+    the subject. You try again later the same evening; he changes it again. The only question he
+    asks in the whole conversation is who else knows about it.
+  dialogue: >
+    "Achha... yeh baat aur kisko pata hai?"
+  wrong_log: >
+    obs: "interested nahi, topic avoid kar rahe the"
+  better_observations:
+    - Both times he changed the subject, it was immediately after you mentioned a rupee figure.
+    - He did not change the subject when you described the location.
+    - He asked one question — who else knows about this.
+  analysis: >
+    S1-C1 (Heuer, 1999, Ch. 2): "avoiding the topic" is one compressed judgement covering two
+    different behaviours — avoiding money talk and avoiding the plot. They have opposite
+    implications for what you do next. Stated properly: claim — his hesitation is about who's
+    involved, not about the plot; hetu — the only question he asked was about other people;
+    check-by — next time, mention the plot with no figure and see if the subject change repeats.
+  better_move: >
+    Next conversation, lead with location and family, no number: "Papa, station wala plot — abhi
+    sirf aapko bataya hai, kisi aur ko nahi. Pehle aap dekh lo jagah." Bring the figure only after
+    he asks for it.
+  emotional_read:
+    feeling: >
+      Not disinterest — wariness about exposure: what happens if relatives hear his 20-year-old son
+      is buying land.
+    protecting: >
+      The family's position in the extended family, and his own standing as the one who decides
+      these things.
+    cost: >
+      You dropped the subject for three weeks, and when you raised it again you led with the number,
+      which triggered the same reaction.
+  rubric:
+    - name: Observations
+      zero: Motive words ("avoid", "interested") logged as data
+      one: Subject changes noted but not what preceded them
+      two: Each subject change tied to the exact trigger before it
+    - name: Splitting the judgement
+      zero: One read covers everything
+      one: Senses two behaviours but doesn't separate them
+      two: Money-avoidance and plot-avoidance separated, with opposite next moves
+    - name: Inference
+      zero: No testable claim
+      one: Claim without a check
+      two: Claim + hetu + a concrete check-by test
+    - name: Next move
+      zero: Drop it or push harder with the figure
+      one: Retry without changing what triggered him
+      two: Retry that removes the trigger and addresses who knows
+    - name: Emotional read
+      zero: Generic label
+      one: Feeling named, nothing on what he was protecting
+      two: Feeling, what he was protecting, concrete cost

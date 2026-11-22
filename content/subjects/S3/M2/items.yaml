@@ -1,0 +1,183 @@
+# S3 · M2 — Brier score. DRAFT: 8 of 30 items. Band mix check is a warning until status: live.
+
+- id: S3-M2-001
+  conceptCard: S3-C1
+  band: recognition
+  difficulty_b: -2.0
+  stem: What Brier score do you get by saying 50% to every prediction?
+  options:
+    - text: "0.25"
+      correct: true
+    - text: "0.50"
+      correct: false
+      misconception: Assumes the score equals the stated probability
+    - text: "0.00"
+      correct: false
+      misconception: Thinks never committing means never being wrong
+    - text: "1.00"
+      correct: false
+      misconception: Confuses maximal hedging with maximal error
+  explanation: >
+    (0.5 − 1)² and (0.5 − 0)² are both 0.25, so the mean is 0.25 whatever happens. Brier, Monthly
+    Weather Review 78(1):1–3 (1950).
+  tags: [brier, stated-probability]
+
+- id: S3-M2-002
+  conceptCard: S3-C1
+  band: recognition
+  difficulty_b: -2.0
+  stem: For the Brier score, is lower or higher better?
+  options:
+    - text: Lower — 0 is a perfect score
+      correct: true
+    - text: Higher — 1 is a perfect score
+      correct: false
+      misconception: Treats it like an accuracy percentage
+    - text: Closest to 0.5 is best
+      correct: false
+      misconception: Confuses the score with a stated probability
+    - text: Depends on the base rate
+      correct: false
+      misconception: Mixes up the score's direction with its achievable range
+  explanation: >
+    It is a mean squared error, so lower is better and 0 is perfect. Brier, Monthly Weather Review
+    78(1):1–3 (1950).
+  tags: [brier]
+
+- id: S3-M2-003
+  conceptCard: S3-C1
+  variantGroup: S3-M2-vg01
+  band: discrimination
+  difficulty_b: -1.0
+  stem: You said 90% and it didn't happen. What does that single rep add to your Brier sum?
+  options:
+    - text: "0.81"
+      correct: true
+    - text: "0.10"
+      correct: false
+      misconception: Uses the miss distance without squaring it
+    - text: "0.90"
+      correct: false
+      misconception: Adds the stated probability itself
+    - text: "0.01"
+      correct: false
+      misconception: Scores it as though it had happened
+  explanation: >
+    (0.9 − 0)² = 0.81. Confident misses are punished hard, which is the point. Brier, Monthly Weather
+    Review 78(1):1–3 (1950).
+  tags: [brier, arithmetic, stated-probability]
+
+- id: S3-M2-004
+  conceptCard: S3-C1
+  variantGroup: S3-M2-vg01
+  band: discrimination
+  difficulty_b: -1.0
+  stem: You said 60% and it happened. What does that rep add to your Brier sum?
+  options:
+    - text: "0.16"
+      correct: true
+    - text: "0.36"
+      correct: false
+      misconception: Squares the stated probability instead of the miss
+    - text: "0.40"
+      correct: false
+      misconception: Forgets to square the difference
+    - text: "0.00"
+      correct: false
+      misconception: Thinks any correct call scores perfectly
+  explanation: >
+    (0.6 − 1)² = 0.16. Being right at low confidence still costs something. Brier, Monthly Weather
+    Review 78(1):1–3 (1950).
+  tags: [brier, arithmetic, stated-probability]
+
+- id: S3-M2-005
+  conceptCard: S3-C1
+  band: application
+  difficulty_b: 0.0
+  stem: >
+    Rep A: 95% on "farmer will book", wrong. Rep B: 65% on the same, wrong. How much worse is A?
+  options:
+    - text: About 2.1× — 0.9025 vs 0.4225
+      correct: true
+    - text: About 1.5× — 0.95 vs 0.65
+      correct: false
+      misconception: Compares stated probabilities rather than squared errors
+    - text: The same — both were wrong
+      correct: false
+      misconception: Thinks Brier is a hit/miss count
+    - text: About 4× — it doubles then squares
+      correct: false
+      misconception: Squares the ratio instead of each error
+  explanation: >
+    0.95² = 0.9025, 0.65² = 0.4225; ratio ≈ 2.14. Brier, Monthly Weather Review 78(1):1–3 (1950).
+  tags: [brier, arithmetic, agri-spray, stated-probability]
+
+- id: S3-M2-006
+  conceptCard: S3-C1
+  band: application
+  difficulty_b: 0.0
+  stem: >
+    Your Brier over 40 Balod reps is 0.19, but you said 55–65% on nearly all of them. What should you
+    check next?
+  options:
+    - text: Resolution — maybe you just echo the base rate
+      correct: true
+    - text: Nothing — 0.19 already beats the 0.20 target
+      correct: false
+      misconception: Reads the headline number alone
+    - text: Reliability — whether your 60s really come true
+      correct: false
+      misconception: A real check, but hedging shows up first as low resolution
+    - text: Sample size — 40 reps is far too few to say
+      correct: false
+      misconception: Blames n when the forecast spread is the issue
+  explanation: >
+    Hedging everything scores well and says nothing; the decomposition exposes it. Brier (1950);
+    Murphy, Journal of Applied Meteorology 12(4):595–600 (1973).
+  tags: [brier, decomposition, stated-probability]
+
+- id: S3-M2-007
+  conceptCard: S3-C1
+  band: diagnosis
+  difficulty_b: 1.0
+  stem: >
+    Your low-stakes Brier is 0.12; high-stakes is 0.31. What does that pattern most likely mean?
+  options:
+    - text: Calibration is improving where it matters least
+      correct: true
+    - text: High-stakes events are simply harder to predict
+      correct: false
+      misconception: Plausible, but it excuses rather than diagnoses
+    - text: The overall average is fine, so just ignore it
+      correct: false
+      misconception: Lets a pooled number hide the split that matters
+    - text: You should log fewer high-stakes reps from now
+      correct: false
+      misconception: Optimises the score by avoiding the decisions it exists for
+  explanation: >
+    S3 mastery needs ≥15 resolved high-stakes reps for exactly this reason. Brier, Monthly Weather
+    Review 78(1):1–3 (1950); stakes split per the MINDOS scoring spec.
+  tags: [brier, stakes]
+
+- id: S3-M2-008
+  conceptCard: S3-C1
+  band: adversarial
+  difficulty_b: 2.0
+  stem: >
+    A friend in Raipur says "always say 50% and you can't lose." Why is that wrong for you?
+  options:
+    - text: Stuck at 0.25 with zero resolution
+      correct: true
+    - text: It scores worse than 0.25 on average
+      correct: false
+      misconception: Gets the arithmetic of the 50% strategy wrong
+    - text: It is fine if your base rate is near 50%
+      correct: false
+      misconception: Confuses matching the base rate with being useful
+    - text: The app forbids 50% as a confidence
+      correct: false
+      misconception: Treats an app rule as the reason, not the scoring logic
+  explanation: >
+    0.25 is the floor of saying nothing; the skill is resolution — forecasts that differ from the
+    base rate and track outcomes. Brier (1950); Murphy, J. Applied Meteorology 12(4):595–600 (1973).
+  tags: [brier, decomposition, stated-probability]

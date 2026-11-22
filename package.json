@@ -7,7 +7,11 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
-    "test": "vitest run"
+    "test": "vitest run",
+    "content": "tsx scripts/build-content.ts",
+    "lint:content": "tsx scripts/lint-content.ts",
+    "predev": "tsx scripts/build-content.ts --quiet",
+    "prebuild": "tsx scripts/build-content.ts --quiet"
   },
   "dependencies": {
     "clsx": "^2.1.1",

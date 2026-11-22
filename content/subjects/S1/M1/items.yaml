@@ -1,0 +1,706 @@
+# S1 · M1 — Fact, inference, judgement. 30 items: 6 recognition / 8 discrimination /
+# 8 application / 5 diagnosis / 3 adversarial. All link to S1-C1 unless noted.
+# Option order here is authoring order; the engine shuffles per serve.
+
+# ─── Recognition (b = −2.0) ────────────────────────────────────────────
+- id: S1-M1-001
+  conceptCard: S1-C1
+  band: recognition
+  difficulty_b: -2.0
+  stem: In Heuer's account, what is lost when you log "he was nervous" instead of what you saw?
+  options:
+    - text: The evidence the label was built from
+      correct: true
+    - text: The emotional tone of the meeting itself
+      correct: false
+      misconception: Thinks the label preserves the feeling that matters, so nothing is lost
+    - text: Nothing, if the label is accurate enough
+      correct: false
+      misconception: Believes an accurate conclusion makes the underlying data redundant
+    - text: Only the time and place of the meeting
+      correct: false
+      misconception: Confuses context metadata with the observational evidence itself
+  explanation: >
+    The label is your output; the tapping foot and the long pause were the input. Store only the
+    output and you can never re-check it. Heuer, Psychology of Intelligence Analysis (CIA CSI, 1999), Ch. 2.
+  tags: [observation, compression]
+
+- id: S1-M1-002
+  conceptCard: S1-C1
+  band: recognition
+  difficulty_b: -2.0
+  variantGroup: S1-M1-vg01
+  stem: Which of these is an observation rather than a judgement?
+  options:
+    - text: "Usne do baar ghadi dekhi"
+      correct: true
+    - text: "Woh jaldi mein tha"
+      correct: false
+      misconception: Treats a compressed read of behaviour as something directly seen
+    - text: "Usko koi interest nahi tha"
+      correct: false
+      misconception: Mistakes a guess about inner state for a recorded fact
+    - text: "Woh thoda pareshan lag raha tha"
+      correct: false
+      misconception: Thinks hedging with "lag raha tha" turns a judgement into data
+  explanation: >
+    Only the watch-checking is something a second observer would record identically. Heuer,
+    Psychology of Intelligence Analysis (1999), Ch. 2.
+  tags: [observation]
+
+- id: S1-M1-003
+  conceptCard: S1-C1
+  band: recognition
+  difficulty_b: -2.0
+  variantGroup: S1-M1-vg01
+  stem: Pick the line that records something seen or heard, with no conclusion attached.
+  options:
+    - text: "Rate sunke 4 second chup raha"
+      correct: true
+    - text: "Rate sunke woh shocked ho gaya"
+      correct: false
+      misconception: Names an inner state as though it were visible
+    - text: "Rate usko bahut zyada laga"
+      correct: false
+      misconception: Reports your reading of his opinion as his words
+    - text: "Rate sunke woh serious ho gaya"
+      correct: false
+      misconception: Uses a guard-list adjective as if it were a description
+  explanation: >
+    A 4-second silence after a price is the input; "shocked" is your output. Heuer, Psychology of
+    Intelligence Analysis (1999), Ch. 2.
+  tags: [observation]
+
+- id: S1-M1-004
+  conceptCard: S1-C1
+  band: recognition
+  difficulty_b: -2.0
+  stem: What is the rule from the concept card about compression?
+  options:
+    - text: Compress when acting, decompress when logging
+      correct: true
+    - text: Never compress, in speech or in your written log
+      correct: false
+      misconception: Turns the drill into live-conversation paralysis the card warns against
+    - text: Compress in the log, decompress when acting
+      correct: false
+      misconception: Reverses the rule — the log is exactly where detail must survive
+    - text: Compress only when you are already confident
+      correct: false
+      misconception: Uses confidence as the gate, when the gate is acting versus recording
+  explanation: >
+    Fast compressed reads are useful in the moment; the log is where the input must survive.
+    Heuer, Psychology of Intelligence Analysis (1999), Ch. 2; counter on card S1-C1.
+  tags: [compression, counter]
+
+- id: S1-M1-005
+  conceptCard: S1-C1
+  band: recognition
+  difficulty_b: -2.0
+  stem: The adjective guard in the Rep form fires on a judgement word. What does it do?
+  options:
+    - text: Shows a nudge and still lets you save
+      correct: true
+    - text: Blocks save until the word is removed
+      correct: false
+      misconception: Assumes enforcement beats habit — blocking kills a 90-second habit
+    - text: Silently deletes the flagged word
+      correct: false
+      misconception: Thinks the app should fix the log for you, erasing the evidence of the slip
+    - text: Lowers your confidence number automatically
+      correct: false
+      misconception: Confuses an observation-quality check with a calibration penalty
+  explanation: >
+    The guard is a nudge only; flags are stored so the audit can count them later. Design follows
+    Heuer's point that compression is invisible to the person doing it — Psychology of Intelligence
+    Analysis (1999), Ch. 2.
+  tags: [guard, app]
+
+- id: S1-M1-006
+  conceptCard: S1-C1
+  band: recognition
+  difficulty_b: -2.0
+  stem: Which chapter theme in Heuer (1999) does this module draw on?
+  options:
+    - text: Why we miss what is there to be seen
+      correct: true
+    - text: How to recruit and run human sources
+      correct: false
+      misconception: Assumes an intelligence text is mostly about tradecraft, not cognition
+    - text: Statistical methods for scoring forecasts
+      correct: false
+      misconception: Confuses Heuer's perception chapters with Brier-style scoring (S3)
+    - text: Why first impressions are usually right
+      correct: false
+      misconception: Inverts the argument — the chapter is about perception's blind spots
+  explanation: >
+    Ch. 2 is "Perception: Why Can't We See What Is There to Be Seen?" Heuer, Psychology of
+    Intelligence Analysis (CIA CSI, 1999).
+  tags: [source]
+
+# ─── Discrimination (b = −1.0) ─────────────────────────────────────────
+- id: S1-M1-007
+  conceptCard: S1-C1
+  band: discrimination
+  difficulty_b: -1.0
+  variantGroup: S1-M1-vg02
+  stem: 'Label this log line: "Farmer ne spray rate do baar poocha."'
+  options:
+    - text: Fact — a heard, countable event
+      correct: true
+    - text: Inference — it implies he is keen
+      correct: false
+      misconception: Confuses what a fact might imply with what the line itself states
+    - text: Judgement — it rates his interest
+      correct: false
+      misconception: Reads an evaluation into a line that contains none
+    - text: Inference — repetition means doubt
+      correct: false
+      misconception: Attaches one possible meaning and then classifies the meaning, not the line
+  explanation: >
+    The line records an event any observer would log the same way. What it means is a separate,
+    later step. Heuer, Psychology of Intelligence Analysis (1999), Ch. 2.
+  tags: [label]
+
+- id: S1-M1-008
+  conceptCard: S1-C1
+  band: discrimination
+  difficulty_b: -1.0
+  variantGroup: S1-M1-vg02
+  stem: 'Label this log line: "Contractor price sunke chup ho gaya, matlab budget nahi hai."'
+  options:
+    - text: Fact plus an inference joined together
+      correct: true
+    - text: Pure fact — both parts were observed
+      correct: false
+      misconception: Misses that "budget nahi hai" was never seen or heard
+    - text: Pure judgement — it rates the contractor
+      correct: false
+      misconception: Ignores the observed silence that the line correctly records
+    - text: Pure inference — nothing here is observed
+      correct: false
+      misconception: Overcorrects and throws away the genuine observation
+  explanation: >
+    "Chup ho gaya" is observed; "budget nahi hai" is a claim about his finances. Splitting them is
+    the skill. Heuer, Psychology of Intelligence Analysis (1999), Ch. 2.
+  tags: [label]
+
+- id: S1-M1-009
+  conceptCard: S1-C1
+  band: discrimination
+  difficulty_b: -1.0
+  stem: 'Label this log line: "SBI Life prospect bahut arrogant aadmi hai."'
+  options:
+    - text: Judgement — a verdict on character
+      correct: true
+    - text: Fact — he said arrogant things to you
+      correct: false
+      misconception: Assumes the label must be backed by something recorded, when it isn't
+    - text: Inference — a testable prediction
+      correct: false
+      misconception: Treats a character verdict as if it had a resolution condition
+    - text: Fact — everyone in Durg says so
+      correct: false
+      misconception: Confuses reputation (hearsay) with your own observation
+  explanation: >
+    "Arrogant" evaluates a person and predicts nothing checkable. It is on the guard list for that
+    reason. Heuer, Psychology of Intelligence Analysis (1999), Ch. 2.
+  tags: [label, guard]
+
+- id: S1-M1-010
+  conceptCard: S1-C1
+  band: discrimination
+  difficulty_b: -1.0
+  stem: 'Which line is an inference, not a fact or a judgement?'
+  options:
+    - text: "Friday tak woh call nahi karega"
+      correct: true
+    - text: "Usne Friday ka koi zikr nahi kiya"
+      correct: false
+      misconception: Mistakes an observed absence for a prediction
+    - text: "Woh bahut unreliable banda hai"
+      correct: false
+      misconception: Confuses a character judgement with a forward claim
+    - text: "Usne bola 'Friday tak dekhte hain'"
+      correct: false
+      misconception: Mistakes his quoted words for your conclusion about them
+  explanation: >
+    Only the first goes beyond what was observed and can come out wrong on a date. Heuer, Psychology
+    of Intelligence Analysis (1999), Ch. 2; falsifiability in Popper (1959).
+  tags: [label]
+
+- id: S1-M1-011
+  conceptCard: S1-C1
+  band: discrimination
+  difficulty_b: -1.0
+  stem: 'A panchayat member "kept looking at the sarpanch before answering." What is this?'
+  options:
+    - text: An observation that invites inference
+      correct: true
+    - text: A judgement about who holds power
+      correct: false
+      misconception: Collapses the observation into the conclusion it suggests
+    - text: An inference — "kept" implies a pattern
+      correct: false
+      misconception: Thinks counting repetitions is itself a conclusion
+    - text: Not usable — glances are body language
+      correct: false
+      misconception: Overextends the body-language warning to any recorded behaviour
+  explanation: >
+    Where someone looks is seeable. That it means the sarpanch decides is a later, testable step.
+    Heuer, Psychology of Intelligence Analysis (1999), Ch. 2.
+  tags: [label]
+
+- id: S1-M1-012
+  conceptCard: S1-C1
+  band: discrimination
+  difficulty_b: -1.0
+  stem: 'Which of these is NOT an observation?'
+  options:
+    - text: "Shop owner ka mood kharab tha"
+      correct: true
+    - text: "Shop owner ne counter pe haath rakha"
+      correct: false
+      misconception: Thinks a mundane gesture is too trivial to count as observation
+    - text: "Shop owner ne do customer pehle nipataye"
+      correct: false
+      misconception: Mistakes a sequence of events for an interpretation
+    - text: "Shop owner ne bola 'baad mein aana'"
+      correct: false
+      misconception: Treats a direct quote as an inference because it carries meaning
+  explanation: >
+    "Mood kharab" is your read of his state; the other three are things you saw or heard. Heuer,
+    Psychology of Intelligence Analysis (1999), Ch. 2.
+  tags: [label]
+
+- id: S1-M1-013
+  conceptCard: S1-C1
+  band: discrimination
+  difficulty_b: -1.0
+  stem: 'Your log says "father ne topic avoid kiya." What kind of statement is that?'
+  options:
+    - text: A judgement that hides the behaviour
+      correct: true
+    - text: A clean observation of what happened
+      correct: false
+      misconception: Takes "avoid" as a visible act rather than a reading of motive
+    - text: A falsifiable inference with a check
+      correct: false
+      misconception: Thinks any claim about behaviour is automatically testable
+    - text: A fact, since he did change the subject
+      correct: false
+      misconception: Smuggles the motive "avoid" in alongside the real event
+  explanation: >
+    "Avoid" assigns a motive. What happened was a subject change, twice, after a rupee figure — see
+    case S1-B. Heuer, Psychology of Intelligence Analysis (1999), Ch. 2.
+  tags: [label, family]
+
+- id: S1-M1-014
+  conceptCard: S1-C1
+  band: discrimination
+  difficulty_b: -1.0
+  stem: 'Which line would a second observer in the same room most likely write identically?'
+  options:
+    - text: "Dealer ne bill book band kar di"
+      correct: true
+    - text: "Dealer ne deal mein interest kho diya"
+      correct: false
+      misconception: Thinks a confident read is shared by anyone watching
+    - text: "Dealer thoda defensive ho gaya"
+      correct: false
+      misconception: Uses a guard-list word that observers would disagree on
+    - text: "Dealer ko humari baat pasand nahi aayi"
+      correct: false
+      misconception: Reports a guess about preference as though it were seen
+  explanation: >
+    Inter-observer agreement is the practical test for an observation. Heuer, Psychology of
+    Intelligence Analysis (1999), Ch. 2.
+  tags: [label, audit]
+
+# ─── Application (b = 0.0) ─────────────────────────────────────────────
+- id: S1-M1-015
+  conceptCard: S1-C1
+  band: application
+  difficulty_b: 0.0
+  stem: >
+    Bemetara, spray demo. Farmer: "Pichhle saal wale ne bhi yahi bola tha." He walks the field edge,
+    touches two leaves, asks "acre ka kitna?" Best observation line for your log?
+  options:
+    - text: "Pichhle provider ka zikr; acre rate poocha"
+      correct: true
+    - text: "Pichhle provider se naraz tha, doubt mein tha"
+      correct: false
+      misconception: Logs the read of his feelings instead of his words
+    - text: "Farmer sceptical tha lekin interested tha"
+      correct: false
+      misconception: Stores two compressed judgements that cancel each other out
+    - text: "Farmer ne demo dhyaan se dekha, achha laga"
+      correct: false
+      misconception: Writes a pleasant summary that contains no checkable event
+  explanation: >
+    Keep his reference to last year and the acre question — both are re-checkable later. Heuer,
+    Psychology of Intelligence Analysis (1999), Ch. 2.
+  tags: [scenario, bemetara, agri-spray]
+
+- id: S1-M1-016
+  conceptCard: S1-C1
+  band: application
+  difficulty_b: 0.0
+  stem: >
+    Durg roofing call. Contractor: "Haan haan, theek hai bhai, main dekh ke batata hoon. Abhi thoda
+    site pe hoon." Earlier he asked the monthly price twice. Which log keeps the evidence?
+  options:
+    - text: "Price 2 baar poocha; callback time nahi diya"
+      correct: true
+    - text: "Interested nahi tha, jaldi mein brush off kiya"
+      correct: false
+      misconception: Compresses away the price questions that contradict the conclusion
+    - text: "Busy tha site pe, isliye baat nahi kar paya"
+      correct: false
+      misconception: Replaces the data with a charitable story — still a story
+    - text: "Positive tha, jaldi hi book kar dega"
+      correct: false
+      misconception: Overcorrects into an optimistic judgement with no more evidence
+  explanation: >
+    Repeated price questions are the most diagnostic fact on the call; any adjective log deletes them.
+    Case S1-A. Heuer, Psychology of Intelligence Analysis (1999), Ch. 2.
+  tags: [scenario, durg, roofing]
+
+- id: S1-M1-017
+  conceptCard: S1-C1
+  band: application
+  difficulty_b: 0.0
+  variantGroup: S1-M1-vg03
+  stem: >
+    Raipur courier franchise owner, mid-pitch: phone rings, he answers, says "haan 5 baje", hangs up,
+    says "aage boliye." You logged "distracted aur uninterested." Best rewrite?
+  options:
+    - text: "Call li, '5 baje' bola, phir 'aage boliye'"
+      correct: true
+    - text: "Thoda distracted tha, par sun bhi raha tha"
+      correct: false
+      misconception: Softens the judgement instead of replacing it with events
+    - text: "Busy aadmi hai, uske paas time ki kami hai"
+      correct: false
+      misconception: Swaps one character read for another
+    - text: "Call ke baad uska interest wapas aa gaya"
+      correct: false
+      misconception: Narrates an inner-state arc nobody could observe
+  explanation: >
+    "Aage boliye" is the opposite of a brush-off and it is gone from the original log. Heuer,
+    Psychology of Intelligence Analysis (1999), Ch. 2.
+  tags: [scenario, raipur, courier]
+
+- id: S1-M1-018
+  conceptCard: S1-C1
+  band: application
+  difficulty_b: 0.0
+  variantGroup: S1-M1-vg03
+  stem: >
+    Balod shopkeeper takes a customer call mid-conversation, says "kal aana", then turns back with
+    "haan bataiye." You logged "dhyan nahi de raha tha." Which rewrite keeps the evidence?
+  options:
+    - text: "Call li, 'kal aana', phir 'haan bataiye'"
+      correct: true
+    - text: "Dhyan thoda kam tha, phir bhi sab suna"
+      correct: false
+      misconception: Keeps the attention judgement and just weakens it
+    - text: "Dukaan mein busy tha, time hi nahi tha"
+      correct: false
+      misconception: Invents a reason instead of recording the events
+    - text: "Call ke baad wapas aake interest dikhaya"
+      correct: false
+      misconception: Replaces one inner-state claim with another
+  explanation: >
+    The recorded events can be re-read later; "dhyan nahi" cannot. Heuer, Psychology of Intelligence
+    Analysis (1999), Ch. 2.
+  tags: [scenario, balod, shopkeeper]
+
+- id: S1-M1-019
+  conceptCard: S1-C1
+  band: application
+  difficulty_b: 0.0
+  stem: >
+    College group meeting, Durg. A classmate says "main kar lunga" about the report, then asks who
+    has the template. Which log line stores the most usable evidence?
+  options:
+    - text: "'Kar lunga' bola; template maanga"
+      correct: true
+    - text: "Responsible banda hai, kaam le liya"
+      correct: false
+      misconception: Logs a character trait rather than what he did
+    - text: "Unsure tha, isliye template maanga"
+      correct: false
+      misconception: Assigns a motive to the question instead of recording it
+    - text: "Kaam karega, koi tension nahi hai"
+      correct: false
+      misconception: Stores the prediction and drops the evidence behind it
+  explanation: >
+    The commitment and the follow-up question are both checkable; trait words are not. Heuer,
+    Psychology of Intelligence Analysis (1999), Ch. 2.
+  tags: [scenario, durg, college]
+
+- id: S1-M1-020
+  conceptCard: S1-C1
+  band: application
+  difficulty_b: 0.0
+  stem: >
+    Agri-spray customer in Parsuli: "Bhai advance nahi dunga, kaam ke baad dunga." He books a date.
+    Which log is cleanest?
+  options:
+    - text: "Advance mana; payment baad mein; date booked"
+      correct: true
+    - text: "Trust nahi karta, isliye advance nahi diya"
+      correct: false
+      misconception: Reads distrust into a common payment preference
+    - text: "Chalaak customer hai, dhyaan rakhna padega"
+      correct: false
+      misconception: Stores a warning about character, not the terms he set
+    - text: "Payment ko lekar thoda shady lag raha tha woh"
+      correct: false
+      misconception: Uses a guard-list word for an ordinary negotiation position
+  explanation: >
+    The terms he stated are the data; "trust nahi" is one of several explanations. Heuer, Psychology
+    of Intelligence Analysis (1999), Ch. 2.
+  tags: [scenario, parsuli, agri-spray]
+
+- id: S1-M1-021
+  conceptCard: S1-C1
+  band: application
+  difficulty_b: 0.0
+  stem: >
+    You have 90 seconds after a Bemetara field visit. Which Rep is best formed?
+  options:
+    - text: 3 seen/heard events, 1 inference, %, date
+      correct: true
+    - text: 3 adjectives, 1 inference, a %, and a date
+      correct: false
+      misconception: Thinks the structure alone makes it a good rep
+    - text: 1 long paragraph describing the mood
+      correct: false
+      misconception: Mistakes volume of description for observation
+    - text: 3 events and a confident summary line
+      correct: false
+      misconception: Drops the number and date that make the inference scorable
+  explanation: >
+    The rep is three observations, one inference, a number and a date — nothing more. Heuer (1999),
+    Ch. 2, for the observations; Popper (1959) for why the date matters.
+  tags: [rep, bemetara]
+
+- id: S1-M1-022
+  conceptCard: S1-C1
+  band: application
+  difficulty_b: 0.0
+  stem: >
+    Drone helper says: "Bhaiya, aaj wind zyada hai, kal karein?" You log "kaam se bach raha tha."
+    What should the log say?
+  options:
+    - text: "Wind ka reason diya; kal karne ko bola"
+      correct: true
+    - text: "Lazy hai, kaam se bachne ke bahane bana raha"
+      correct: false
+      misconception: Escalates the motive judgement instead of removing it
+    - text: "Safety-conscious banda hai, achhi baat hai"
+      correct: false
+      misconception: Replaces a negative judgement with a positive one — still a judgement
+    - text: "Wind sach mein zyada tha"
+      correct: false
+      misconception: Logs your assessment of the weather, not what he said
+  explanation: >
+    His stated reason and proposal are the events; whether wind was the real reason is a separate,
+    checkable inference. Heuer, Psychology of Intelligence Analysis (1999), Ch. 2.
+  tags: [scenario, drone-helper]
+
+# ─── Diagnosis (b = +1.0) ──────────────────────────────────────────────
+- id: S1-M1-023
+  conceptCard: S1-C1
+  band: diagnosis
+  difficulty_b: 1.0
+  stem: >
+    Bemetara ka ek contractor demo ke baad do hafte quiet hai. Aapne log kiya: "interested nahi hai."
+    Is inference mein sabse badi dikkat kya hai?
+  options:
+    - text: "'Interested nahi' judgement hai, evidence gayab"
+      correct: true
+    - text: "Do hafta itna kam time hai ki kuch keh nahi sakte"
+      correct: false
+      misconception: Treats the time window as the flaw rather than the reasoning
+    - text: "Log mein confidence number nahi likha gaya"
+      correct: false
+      misconception: Real but secondary — the correct answer must name the primary defect
+    - text: "Log mein check-by date hi nahi di gayi"
+      correct: false
+      misconception: A true omission, not the main one
+  explanation: >
+    Compressing observations into a conclusion destroys the input. Heuer, Psychology of Intelligence
+    Analysis (CIA CSI, 1999), Ch. 2.
+  tags: [observation, compression]
+
+- id: S1-M1-024
+  conceptCard: S1-C1
+  band: diagnosis
+  difficulty_b: 1.0
+  stem: >
+    Your log: "Father bahut serious the plot ke baare mein." Later you can't decide whether to raise it
+    again. Why can't the log help you?
+  options:
+    - text: It stores your read, not his words or acts
+      correct: true
+    - text: It doesn't record which plot was discussed
+      correct: false
+      misconception: Fixes a missing detail while missing the compression problem
+    - text: It has no confidence number attached to it
+      correct: false
+      misconception: A number on a judgement is still a number on a judgement
+    - text: '"Serious" is too mild — it should be stronger'
+      correct: false
+      misconception: Thinks a sharper adjective would carry more evidence
+  explanation: >
+    "Serious" could mean interested, worried or opposed — opposite next moves. The behaviours would
+    have told you which. Heuer (1999), Ch. 2; case S1-B.
+  tags: [family, compression]
+
+- id: S1-M1-025
+  conceptCard: S1-C1
+  band: diagnosis
+  difficulty_b: 1.0
+  stem: >
+    Two of your logs on the same Raipur dealer: Monday "cold tha", Thursday "warm tha". What is the
+    deepest problem with comparing them?
+  options:
+    - text: Neither log records what actually changed
+      correct: true
+    - text: Three days is too short to see a real change
+      correct: false
+      misconception: Blames the window instead of the missing observations
+    - text: You were in different moods on the two days
+      correct: false
+      misconception: Real noise, but secondary to having no data at all
+    - text: Two logs are too few for any pattern
+      correct: false
+      misconception: Sample size matters only if the samples contain data
+  explanation: >
+    Two adjectives can only be compared as adjectives. If the logs held events, you could see what
+    moved. Heuer, Psychology of Intelligence Analysis (1999), Ch. 2.
+  tags: [audit, raipur, dealer]
+
+- id: S1-M1-026
+  conceptCard: S1-C1
+  band: diagnosis
+  difficulty_b: 1.0
+  stem: >
+    To dodge the adjective guard you log "he was sitting", "it was afternoon", "he had tea." What has
+    gone wrong?
+  options:
+    - text: Observation theatre — true but uninformative
+      correct: true
+    - text: Nothing — all three are clean observations
+      correct: false
+      misconception: Thinks passing the guard is the same as observing well
+    - text: The lines are too short to be useful
+      correct: false
+      misconception: Confuses length with information content
+    - text: Tea is a cultural detail and shouldn't be logged
+      correct: false
+      misconception: Misreads the problem as content type, not diagnosticity
+  explanation: >
+    Audit question: would a different observer have written something different? If not, it's filler.
+    S1 failure-mode table; Heuer (1999), Ch. 2.
+  tags: [audit, failure-mode]
+
+- id: S1-M1-027
+  conceptCard: S1-C1
+  band: diagnosis
+  difficulty_b: 1.0
+  stem: >
+    A farmer in Bhagmara Road says "dekhenge" three times across one visit. You logged "time-pass
+    kar raha tha." Which observation would most change your read if you had kept it?
+  options:
+    - text: What came right before each 'dekhenge'
+      correct: true
+    - text: How long the whole visit lasted overall
+      correct: false
+      misconception: Picks easy metadata over the diagnostic sequence
+    - text: Whether he offered you tea or not
+      correct: false
+      misconception: Overweights a hospitality cue unrelated to the decision
+    - text: How many other people were nearby
+      correct: false
+      misconception: Context that might matter, but not the most diagnostic data
+  explanation: >
+    The trigger before each deferral tells you whether he is stalling on price, timing or someone
+    else's say. Heuer, Psychology of Intelligence Analysis (1999), Ch. 2.
+  tags: [scenario, farmer, diagnosis]
+
+# ─── Adversarial (b = +2.0) ────────────────────────────────────────────
+- id: S1-M1-028
+  conceptCard: S1-C1
+  band: adversarial
+  difficulty_b: 2.0
+  stem: >
+    A 20-year Durg roofing contractor sizes up a site in seconds — "yeh chhat 2 saal nahi chalegi" —
+    and is usually right. Should he decompress that read before acting?
+  options:
+    - text: No — high-validity domain with feedback; log it later
+      correct: true
+    - text: Yes — every compressed judgement should be decompressed
+      correct: false
+      misconception: Ignores when intuition has earned its accuracy
+    - text: Yes — experts are more overconfident than novices
+      correct: false
+      misconception: Overgeneralises overconfidence findings to all expert judgement
+    - text: No — compression is always faster and so better
+      correct: false
+      misconception: Right answer for the wrong reason — speed isn't the criterion
+  explanation: >
+    Intuition can be trusted in regular environments with enough practice and feedback. Kahneman &
+    Klein, American Psychologist 64(6):515–526 (2009); counter on card S1-C1.
+  tags: [counter, expertise]
+
+- id: S1-M1-029
+  conceptCard: S1-C1
+  band: adversarial
+  difficulty_b: 2.0
+  stem: >
+    Your gut read on SBI Life prospects has been wrong often, and feedback arrives months later.
+    What does Kahneman & Klein (2009) imply for how you log them?
+  options:
+    - text: Decompress — low regularity, slow feedback
+      correct: true
+    - text: Trust the gut — you meet many prospects
+      correct: false
+      misconception: Thinks volume of exposure alone builds valid intuition
+    - text: Stop logging — feedback is too slow to learn
+      correct: false
+      misconception: Treats slow feedback as a reason to quit rather than to record carefully
+    - text: Compress — speed matters most in sales
+      correct: false
+      misconception: Applies the acting rule to the logging step
+  explanation: >
+    Without a regular environment and timely feedback, intuition does not calibrate — so keep the raw
+    evidence. Kahneman & Klein, American Psychologist 64(6):515–526 (2009).
+  tags: [counter, expertise]
+
+- id: S1-M1-030
+  conceptCard: S1-C1
+  band: adversarial
+  difficulty_b: 2.0
+  stem: >
+    Mid-call, a Balod prospect pauses long. Decompressing live ("what exactly did I just see?")
+    makes you miss his next line. What does the card say?
+  options:
+    - text: Compress live; decompress in the log
+      correct: true
+    - text: Decompress live — the pause is the key moment
+      correct: false
+      misconception: Turns the logging rule into live-conversation paralysis
+    - text: Ignore pauses — they are body-language noise
+      correct: false
+      misconception: Discards a recordable event because of the S5 warning
+    - text: Ask him directly what the pause meant
+      correct: false
+      misconception: A plausible move, but not what the card's rule addresses
+  explanation: >
+    The rule splits modes: act on compressed reads, log the raw events afterwards. Heuer, Psychology
+    of Intelligence Analysis (1999), Ch. 2; counter on card S1-C1.
+  tags: [counter, compression]
