@@ -11,7 +11,8 @@
     "content": "tsx scripts/build-content.ts",
     "lint:content": "tsx scripts/lint-content.ts",
     "predev": "tsx scripts/build-content.ts --quiet",
-    "prebuild": "tsx scripts/build-content.ts --quiet"
+    "prebuild": "tsx scripts/build-content.ts --quiet",
+    "typecheck": "tsc --noEmit"
   },
   "dependencies": {
     "clsx": "^2.1.1",

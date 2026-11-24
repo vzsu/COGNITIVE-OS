@@ -8,6 +8,20 @@ The full spec is in [`docs/spec/`](docs/spec/00-START-HERE.md). This is the spec
 
 ## Run
 
+**Windows, one command** — installs Node (via winget, if you agree), dependencies, runs checks + build in parallel, starts the app and opens your browser:
+
+```powershell
+.\setup.ps1                 # everything (or double-click setup.cmd)
+.\setup.ps1 -Task dev       # dev server with hot reload
+.\setup.ps1 -Task check     # content, tests, typecheck, lint in parallel, then exit
+.\setup.ps1 -Task build     # checks + production build, then exit
+.\setup.ps1 -Task start -Port 3001
+```
+
+Per-job logs go to `.setup-logs/`. Run the script outside the repo and it clones it first.
+
+Manually:
+
 ```bash
 npm install
 npm run dev          # builds content first (predev), then http://localhost:3000
