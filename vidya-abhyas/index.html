@@ -1,0 +1,932 @@
+<title>Vidya Abhyas</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;500;700&family=Rozha+One&family=Tiro+Devanagari+Sanskrit:ital@0;1&display=swap">
+<style>
+/* Layout: one reading column; sticky header with language switch; tabs on top (desktop) or bottom (phone). Indigo ink + turmeric, like dye on palm-leaf. */
+:root{
+  --bg:#EDEFF5; --surface:#FFFFFF; --surface-2:#E2E5EF; --line:#D3D7E4;
+  --ink:#1A1D3A; --ink-2:#4B5075;
+  --neel:#2F3A9C; --neel-soft:#E3E6FA; --neel-ink:#FFFFFF;
+  --haldi:#D99A00; --haldi-soft:#FBF0CF; --haldi-ink:#7A5300;
+  --ok:#1D7748; --ok-soft:#DCF0E4; --bad:#B0302A; --bad-soft:#F7E0DD;
+  --shadow:0 1px 2px rgba(26,29,58,.06),0 6px 20px rgba(26,29,58,.07);
+  --f-display:"Rozha One","Tiro Devanagari Sanskrit",Georgia,serif;
+  --f-body:"Mukta","Noto Sans Devanagari","Nirmala UI",system-ui,sans-serif;
+  --f-shloka:"Tiro Devanagari Sanskrit","Noto Serif Devanagari","Nirmala UI",serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#11142C; --surface:#1A1E3F; --surface-2:#262B57; --line:#323868;
+  --ink:#E8E9F6; --ink-2:#A8ACD2;
+  --neel:#9AA4FF; --neel-soft:#272E63; --neel-ink:#11142C;
+  --haldi:#F2BB3A; --haldi-soft:#3A321C; --haldi-ink:#F6D27E;
+  --ok:#4CC88C; --ok-soft:#163A2A; --bad:#FF8F85; --bad-soft:#4A2328;
+  --shadow:0 1px 2px rgba(0,0,0,.3),0 6px 20px rgba(0,0,0,.25);
+  color-scheme:dark;
+}}
+:root[data-theme="dark"]{
+  --bg:#11142C; --surface:#1A1E3F; --surface-2:#262B57; --line:#323868;
+  --ink:#E8E9F6; --ink-2:#A8ACD2;
+  --neel:#9AA4FF; --neel-soft:#272E63; --neel-ink:#11142C;
+  --haldi:#F2BB3A; --haldi-soft:#3A321C; --haldi-ink:#F6D27E;
+  --ok:#4CC88C; --ok-soft:#163A2A; --bad:#FF8F85; --bad-soft:#4A2328;
+  --shadow:0 1px 2px rgba(0,0,0,.3),0 6px 20px rgba(0,0,0,.25);
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:16px;line-height:1.55;margin:0;-webkit-text-size-adjust:100%}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:40;background:var(--bg)}
+.wrap{max-width:920px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--haldi);outline-offset:2px;border-radius:6px}
+h1,h2,h3{margin:0;text-wrap:balance}
+h2{font-family:var(--f-display);font-weight:400;font-size:1.5rem;line-height:1.2}
+h3{font-size:1.05rem;font-weight:700}
+p{margin:0}
+.muted{color:var(--ink-2)}
+.small{font-size:.88rem}
+.num{font-variant-numeric:tabular-nums}
+
+/* header */
+header.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:30;background:var(--bg);border-bottom:1px solid var(--line)}
+.top-in{display:flex;align-items:center;justify-content:space-between;gap:10px 16px;padding-block:10px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;min-width:0}
+.brand svg{flex:none}
+.brand b{font-family:var(--f-display);font-weight:400;font-size:1.55rem;line-height:1;display:block}
+.brand small{display:block;color:var(--ink-2);font-size:.78rem;letter-spacing:.05em;margin-top:2px}
+.seg{display:inline-flex;background:var(--surface-2);border-radius:999px;padding:3px;gap:2px}
+.seg button{border:0;background:transparent;color:var(--ink-2);font-size:.92rem;padding:5px 12px;border-radius:999px;cursor:pointer;min-height:34px;white-space:nowrap}
+.seg button[aria-pressed="true"]{background:var(--surface);color:var(--ink);box-shadow:var(--shadow);font-weight:700}
+nav.tabs{position:fixed;left:0;right:0;bottom:0;z-index:35;background:var(--surface);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom,0px);padding-left:max(6px,env(safe-area-inset-left,0px));padding-right:max(6px,env(safe-area-inset-right,0px))}
+nav.tabs .row{display:grid;grid-template-columns:repeat(5,1fr);max-width:920px;margin:0 auto}
+nav.tabs a{display:flex;flex-direction:column;align-items:center;gap:1px;padding:7px 2px 6px;color:var(--ink-2);text-decoration:none;font-size:.78rem;line-height:1.2;text-align:center}
+nav.tabs a svg{width:22px;height:22px}
+nav.tabs a[aria-current="page"]{color:var(--neel);font-weight:700}
+main{padding-block:18px 110px}
+@media (min-width:760px){
+  nav.tabs{position:static;background:transparent;border-top:0;padding:0}
+  nav.tabs .row{display:flex;gap:4px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+  nav.tabs a{flex-direction:row;gap:7px;font-size:.95rem;padding:8px 14px 10px;border-bottom:3px solid transparent}
+  nav.tabs a svg{width:18px;height:18px}
+  nav.tabs a[aria-current="page"]{border-bottom-color:var(--neel)}
+  main{padding-block:24px 60px}
+}
+
+/* generic */
+.stack{display:flex;flex-direction:column;gap:14px}
+.stack-lg{display:flex;flex-direction:column;gap:26px}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.between{justify-content:space-between}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px}
+.btn{background:var(--neel);color:var(--neel-ink);border:1.5px solid var(--neel);border-radius:10px;padding:9px 18px;font-weight:700;cursor:pointer;min-height:44px;text-decoration:none;display:inline-flex;align-items:center;gap:8px}
+.btn:hover{filter:brightness(1.08)}
+.btn.ghost{background:transparent;color:var(--neel)}
+.btn.small{min-height:34px;padding:4px 12px;font-size:.88rem;border-radius:8px}
+.btn.warn{background:var(--bad);border-color:var(--bad);color:#fff}
+.btn[disabled]{opacity:.45;cursor:not-allowed}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:1.5px solid var(--line);background:var(--surface);border-radius:999px;padding:5px 13px;font-size:.93rem;cursor:pointer;min-height:36px}
+.chip[aria-pressed="true"]{background:var(--neel);border-color:var(--neel);color:var(--neel-ink);font-weight:700}
+.label{font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-2);font-weight:700}
+.bar{height:8px;background:var(--surface-2);border-radius:99px;overflow:hidden;min-width:60px}
+.bar>i{display:block;height:100%;background:var(--haldi);border-radius:99px}
+.pill{display:inline-block;font-size:.8rem;font-weight:700;padding:1px 9px;border-radius:99px;background:var(--surface-2);color:var(--ink-2);white-space:nowrap}
+.pill.ok{background:var(--ok-soft);color:var(--ok)}
+.pill.bad{background:var(--bad-soft);color:var(--bad)}
+.pill.mid{background:var(--haldi-soft);color:var(--haldi-ink)}
+.note{background:var(--neel-soft);border-radius:12px;padding:12px 14px;font-size:.93rem}
+
+/* dashboard */
+.hero{display:grid;grid-template-columns:auto 1fr;gap:18px;align-items:center}
+.ring text{font-variant-numeric:tabular-nums}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px}
+.tile{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:10px 14px}
+.tile b{display:block;font-size:1.45rem;line-height:1.3;font-variant-numeric:tabular-nums}
+.tile span{color:var(--ink-2);font-size:.85rem}
+details.subj{background:var(--surface);border:1px solid var(--line);border-radius:14px}
+details.subj>summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:minmax(0,1fr) minmax(90px,200px) 20px;gap:14px;align-items:center;padding:14px 16px}
+details.subj>summary::-webkit-details-marker{display:none}
+details.subj>summary .chev{transition:transform .2s}
+details.subj[open]>summary .chev{transform:rotate(90deg)}
+.subj-name{font-weight:700;font-size:1.05rem;line-height:1.3}
+.subj-tag{color:var(--ink-2);font-size:.86rem;line-height:1.35}
+.meter{display:flex;flex-direction:column;gap:4px}
+.meter .row{gap:8px;font-size:.82rem;color:var(--ink-2);justify-content:space-between;flex-wrap:nowrap}
+.secs{border-top:1px solid var(--line);padding:6px 16px 12px}
+.sec-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(70px,160px) auto;gap:12px;align-items:center;padding:9px 0;border-bottom:1px dashed var(--line)}
+.sec-row:last-child{border-bottom:0}
+.sec-row .acts{display:flex;gap:6px}
+.list{display:flex;flex-direction:column}
+.list>div{display:flex;justify-content:space-between;gap:10px;padding:9px 0;border-bottom:1px solid var(--line);align-items:center}
+.list>div:last-child{border-bottom:0}
+@media (max-width:520px){
+  details.subj>summary{grid-template-columns:minmax(0,1fr) 20px}
+  details.subj>summary .meter{grid-column:1/-1;grid-row:2}
+  .sec-row{grid-template-columns:minmax(0,1fr) auto}
+  .sec-row .meter{grid-column:1/-1;grid-row:2}
+  .hero{grid-template-columns:1fr}
+}
+
+/* question */
+.qhead{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;font-size:.88rem;color:var(--ink-2)}
+.qcard{background:var(--surface);border-radius:16px;padding:20px;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:16px}
+.q-text{font-size:1.2rem;font-weight:700;line-height:1.45}
+[data-lang="sa"] .q-text,[data-lang="sa"] .opt .t{font-family:var(--f-shloka);font-weight:400}
+[data-lang="sa"] .q-text{font-size:1.28rem}
+.opts{display:flex;flex-direction:column;gap:9px}
+.opt{display:flex;gap:12px;align-items:flex-start;width:100%;text-align:left;background:var(--surface);border:1.5px solid var(--line);border-radius:12px;padding:11px 14px;cursor:pointer;min-height:48px;line-height:1.45}
+.opt .k{flex:none;width:28px;height:28px;border-radius:50%;background:var(--surface-2);display:grid;place-items:center;font-weight:700;font-size:.85rem;margin-top:-1px}
+.opt .t{flex:1;min-width:0;padding-top:1px}
+.opt .mk{flex:none;font-weight:700}
+.opt:hover:not([disabled]){border-color:var(--neel)}
+.opt[disabled]{cursor:default}
+.opt.sel{border-color:var(--neel);background:var(--neel-soft)}
+.opt.sel .k{background:var(--neel);color:var(--neel-ink)}
+.opt.ok{border-color:var(--ok);background:var(--ok-soft)}
+.opt.ok .k{background:var(--ok);color:#fff}
+.opt.bad{border-color:var(--bad);background:var(--bad-soft)}
+.opt.bad .k{background:var(--bad);color:#fff}
+.opt.dim{opacity:.6}
+.fb{background:var(--surface-2);border-radius:12px;padding:14px;display:flex;flex-direction:column;gap:10px}
+.fb-head{display:flex;align-items:center;gap:8px;font-weight:700;font-size:1.05rem}
+.fb-head.ok{color:var(--ok)}
+.fb-head.bad{color:var(--bad)}
+.shloka{font-family:var(--f-shloka);font-size:1.08rem;line-height:1.85;padding:12px 14px;background:var(--haldi-soft);border-radius:10px;color:var(--ink)}
+.cite{font-size:.82rem;color:var(--ink-2);letter-spacing:.02em}
+.cite b{color:var(--ink);font-weight:700}
+.progress{display:flex;align-items:center;gap:10px}
+.progress .bar{flex:1}
+.dots{display:flex;flex-wrap:wrap;gap:6px}
+.dot{width:30px;height:30px;border-radius:8px;border:1.5px solid var(--line);background:var(--surface);font-size:.8rem;cursor:pointer;font-variant-numeric:tabular-nums}
+.dot.done{background:var(--neel-soft);border-color:var(--neel)}
+.dot.cur{outline:2px solid var(--haldi);outline-offset:1px}
+.timer{font-variant-numeric:tabular-nums;font-weight:700}
+.timer.low{color:var(--bad)}
+.big-score{font-family:var(--f-display);font-size:3.2rem;line-height:1;font-variant-numeric:tabular-nums}
+details.rev{border-bottom:1px solid var(--line);padding:10px 0}
+details.rev>summary{cursor:pointer;display:flex;gap:10px;align-items:flex-start;list-style:none}
+details.rev>summary::-webkit-details-marker{display:none}
+details.rev .body{padding:10px 0 4px 32px;display:flex;flex-direction:column;gap:8px}
+.mk-ok{color:var(--ok);font-weight:700}
+.mk-bad{color:var(--bad);font-weight:700}
+
+/* cases */
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:12px}
+.case-card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 16px;display:flex;flex-direction:column;gap:8px;text-align:left;cursor:pointer;min-height:100%}
+.case-card:hover{border-color:var(--neel)}
+.case-card .t{font-weight:700;line-height:1.35}
+.gen-card{background:var(--neel-soft);border-color:transparent}
+.facts{display:grid;grid-template-columns:max-content 1fr;gap:4px 14px;font-size:.95rem}
+.facts dt{color:var(--ink-2)}
+.facts dd{margin:0;font-weight:500}
+.chart-wrap{display:flex;gap:16px;flex-wrap:wrap;align-items:flex-start}
+.chart{width:100%;max-width:300px;height:auto;flex:none}
+.chart .ln{stroke:var(--ink-2);stroke-width:1.2;fill:none}
+.chart .hl{fill:var(--haldi-soft)}
+.chart .lg{fill:var(--neel-soft)}
+.chart .sg{fill:var(--ink-2);font-size:11px;font-family:var(--f-body)}
+.chart .pl{fill:var(--ink);font-size:13px;font-weight:700;font-family:var(--f-body)}
+.legend{font-size:.82rem;color:var(--ink-2);line-height:1.7;max-width:260px}
+.step-done{opacity:.85}
+.sumbox{display:flex;flex-direction:column;gap:6px}
+.sumbox h3{display:flex;gap:8px;align-items:center}
+.sumbox.warn{background:var(--bad-soft);border-color:transparent}
+.sumbox.say{background:var(--haldi-soft);border-color:transparent}
+
+/* path */
+ol.core{margin:0;padding-left:1.4em;display:flex;flex-direction:column;gap:4px}
+ul.plain{margin:0;padding-left:1.2em;display:flex;flex-direction:column;gap:6px}
+.path-card{display:flex;flex-direction:column;gap:12px}
+.path-card .meta{display:grid;grid-template-columns:1fr;gap:10px}
+@media (min-width:700px){.path-card .meta{grid-template-columns:1fr 1fr}}
+.center{text-align:center}
+.confirm{background:var(--bad-soft);border-radius:12px;padding:12px 14px;display:flex;flex-direction:column;gap:10px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+
+<div id="root" data-lang="hg">
+  <header class="top">
+    <div class="wrap top-in">
+      <div class="brand">
+        <svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true"><rect x="2" y="2" width="32" height="32" rx="3" fill="none" style="stroke:var(--neel)" stroke-width="2"/><path d="M18 5 L31 18 L18 31 L5 18 Z" fill="none" style="stroke:var(--haldi)" stroke-width="2"/><circle cx="18" cy="18" r="3" style="fill:var(--neel)"/></svg>
+        <div><b>विद्या अभ्यास</b><small id="brand-sub">Shastra drill deck</small></div>
+      </div>
+      <div class="seg" role="group" aria-label="Language" id="langseg">
+        <button type="button" data-act="lang:hg" aria-pressed="true">Hinglish</button>
+        <button type="button" data-act="lang:hi" aria-pressed="false">हिंदी</button>
+        <button type="button" data-act="lang:sa" aria-pressed="false">संस्कृतम्</button>
+      </div>
+    </div>
+    <nav class="tabs" aria-label="Sections"><div class="row" id="tabs"></div></nav>
+  </header>
+  <main class="wrap" id="app" aria-live="polite"><p class="muted">Prashn-kosh khul raha hai...</p></main>
+</div>
+
+<script>
+(() => {
+"use strict";
+const KEY = "vidya-abhyas-v1";
+const LI = { hg: 0, hi: 1, sa: 2 };
+const root = document.getElementById("root");
+const app = document.getElementById("app");
+
+/* ---------- UI strings: "Hinglish|हिंदी|संस्कृतम्" ---------- */
+const U = {
+  brandSub: "Shastra drill deck|शास्त्र ड्रिल डेक|शास्त्राभ्यासपेटिका",
+  pragati: "Pragati|प्रगति|प्रगतिः", seekho: "Seekho|सीखो|अध्ययनम्", pariksha: "Pariksha|परीक्षा|परीक्षा", prayog: "Prayog|प्रयोग|प्रयोगः", path: "80/20 Path|80/20 पथ|मार्गः",
+  mastery: "Kul nipunata|कुल निपुणता|सम्पूर्णं नैपुण्यम्", masteryHelp: "Jo prashn lagatar sahi kiye|जो प्रश्न लगातार सही किए|निरन्तरं शुद्धाः प्रश्नाः",
+  accuracy: "Sahi uttar|सही उत्तर|शुद्धोत्तराणि", seen: "Prashn dekhe|प्रश्न देखे|दृष्टाः प्रश्नाः", streak: "Lagatar din|लगातार दिन|निरन्तरदिनानि", casesDone: "Prayog kiye|प्रयोग किए|कृताः प्रयोगाः",
+  today: "Aaj ka abhyas: 10 prashn|आज का अभ्यास: 10 प्रश्न|अद्यतनाभ्यासः: १० प्रश्नाः", examCta: "Pariksha dein|परीक्षा दें|परीक्षां ददातु",
+  subjects: "Vishay aur khand|विषय और खंड|विषयाः खण्डाश्च", learnBtn: "Seekho|सीखो|पठ", testBtn: "Pariksha|परीक्षा|परीक्षा",
+  weak: "Kamzor khand: pehle inhe dohrayein|कमज़ोर खंड: पहले इन्हें दोहराएं|दुर्बलखण्डाः: प्रथमम् एतान् पुनः पठ",
+  noWeak: "Abhi koi kamzor khand nahi. Kisi khand mein 3 se zyada prashn karne par yahan 70% se kam wale dikhenge.|अभी कोई कमज़ोर खंड नहीं। किसी खंड में 3 से ज़्यादा प्रश्न करने पर यहाँ 70% से कम वाले दिखेंगे।|सम्प्रति दुर्बलखण्डः नास्ति।",
+  examHist: "Pichhli parikshayen|पिछली परीक्षाएं|पूर्वपरीक्षाः", noExam: "Abhi tak koi pariksha nahi di.|अभी तक कोई परीक्षा नहीं दी।|अद्यावधि परीक्षा न दत्ता।",
+  live: "Anant abhyas ka score|अनंत अभ्यास का स्कोर|अनन्ताभ्यासाङ्काः",
+  saveCloud: "Pragati aapke Claude account mein save ho rahi hai, har device par milegi.|प्रगति आपके Claude अकाउंट में सेव हो रही है, हर डिवाइस पर मिलेगी।|प्रगतिः भवतः Claude-खाते रक्ष्यते।",
+  saveLocal: "Pragati is device ke browser mein save ho rahi hai.|प्रगति इस डिवाइस के ब्राउज़र में सेव हो रही है।|प्रगतिः अस्मिन् उपकरणे रक्ष्यते।",
+  saveWait: "Account se jod rahe hain...|अकाउंट से जोड़ रहे हैं...|खातेन योज्यते...",
+  reset: "Pragati mitayein|प्रगति मिटाएं|प्रगतिं मार्जयतु", resetQ: "Saare score, pariksha aur prayog ka itihaas mit jayega. Pakka?|सारे स्कोर, परीक्षा और प्रयोग का इतिहास मिट जाएगा। पक्का?|सर्वम् इतिहासं नश्यति। निश्चितम्?",
+  yesReset: "Haan, mitao|हाँ, मिटाओ|आम्, मार्जय", cancel: "Rehne do|रहने दो|न", allSubj: "Sab vishay|सब विषय|सर्वे विषयाः", allSec: "Sab khand|सब खंड|सर्वे खण्डाः",
+  pickSubj: "Vishay chuniye|विषय चुनिए|विषयं चिनोतु", pickSec: "Khand chuniye|खंड चुनिए|खण्डं चिनोतु", onlyWrong: "Sirf pehle galat hue|सिर्फ़ पहले गलत हुए|केवलं पूर्वम् अशुद्धाः",
+  start: "Shuru karein|शुरू करें|आरभताम्", next: "Agla|अगला|अग्रिमः", prev: "Pichhla|पिछला|पूर्वः",
+  correct: "Sahi!|सही!|शुद्धम्!", wrong: "Galat. Sahi uttar:|गलत। सही उत्तर:|अशुद्धम्। शुद्धम् उत्तरम्:", why: "Kyun?|क्यों?|कुतः?", mool: "Mool shloka|मूल श्लोक|मूलश्लोकः", hindiExp: "Hindi vyakhya|हिंदी व्याख्या|हिन्दीव्याख्या",
+  q: "Prashn|प्रश्न|प्रश्नः", done: "Satra poora|सत्र पूरा|सत्रं पूर्णम्", again: "Naye 10 prashn|नए 10 प्रश्न|नूतनाः १० प्रश्नाः", redo: "Galat wale dobara|गलत वाले दोबारा|अशुद्धान् पुनः", toDash: "Pragati dekhein|प्रगति देखें|प्रगतिं पश्यतु", quit: "Band karein|बंद करें|समापयतु",
+  learnIntro: "MCQ chuniye: turant pata chalega sahi kaunsa hai aur kyun. Galat prashn isi satra mein dobara aayega.|MCQ चुनिए: तुरंत पता चलेगा सही कौन सा है और क्यों। गलत प्रश्न इसी सत्र में दोबारा आएगा।|विकल्पं चिनोतु: शुद्धं कुतः इति सद्यः ज्ञास्यति।",
+  examIntro: "Pariksha mein uttar baad mein dikhenge. Jama karne par har prashn ka sahi uttar aur kaaran milega.|परीक्षा में उत्तर बाद में दिखेंगे। जमा करने पर हर प्रश्न का सही उत्तर और कारण मिलेगा।|परीक्षायाम् उत्तराणि अन्ते दृश्यन्ते।",
+  saNote: "Sanskrit mode: prashn aur vikalp Sanskrit mein; vyakhya mool shloka aur Hindi mein. Prayog (case) Hindi mein dikhte hain.|संस्कृत मोड: प्रश्न और विकल्प संस्कृत में; व्याख्या मूल श्लोक और हिंदी में। प्रयोग (केस) हिंदी में दिखते हैं।|संस्कृतमोदः: प्रश्नाः विकल्पाश्च संस्कृते; व्याख्या मूलश्लोकेन हिन्द्या च। प्रयोगाः हिन्द्याम्।",
+  count: "Kitne prashn|कितने प्रश्न|कति प्रश्नाः", timer: "Samay seema (45 sec har prashn)|समय सीमा (45 सेकंड हर प्रश्न)|कालसीमा (प्रतिप्रश्नं ४५ क्षणाः)", on: "Haan|हाँ|आम्", off: "Nahi|नहीं|न",
+  submit: "Jama karein|जमा करें|समर्पयतु", leftQ: "{n} prashn baaki hain. Phir bhi jama karein?|{n} प्रश्न बाकी हैं। फिर भी जमा करें?|{n} प्रश्नाः अवशिष्टाः। तथापि समर्पयतु?", yesSubmit: "Haan, jama karo|हाँ, जमा करो|आम्, समर्पय",
+  result: "Parinam|परिणाम|परिणामः", bySec: "Khand anusaar|खंड अनुसार|खण्डशः", review: "Har prashn ki samiksha|हर प्रश्न की समीक्षा|प्रतिप्रश्नं समीक्षा", yours: "Aapka uttar|आपका उत्तर|भवतः उत्तरम्", right: "Sahi uttar|सही उत्तर|शुद्धम् उत्तरम्", skipped: "Chhoda|छोड़ा|त्यक्तम्", newExam: "Nayi pariksha|नई परीक्षा|नूतना परीक्षा", timeTaken: "Samay|समय|कालः",
+  g1: "Uttam|उत्तम|उत्तमम्", g2: "Achha|अच्छा|साधु", g3: "Theek, aur abhyas|ठीक, और अभ्यास|मध्यमम्", g4: "Is khand ko dobara seekhein|इस खंड को दोबारा सीखें|पुनः पठ",
+  gens: "Anant abhyas: har baar naya prashn|अनंत अभ्यास: हर बार नया प्रश्न|अनन्ताभ्यासः: प्रतिवारं नूतनः प्रश्नः",
+  gKundali: "Live Kundali|लाइव कुंडली|सजीवकुण्डली", gKundaliD: "Har baar nayi kundali: rashi, swami, bhava, drishti, yoga, manglik|हर बार नई कुंडली: राशि, स्वामी, भाव, दृष्टि, योग, मांगलिक|प्रतिवारं नूतनं जातकम्",
+  gNaam: "Naam se Rashi|नाम से राशि|नाम्नः राशिः", gNaamD: "Naam ka pehla akshar → nakshatra charan → rashi|नाम का पहला अक्षर → नक्षत्र चरण → राशि|प्रथमाक्षरात् नक्षत्रचरणं राशिश्च",
+  gAnk: "Ank Abhyas|अंक अभ्यास|अङ्काभ्यासः", gAnkD: "Janm tithi se mulank, bhagyank aur graha|जन्म तिथि से मूलांक, भाग्यांक और ग्रह|जन्मतिथेः मूलाङ्कः भाग्याङ्कः ग्रहश्च",
+  cases: "Case studies (asli jaisi sthiti)|केस स्टडी (असली जैसी स्थिति)|प्रयोगाः (यथार्थवत्)", steps: "charan|चरण|चरणाः", newC: "Naya|नया|नूतनः", best: "Sarvottam|सर्वोत्तम|श्रेष्ठम्",
+  step: "Charan|चरण|चरणः", facts: "Tathya|तथ्य|तथ्यानि", guru: "Guru ki vyakhya|गुरु की व्याख्या|गुरुव्याख्या", bolein: "Vyakti se kya bolein|व्यक्ति से क्या बोलें|जनं प्रति किं वदेत्", savdhan: "Saavdhani|सावधानी|सावधानता",
+  back: "Wapas|वापस|प्रतिगच्छतु", caseScore: "Pehli koshish mein sahi|पहली कोशिश में सही|प्रथमप्रयासे शुद्धाः", restart: "Dobara karein|दोबारा करें|पुनः करोतु", finish: "Nishkarsh dekhein|निष्कर्ष देखें|निष्कर्षं पश्यतु",
+  nextQ: "Agla prashn|अगला प्रश्न|अग्रिमः प्रश्नः", score: "Score|स्कोर|अङ्काः", lagna: "Lagna|लग्न|लग्नम्", legend: "Sanket|संकेत|सङ्केताः", house: "Bhav|भाव|भावः",
+  pathIntro: "Har vidya ka woh 20% jo zyadatar logon ki samasya mein kaam aata hai, seekhne ke kram mein. Har khand ka score yahan bhi dikhta hai.|हर विद्या का वह 20% जो ज़्यादातर लोगों की समस्या में काम आता है, सीखने के क्रम में। हर खंड का स्कोर यहाँ भी दिखता है।|प्रतिविद्यं तत् विंशतिप्रतिशतं यत् बहूनां समस्यासु उपयुज्यते।",
+  method: "Abhyas ki vidhi|अभ्यास की विधि|अभ्यासविधिः", core: "Pehle yeh seekho (kram se)|पहले यह सीखो (क्रम से)|प्रथमं क्रमेण पठ", books: "Granth|ग्रंथ|ग्रन्थाः", practice: "Roz ka abhyas|रोज़ का अभ्यास|दैनिकाभ्यासः",
+  redflags: "Turant doctor ya 112: kabhi intezaar nahi|तुरंत डॉक्टर या 112: कभी इंतज़ार नहीं|सद्यः वैद्यः ११२ वा",
+  ethics: "Imaandari aur kanoon|ईमानदारी और कानून|सत्यता नियमश्च", mastered: "nipun|निपुण|निपुणाः", loadFail: "Prashn-kosh load nahi hua. Page dobara kholiye.|प्रश्न-कोश लोड नहीं हुआ। पेज दोबारा खोलिए।|प्रश्नकोशः न प्राप्तः।",
+  yes: "Haan|हाँ|आम्", no: "Nahi|नहीं|न", mixed: "Sab vishay mila kar|सब विषय मिला कर|सर्वविषयमिश्रः"
+};
+
+/* ---------- helpers ---------- */
+let S = load();
+const pick = (s, i) => { const p = String(s).split("|"); return (p[i] != null ? p[i] : (p[1] != null ? p[1] : p[0])).trim(); };
+const T = (s) => s == null ? "" : pick(s, LI[S.lang]);
+const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const t = (s) => esc(T(s));
+const u = (k) => t(U[k]);
+const DEV = "०१२३४५६७८९";
+const N = (x) => S.lang === "sa" ? String(x).replace(/[0-9]/g, (d) => DEV[d]) : String(x);
+const LET = { hg: ["A", "B", "C", "D", "E"], hi: ["क", "ख", "ग", "घ", "ङ"], sa: ["क", "ख", "ग", "घ", "ङ"] };
+const rnd = (n) => Math.floor(Math.random() * n);
+const shuffle = (a) => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = rnd(i + 1); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+const pct = (a, b) => b ? Math.round((100 * a) / b) : 0;
+const SRC_HI = [[/\bChi\./g, "चि."], [/\bCh\./g, "च."], [/\bSu\./g, "सू."], [/\bVi\./g, "वि."], [/\bSi\./g, "सि."], [/\bNi\./g, "नि."], [/\bIndriya\b/g, "इन्द्रिय"], [/\bAV\b/g, "अथर्व"], [/\bAshtanga Hridaya\b/g, "अष्टांग हृदय"], [/\bSharangdhara\b/g, "शार्ङ्गधर"], [/\bPurva\b/g, "पूर्व"], [/\bYogaratnakara\b/g, "योगरत्नाकर"]];
+const srcText = (s) => { let x = T(s); if (S.lang !== "hg") SRC_HI.forEach(([r, v]) => { x = x.replace(r, v); }); return N(x); };
+const ICON = {
+  pragati: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>',
+  seekho: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5h7a2 2 0 0 1 2 2v13a2 2 0 0 0-2-2H3zM21 5h-7a2 2 0 0 0-2 2v13a2 2 0 0 1 2-2h7z"/></svg>',
+  pariksha: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h3"/></svg>',
+  prayog: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l9 9-9 9-9-9z"/><circle cx="12" cy="12" r="2"/></svg>',
+  path: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 21V4M5 4h11l-2 4 2 4H5"/></svg>'
+};
+const TABS = ["pragati", "seekho", "pariksha", "prayog", "path"];
+
+/* ---------- state + storage ---------- */
+function fresh() { return { v: 1, lang: "hg", items: {}, exams: [], cases: {}, gen: { kundali: { c: 0, w: 0 }, naam: { c: 0, w: 0 }, ank: { c: 0, w: 0 } }, days: [], updated: 0 }; }
+function load() {
+  try { const raw = localStorage.getItem(KEY); if (raw) { const d = JSON.parse(raw); if (d && d.v === 1) return Object.assign(fresh(), d); } } catch (e) { /* storage blocked */ }
+  return fresh();
+}
+function saveLocal() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) { /* storage blocked */ } }
+function save() { S.updated = Date.now(); saveLocal(); queuePush(); }
+function dayKey(d) { return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0"); }
+function touchDay() { const k = dayKey(new Date()); if (!S.days.includes(k)) { S.days.push(k); if (S.days.length > 400) S.days = S.days.slice(-400); } }
+function streak() { const set = new Set(S.days); const d = new Date(); let n = 0; if (!set.has(dayKey(d))) d.setDate(d.getDate() - 1); while (set.has(dayKey(d))) { n++; d.setDate(d.getDate() - 1); } return n; }
+const mastered = (r) => !!r && (r.s >= 2 || (r.c >= 1 && r.w === 0));
+function record(id, ok) { const r = S.items[id] || { c: 0, w: 0, s: 0, t: 0 }; if (ok) { r.c++; r.s++; } else { r.w++; r.s = 0; } r.t = Date.now(); S.items[id] = r; touchDay(); }
+function merge(a, b) {
+  const o = fresh(); o.lang = a.lang || "hg";
+  const ai = a.items || {}, bi = b.items || {};
+  new Set([...Object.keys(ai), ...Object.keys(bi)]).forEach((k) => { const x = ai[k], y = bi[k]; o.items[k] = !x ? y : !y ? x : (x.t >= y.t ? x : y); });
+  const ex = new Map(); [...(a.exams || []), ...(b.exams || [])].forEach((e) => ex.set(e.id, e)); o.exams = [...ex.values()].sort((p, q) => q.t - p.t).slice(0, 30);
+  const ac = a.cases || {}, bc = b.cases || {};
+  new Set([...Object.keys(ac), ...Object.keys(bc)]).forEach((k) => { const x = ac[k], y = bc[k]; if (!x || !y) { o.cases[k] = x || y; return; } const n = x.t >= y.t ? x : y; o.cases[k] = Object.assign({}, n, { best: Math.max(x.best || 0, y.best || 0), runs: Math.max(x.runs || 0, y.runs || 0) }); });
+  ["kundali", "naam", "ank"].forEach((k) => { const x = (a.gen || {})[k] || { c: 0, w: 0 }, y = (b.gen || {})[k] || { c: 0, w: 0 }; o.gen[k] = (x.c + x.w) >= (y.c + y.w) ? x : y; });
+  o.days = [...new Set([...(a.days || []), ...(b.days || [])])].sort().slice(-400);
+  o.updated = Math.max(a.updated || 0, b.updated || 0);
+  return o;
+}
+
+/* ---------- cloud sync (per-viewer private doc), falls back to this browser ---------- */
+const sync = { mode: "wait", ref: null, writing: false, dirty: false, timer: null };
+function paintSync() { const el = document.getElementById("syncnote"); if (el) el.textContent = T(U[sync.mode === "cloud" ? "saveCloud" : sync.mode === "wait" ? "saveWait" : "saveLocal"]); }
+function queuePush(now) { if (!sync.ref) return; sync.dirty = true; clearTimeout(sync.timer); sync.timer = setTimeout(push, now ? 0 : 1500); }
+async function push() {
+  if (!sync.ref || sync.writing || !sync.dirty) return;
+  sync.writing = true; sync.dirty = false;
+  try { await sync.ref.set({ state: JSON.parse(JSON.stringify(S)), at: Date.now() }); }
+  catch (e) {
+    const c = e && e.code;
+    if (c === "invalid_argument" || c === "revoked" || c === "not_granted" || c === "capability_disabled" || c === "quota_exceeded") { sync.ref = null; sync.mode = "local"; paintSync(); }
+    else sync.dirty = true;
+  }
+  sync.writing = false;
+  if (sync.dirty && sync.ref) sync.timer = setTimeout(push, 4000);
+}
+function withTimeout(p, ms) { return Promise.race([p, new Promise((_, rej) => setTimeout(() => rej({ code: "timeout" }), ms))]); }
+async function initSync() {
+  try {
+    if (!window.claude || typeof window.claude.use !== "function") { sync.mode = "local"; paintSync(); return; }
+    const [db, user] = await Promise.all([window.claude.use("db"), window.claude.use("user")]);
+    if (!db || !user) { sync.mode = "local"; paintSync(); return; }
+    const uid = await user.id();
+    if (!uid) { sync.mode = "local"; paintSync(); return; }
+    const ref = db.doc("data/users/" + uid + "/progress");
+    const snap = await withTimeout(ref.get(), 10000);
+    const remote = snap && snap.exists && snap.data() && snap.data().state ? snap.data().state : null;
+    sync.ref = ref; sync.mode = "cloud";
+    if (remote) {
+      const before = JSON.stringify(S);
+      S = merge(S, remote); saveLocal();
+      if (JSON.stringify(S) !== before) render();
+      const r = JSON.stringify(merge(fresh(), remote)), m = JSON.stringify(merge(fresh(), S));
+      if (r !== m) queuePush(true);
+    } else if (Object.keys(S.items).length || S.exams.length || Object.keys(S.cases).length) queuePush(true);
+    paintSync();
+  } catch (e) { sync.ref = null; sync.mode = "local"; paintSync(); }
+}
+
+/* ---------- bank ---------- */
+let BANK = null; const SUBJ = {}, ITEM = {}, SECOF = {}, CASE = {};
+function indexBank(b) {
+  BANK = b;
+  b.subjects.forEach((s) => { SUBJ[s.id] = s; s.sections.forEach((sec) => sec.items.forEach((it) => { ITEM[it.id] = it; SECOF[it.id] = { s, sec }; })); s.cases.forEach((c) => { CASE[c.id] = Object.assign({ subj: s.id }, c); }); });
+}
+function pool(subj, sec) { const out = []; BANK.subjects.forEach((s) => { if (subj !== "all" && s.id !== subj) return; s.sections.forEach((x) => { if (sec !== "all" && x.id !== sec) return; x.items.forEach((i) => out.push(i.id)); }); }); return out; }
+function stats(ids) { let seen = 0, m = 0, c = 0, w = 0; ids.forEach((id) => { const r = S.items[id]; if (r) { seen++; c += r.c; w += r.w; if (mastered(r)) m++; } }); return { n: ids.length, seen, m, c, w, acc: c + w ? pct(c, c + w) : null, pct: pct(m, ids.length) }; }
+function accPill(acc) { if (acc == null) return '<span class="pill">—</span>'; const cls = acc >= 80 ? "ok" : acc >= 60 ? "mid" : "bad"; return `<span class="pill ${cls} num">${N(acc)}%</span>`; }
+function scopeName(subj, sec) { if (subj === "all") return T(U.mixed); const s = SUBJ[subj]; if (!s) return ""; if (sec === "all") return T(s.name); const x = s.sections.find((y) => y.id === sec); return T(s.name) + " · " + (x ? T(x.name) : ""); }
+
+/* ---------- view state ---------- */
+const V = { tab: "pragati", learn: { subj: "all", sec: "all", wrongOnly: false }, exam: { subj: "all", sec: "all", n: 10, timer: false }, resetAsk: false, open: {} };
+let learn = null, exam = null, kase = null, gen = null, examTick = null;
+
+/* ---------- render shell ---------- */
+function paintChrome() {
+  root.setAttribute("data-lang", S.lang);
+  document.documentElement.lang = S.lang === "hg" ? "en-IN" : S.lang === "hi" ? "hi" : "sa";
+  document.getElementById("brand-sub").textContent = T(U.brandSub);
+  document.querySelectorAll("#langseg button").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.act === "lang:" + S.lang)));
+  document.getElementById("tabs").innerHTML = TABS.map((k) => `<a href="#${k}" data-act="tab:${k}" ${V.tab === k ? 'aria-current="page"' : ""}>${ICON[k]}<span>${u(k)}</span></a>`).join("");
+}
+function render() {
+  paintChrome();
+  if (!BANK) return;
+  const f = { pragati: viewDash, seekho: viewLearn, pariksha: viewExam, prayog: viewCases, path: viewPath }[V.tab] || viewDash;
+  app.innerHTML = f();
+  paintSync();
+}
+
+/* ---------- dashboard ---------- */
+function ring(p) {
+  const r = 40, c = 2 * Math.PI * r, d = (c * p) / 100;
+  return `<svg class="ring" width="104" height="104" viewBox="0 0 104 104" role="img" aria-label="${N(p)}%"><circle cx="52" cy="52" r="${r}" fill="none" style="stroke:var(--surface-2)" stroke-width="11"/>${p > 0 ? `<circle cx="52" cy="52" r="${r}" fill="none" style="stroke:var(--haldi)" stroke-width="11" stroke-linecap="round" stroke-dasharray="${d} ${c}" transform="rotate(-90 52 52)"/>` : ""}<text x="52" y="59" text-anchor="middle" font-size="22" font-weight="700" style="fill:var(--ink);font-family:var(--f-body)">${N(p)}%</text></svg>`;
+}
+function meter(st) {
+  return `<div class="meter"><div class="bar" role="img" aria-label="${N(st.pct)}%"><i style="width:${st.pct}%"></i></div><div class="row num"><span>${N(st.m)}/${N(st.n)} ${u("mastered")}</span>${accPill(st.acc)}</div></div>`;
+}
+function viewDash() {
+  const all = stats(pool("all", "all"));
+  const totalCases = Object.keys(CASE).length, doneCases = Object.keys(S.cases).filter((k) => CASE[k]).length;
+  const weak = [];
+  BANK.subjects.forEach((s) => s.sections.forEach((x) => { const st = stats(x.items.map((i) => i.id)); if (st.c + st.w >= 3 && st.acc < 70) weak.push({ s, x, st }); }));
+  weak.sort((a, b) => a.st.acc - b.st.acc);
+  const g = S.gen, gp = (k) => g[k].c + g[k].w ? `${N(pct(g[k].c, g[k].c + g[k].w))}% <span class="muted small">(${N(g[k].c)}/${N(g[k].c + g[k].w)})</span>` : "—";
+  return `<div class="stack-lg">
+  <section class="hero">
+    ${ring(all.pct)}
+    <div class="stack">
+      <div><div class="label">${u("mastery")}</div><p class="muted small">${u("masteryHelp")}: ${N(all.m)}/${N(all.n)}</p></div>
+      <div class="row"><button class="btn" data-act="today">${u("today")}</button><button class="btn ghost" data-act="tab:pariksha">${u("examCta")}</button></div>
+    </div>
+  </section>
+  <section class="tiles">
+    <div class="tile"><b>${all.acc == null ? "—" : N(all.acc) + "%"}</b><span>${u("accuracy")}</span></div>
+    <div class="tile"><b>${N(all.seen)}<span class="muted small">/${N(all.n)}</span></b><span>${u("seen")}</span></div>
+    <div class="tile"><b>${N(streak())}</b><span>${u("streak")}</span></div>
+    <div class="tile"><b>${N(doneCases)}<span class="muted small">/${N(totalCases)}</span></b><span>${u("casesDone")}</span></div>
+  </section>
+  <section class="stack">
+    <h2>${u("subjects")}</h2>
+    ${BANK.subjects.map((s) => {
+      const st = stats(pool(s.id, "all"));
+      return `<details class="subj" data-subj="${s.id}" ${V.open[s.id] ? "open" : ""}>
+        <summary><div><div class="subj-name">${t(s.name)}</div><div class="subj-tag">${t(s.tag)}</div></div>${meter(st)}<svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></summary>
+        <div class="secs">${s.sections.map((x) => { const xs = stats(x.items.map((i) => i.id)); return `<div class="sec-row"><div>${t(x.name)}</div>${meter(xs)}<div class="acts"><button class="btn small" data-act="go-learn:${s.id}:${x.id}">${u("learnBtn")}</button><button class="btn small ghost" data-act="go-exam:${s.id}:${x.id}">${u("testBtn")}</button></div></div>`; }).join("")}</div>
+      </details>`;
+    }).join("")}
+  </section>
+  <section class="grid2">
+    <div class="card stack"><h3>${u("weak")}</h3>${weak.length ? `<div class="list">${weak.slice(0, 5).map((w) => `<div><span>${t(w.s.name)} · ${t(w.x.name)}</span><span class="row" style="flex-wrap:nowrap">${accPill(w.st.acc)}<button class="btn small" data-act="go-learn:${w.s.id}:${w.x.id}">${u("learnBtn")}</button></span></div>`).join("")}</div>` : `<p class="muted small">${u("noWeak")}</p>`}</div>
+    <div class="card stack"><h3>${u("examHist")}</h3>${S.exams.length ? `<div class="list">${S.exams.slice(0, 6).map((e) => `<div><span><span class="small muted num">${N(new Date(e.t).toLocaleDateString(S.lang === "hg" ? "en-IN" : "hi-IN", { day: "numeric", month: "short" }))}</span> · ${esc(scopeName(e.subj, e.sec))}</span>${accPill(pct(e.ok, e.n))}</div>`).join("")}</div>` : `<p class="muted small">${u("noExam")}</p>`}</div>
+  </section>
+  <section class="card stack">
+    <h3>${u("live")}</h3>
+    <div class="list"><div><span>${u("gKundali")}</span><span class="num">${gp("kundali")}</span></div><div><span>${u("gNaam")}</span><span class="num">${gp("naam")}</span></div><div><span>${u("gAnk")}</span><span class="num">${gp("ank")}</span></div></div>
+  </section>
+  <section class="stack">
+    <p class="muted small" id="syncnote"></p>
+    ${V.resetAsk ? `<div class="confirm"><p>${u("resetQ")}</p><div class="row"><button class="btn warn small" data-act="reset-yes">${u("yesReset")}</button><button class="btn ghost small" data-act="reset-no">${u("cancel")}</button></div></div>` : `<div><button class="btn ghost small" data-act="reset">${u("reset")}</button></div>`}
+  </section>
+</div>`;
+}
+
+/* ---------- shared question rendering ---------- */
+function optButtons(opts, order, state) {
+  // opts: raw strings; order: display->original; state: {picked (display idx), reveal, correct (original idx), act}
+  const L = LET[S.lang];
+  return `<div class="opts">${order.map((oi, di) => {
+    let cls = "", mk = "";
+    if (state.reveal) {
+      if (oi === state.correct) { cls = "ok"; mk = "✓"; }
+      else if (di === state.picked) { cls = "bad"; mk = "✗"; }
+      else cls = "dim";
+    } else if (di === state.picked) cls = "sel";
+    return `<button type="button" class="opt ${cls}" data-act="${state.act}:${di}" ${state.reveal ? "disabled" : ""}><span class="k">${L[di]}</span><span class="t">${t(opts[oi])}</span>${mk ? `<span class="mk" aria-hidden="true">${mk}</span>` : ""}</button>`;
+  }).join("")}</div>`;
+}
+function explain(it) {
+  const why = `<p>${esc(pick(it.w, S.lang === "hg" ? 0 : 1))}</p>`;
+  const sl = it.sl ? `<div class="shloka">${esc(it.sl)}</div>` : "";
+  const src = it.src ? `<p class="cite"><b>${S.lang === "hg" ? "Sandarbh" : "संदर्भ"}:</b> ${esc(srcText(it.src))}</p>` : "";
+  if (S.lang === "sa") return `${sl}<div><div class="label">${u("hindiExp")}</div>${why}</div>${src}`;
+  return `${why}${sl}${src}`;
+}
+
+/* ---------- learn ---------- */
+function buildQueue(ids, n, wrongOnly) {
+  const R = (id) => S.items[id];
+  let cand = ids;
+  if (wrongOnly) cand = ids.filter((id) => R(id) && R(id).w > 0 && !mastered(R(id)));
+  const unseen = shuffle(cand.filter((id) => !R(id)));
+  const weak = shuffle(cand.filter((id) => R(id) && !mastered(R(id))));
+  const strong = cand.filter((id) => R(id) && mastered(R(id))).sort((a, b) => R(a).t - R(b).t);
+  return [...weak.slice(0, 4), ...unseen, ...weak.slice(4), ...strong].slice(0, n);
+}
+function startLearn(subj, sec, wrongOnly, ids) {
+  const q = ids || buildQueue(pool(subj, sec), 10, wrongOnly);
+  if (!q.length) { learn = { empty: true, subj, sec }; return; }
+  learn = { subj, sec, queue: q.slice(), i: 0, order: shuffle(ITEM[q[0]].o.map((_, k) => k)), picked: null, ok: 0, answered: 0, wrong: [], requeued: new Set() };
+}
+function viewLearn() {
+  if (!learn || learn.empty) {
+    const L = V.learn, s = SUBJ[L.subj];
+    return `<div class="stack-lg">
+      <div class="stack"><h2>${u("seekho")}</h2><p class="muted">${u("learnIntro")}</p>${S.lang === "sa" ? `<p class="note">${u("saNote")}</p>` : ""}</div>
+      ${learn && learn.empty ? `<p class="note">${S.lang === "hg" ? "Is chunav mein koi prashn nahi mila. 'Sirf pehle galat hue' hata kar dekhein." : "इस चुनाव में कोई प्रश्न नहीं मिला। 'सिर्फ़ पहले गलत हुए' हटा कर देखें।"}</p>` : ""}
+      ${scopePicker("lp", L, true)}
+      <div><button class="btn" data-act="learn-start">${u("start")}</button></div>
+    </div>`;
+  }
+  const L = learn;
+  if (L.i >= L.queue.length) {
+    const p = pct(L.ok, L.answered);
+    return `<div class="stack-lg"><div class="qcard center"><div class="label">${u("done")}</div><div class="big-score">${N(L.ok)}/${N(L.answered)}</div><p>${accPill(p)}</p>
+      <div class="row" style="justify-content:center"><button class="btn" data-act="learn-again">${u("again")}</button>${L.wrong.length ? `<button class="btn ghost" data-act="learn-redo">${u("redo")} (${N(new Set(L.wrong).size)})</button>` : ""}<button class="btn ghost" data-act="tab:pragati">${u("toDash")}</button></div></div></div>`;
+  }
+  const id = L.queue[L.i], it = ITEM[id], where = SECOF[id];
+  const reveal = L.picked != null, ok = reveal && L.order[L.picked] === 0;
+  return `<div class="stack">
+    <div class="qhead"><span>${t(where.s.name)} · ${t(where.sec.name)}</span><span class="num">${u("q")} ${N(L.i + 1)}/${N(L.queue.length)} · ✓ ${N(L.ok)}</span></div>
+    <div class="progress"><div class="bar"><i style="width:${pct(L.i, L.queue.length)}%"></i></div></div>
+    <div class="qcard">
+      <p class="q-text">${t(it.q)}</p>
+      ${optButtons(it.o, L.order, { picked: L.picked, reveal, correct: 0, act: "learn-ans" })}
+      ${reveal ? `<div class="fb"><div class="fb-head ${ok ? "ok" : "bad"}">${ok ? u("correct") : u("wrong") + " " + t(it.o[0])}</div>${explain(it)}</div>
+      <div class="row between"><button class="btn ghost small" data-act="learn-quit">${u("quit")}</button><button class="btn" data-act="learn-next" id="nextbtn">${u("next")} →</button></div>` : `<div class="row"><button class="btn ghost small" data-act="learn-quit">${u("quit")}</button></div>`}
+    </div>
+  </div>`;
+}
+function scopePicker(prefix, L, withWrong) {
+  const s = SUBJ[L.subj];
+  return `<div class="stack">
+    <div class="stack"><div class="label">${u("pickSubj")}</div><div class="chips">
+      <button class="chip" data-act="${prefix}-subj:all" aria-pressed="${L.subj === "all"}">${u("allSubj")}</button>
+      ${BANK.subjects.map((x) => `<button class="chip" data-act="${prefix}-subj:${x.id}" aria-pressed="${L.subj === x.id}">${t(x.name)}</button>`).join("")}
+    </div></div>
+    ${s ? `<div class="stack"><div class="label">${u("pickSec")}</div><div class="chips">
+      <button class="chip" data-act="${prefix}-sec:all" aria-pressed="${L.sec === "all"}">${u("allSec")}</button>
+      ${s.sections.map((x) => `<button class="chip" data-act="${prefix}-sec:${x.id}" aria-pressed="${L.sec === x.id}">${t(x.name)}</button>`).join("")}
+    </div></div>` : ""}
+    ${withWrong ? `<div class="chips"><button class="chip" data-act="lp-wrong" aria-pressed="${L.wrongOnly}">${u("onlyWrong")}</button></div>` : ""}
+  </div>`;
+}
+
+/* ---------- exam ---------- */
+function startExam() {
+  const E = V.exam;
+  const ids = shuffle(pool(E.subj, E.sec)).slice(0, E.n);
+  if (!ids.length) return;
+  exam = { stage: "run", subj: E.subj, sec: E.sec, qs: ids.map((id) => ({ id, order: shuffle(ITEM[id].o.map((_, k) => k)) })), ans: ids.map(() => null), cur: 0, start: Date.now(), deadline: E.timer ? Date.now() + ids.length * 45000 : null, confirm: false };
+  clearInterval(examTick);
+  if (exam.deadline) examTick = setInterval(tickExam, 1000);
+}
+function fmt(ms) { const s = Math.max(0, Math.round(ms / 1000)); return N(String(Math.floor(s / 60)).padStart(2, "0") + ":" + String(s % 60).padStart(2, "0")); }
+function tickExam() {
+  if (!exam || exam.stage !== "run" || !exam.deadline) { clearInterval(examTick); return; }
+  const left = exam.deadline - Date.now();
+  const el = document.getElementById("exam-timer");
+  if (el) { el.textContent = fmt(left); el.classList.toggle("low", left < 60000); }
+  if (left <= 0) { submitExam(); render(); }
+}
+function submitExam() {
+  clearInterval(examTick);
+  const secs = {}; let ok = 0;
+  exam.qs.forEach((q, i) => {
+    const a = exam.ans[i], good = a != null && q.order[a] === 0;
+    if (good) ok++;
+    if (a != null) record(q.id, good);
+    const k = SECOF[q.id].s.id + "." + SECOF[q.id].sec.id;
+    secs[k] = secs[k] || [0, 0]; secs[k][1]++; if (good) secs[k][0]++;
+  });
+  exam.stage = "result"; exam.ok = ok; exam.end = Date.now(); exam.secs = secs; exam.openRev = {};
+  S.exams.unshift({ id: "e" + exam.start, t: exam.start, subj: exam.subj, sec: exam.sec, n: exam.qs.length, ok, dur: exam.end - exam.start, secs });
+  S.exams = S.exams.slice(0, 30); touchDay(); save();
+}
+function viewExam() {
+  if (!exam || exam.stage === "setup") {
+    const E = V.exam, n = pool(E.subj, E.sec).length;
+    return `<div class="stack-lg">
+      <div class="stack"><h2>${u("pariksha")}</h2><p class="muted">${u("examIntro")}</p>${S.lang === "sa" ? `<p class="note">${u("saNote")}</p>` : ""}</div>
+      ${scopePicker("ep", E, false)}
+      <div class="stack"><div class="label">${u("count")}</div><div class="chips">${[...new Set([10, 20, 30].map((k) => Math.min(k, n)))].map((k) => `<button class="chip" data-act="ep-n:${k}" aria-pressed="${Math.min(E.n, n) === k}">${N(k)}</button>`).join("")}</div></div>
+      <div class="stack"><div class="label">${u("timer")}</div><div class="chips"><button class="chip" data-act="ep-timer:1" aria-pressed="${E.timer}">${u("on")}</button><button class="chip" data-act="ep-timer:0" aria-pressed="${!E.timer}">${u("off")}</button></div></div>
+      <div><button class="btn" data-act="exam-start">${u("start")} (${N(Math.min(E.n, n))})</button></div>
+    </div>`;
+  }
+  if (exam.stage === "run") {
+    const X = exam, q = X.qs[X.cur], it = ITEM[q.id], left = X.ans.filter((a) => a == null).length;
+    return `<div class="stack">
+      <div class="qhead"><span>${esc(scopeName(X.subj, X.sec))}</span>${X.deadline ? `<span class="timer" id="exam-timer">${fmt(X.deadline - Date.now())}</span>` : ""}</div>
+      <div class="dots" aria-label="${u("q")}">${X.qs.map((_, i) => `<button class="dot ${X.ans[i] != null ? "done" : ""} ${i === X.cur ? "cur" : ""}" data-act="exam-go:${i}" aria-label="${u("q")} ${i + 1}">${N(i + 1)}</button>`).join("")}</div>
+      <div class="qcard">
+        <div class="qhead"><span>${t(SECOF[q.id].s.name)} · ${t(SECOF[q.id].sec.name)}</span><span class="num">${u("q")} ${N(X.cur + 1)}/${N(X.qs.length)}</span></div>
+        <p class="q-text">${t(it.q)}</p>
+        ${optButtons(it.o, q.order, { picked: X.ans[X.cur], reveal: false, correct: 0, act: "exam-ans" })}
+        <div class="row between"><button class="btn ghost small" data-act="exam-prev" ${X.cur === 0 ? "disabled" : ""}>← ${u("prev")}</button>
+        ${X.cur < X.qs.length - 1 ? `<button class="btn small" data-act="exam-next">${u("next")} →</button>` : `<button class="btn small" data-act="exam-submit">${u("submit")}</button>`}</div>
+      </div>
+      ${X.confirm ? `<div class="confirm"><p>${esc(T(U.leftQ).replace("{n}", N(left)))}</p><div class="row"><button class="btn small" data-act="exam-submit-yes">${u("yesSubmit")}</button><button class="btn ghost small" data-act="exam-submit-no">${u("cancel")}</button></div></div>` : `<div class="row between"><span class="muted small num">${N(X.qs.length - left)}/${N(X.qs.length)} ✓</span><button class="btn ghost small" data-act="exam-submit">${u("submit")}</button></div>`}
+    </div>`;
+  }
+  const X = exam, p = pct(X.ok, X.qs.length), grade = p >= 90 ? "g1" : p >= 75 ? "g2" : p >= 60 ? "g3" : "g4";
+  return `<div class="stack-lg">
+    <div class="qcard center"><div class="label">${u("result")} · ${esc(scopeName(X.subj, X.sec))}</div><div class="big-score">${N(X.ok)}/${N(X.qs.length)}</div><p>${accPill(p)} <b>${u(grade)}</b></p><p class="muted small">${u("timeTaken")}: ${fmt(X.end - X.start)}</p>
+    <div class="row" style="justify-content:center"><button class="btn" data-act="exam-new">${u("newExam")}</button><button class="btn ghost" data-act="tab:pragati">${u("toDash")}</button></div></div>
+    <section class="card stack"><h3>${u("bySec")}</h3><div class="list">${Object.entries(X.secs).map(([k, v]) => { const [si, xi] = k.split("."); const s = SUBJ[si], x = s.sections.find((y) => y.id === xi); return `<div><span>${t(s.name)} · ${t(x.name)}</span><span class="row" style="flex-wrap:nowrap"><span class="num small">${N(v[0])}/${N(v[1])}</span>${accPill(pct(v[0], v[1]))}</span></div>`; }).join("")}</div></section>
+    <section class="stack"><h3>${u("review")}</h3><div>${X.qs.map((q, i) => {
+      const it = ITEM[q.id], a = X.ans[i], good = a != null && q.order[a] === 0;
+      return `<details class="rev" ${!good ? "open" : ""}><summary><span class="${good ? "mk-ok" : "mk-bad"}">${good ? "✓" : "✗"}</span><span><b class="num">${N(i + 1)}.</b> ${t(it.q)}</span></summary>
+        <div class="body"><p><span class="muted">${u("yours")}:</span> <span class="${good ? "mk-ok" : "mk-bad"}">${a == null ? u("skipped") : t(it.o[q.order[a]])}</span></p>${good ? "" : `<p><span class="muted">${u("right")}:</span> <span class="mk-ok">${t(it.o[0])}</span></p>`}${explain(it)}</div></details>`;
+    }).join("")}</div></section>
+  </div>`;
+}
+
+/* ---------- jyotish data for charts + generators ---------- */
+const PL = { Su: "Surya|सूर्य|सूर्यः", Mo: "Chandra|चंद्र|चन्द्रः", Ma: "Mangal|मंगल|मङ्गलः", Me: "Budha|बुध|बुधः", Ju: "Guru|गुरु|गुरुः", Ve: "Shukra|शुक्र|शुक्रः", Sa: "Shani|शनि|शनिः", Ra: "Rahu|राहु|राहुः", Ke: "Ketu|केतु|केतुः" };
+const PLS = { Su: "Su|सू|सू", Mo: "Ch|चं|चं", Ma: "Ma|मं|मं", Me: "Bu|बु|बु", Ju: "Gu|गु|गु", Ve: "Sk|शु|शु", Sa: "Sa|श|श", Ra: "Ra|रा|रा", Ke: "Ke|के|के" };
+const PORDER = ["Su", "Mo", "Ma", "Me", "Ju", "Ve", "Sa", "Ra", "Ke"];
+const RA = ["Mesha|मेष|मेषः", "Vrishabha|वृषभ|वृषभः", "Mithuna|मिथुन|मिथुनम्", "Karka|कर्क|कर्कः", "Simha|सिंह|सिंहः", "Kanya|कन्या|कन्या", "Tula|तुला|तुला", "Vrishchika|वृश्चिक|वृश्चिकः", "Dhanu|धनु|धनुः", "Makara|मकर|मकरः", "Kumbha|कुंभ|कुम्भः", "Meena|मीन|मीनः"];
+const LORD = ["Ma", "Ve", "Me", "Mo", "Su", "Me", "Ve", "Ma", "Ju", "Sa", "Sa", "Ju"];
+const EXA = { Su: 0, Mo: 1, Ma: 9, Me: 5, Ju: 3, Ve: 11, Sa: 6 };
+const OWN = { Su: [4], Mo: [3], Ma: [0, 7], Me: [2, 5], Ju: [8, 11], Ve: [1, 6], Sa: [9, 10] };
+const w12 = (x) => ((x - 1) % 12 + 12) % 12 + 1;
+const HPOLY = { 1: "150,0 225,75 150,150 75,75", 2: "0,0 150,0 75,75", 3: "0,0 75,75 0,150", 4: "0,150 75,75 150,150 75,225", 5: "0,150 75,225 0,300", 6: "0,300 75,225 150,300", 7: "150,300 75,225 150,150 225,225", 8: "150,300 225,225 300,300", 9: "300,300 225,225 300,150", 10: "300,150 225,225 150,150 225,75", 11: "300,150 225,75 300,0", 12: "300,0 225,75 150,0" };
+const HPL = { 1: [150, 72], 2: [75, 26], 3: [26, 75], 4: [72, 150], 5: [26, 225], 6: [75, 272], 7: [150, 226], 8: [225, 272], 9: [274, 225], 10: [228, 150], 11: [274, 75], 12: [225, 26] };
+const HSG = { 1: [150, 136], 2: [75, 62], 3: [62, 79], 4: [134, 154], 5: [62, 229], 6: [75, 246], 7: [150, 172], 8: [225, 246], 9: [238, 229], 10: [166, 154], 11: [238, 79], 12: [225, 62] };
+const DIAMOND = { 1: 1, 4: 1, 7: 1, 10: 1 };
+function chartSVG(lagna, pmap, opt) {
+  opt = opt || {};
+  const byH = {}; PORDER.forEach((p) => { const h = pmap[p]; if (h) (byH[h] = byH[h] || []).push(T(PLS[p])); });
+  let s = `<svg class="chart" viewBox="-4 -4 308 308" role="img" aria-label="${u("lagna")} ${N(lagna)}">`;
+  s += `<polygon class="lg" points="${HPOLY[1]}"/>`;
+  if (opt.hl) [].concat(opt.hl).forEach((h) => { s += `<polygon class="hl" points="${HPOLY[h]}"/>`; });
+  s += `<rect class="ln" x="0" y="0" width="300" height="300"/><path class="ln" d="M0 0L300 300M300 0L0 300M150 0L300 150L150 300L0 150Z"/>`;
+  for (let h = 1; h <= 12; h++) {
+    if (!opt.onlyLagna || h === 1) { const [x, y] = HSG[h]; s += `<text class="sg" x="${x}" y="${y}" text-anchor="middle">${N(w12(lagna + h - 1))}</text>`; }
+    const list = byH[h] || []; if (!list.length) continue;
+    const per = DIAMOND[h] || list.length > 3 ? 2 : 1, lines = [];
+    for (let i = 0; i < list.length; i += per) lines.push(list.slice(i, i + per).join(" "));
+    const [cx, cy] = HPL[h], lh = 15, y0 = cy - ((lines.length - 1) * lh) / 2 + 4;
+    lines.forEach((ln, i) => { s += `<text class="pl" x="${cx}" y="${y0 + i * lh}" text-anchor="middle">${esc(ln)}</text>`; });
+  }
+  return s + "</svg>";
+}
+function chartBlock(lagna, pmap, opt) {
+  const leg = PORDER.map((p) => `${esc(T(PLS[p]))} = ${t(PL[p])}`).join(" · ");
+  return `<div class="chart-wrap">${chartSVG(lagna, pmap, opt)}<p class="legend"><b>${u("lagna")}:</b> ${N(lagna)} (${t(RA[lagna - 1])})<br>${S.lang === "hg" ? "Upar beech wala diamond = bhav 1; phir ulti ghadi ki disha mein 2, 3, 4..." : "ऊपर बीच वाला डायमंड = भाव 1; फिर उल्टी घड़ी की दिशा में 2, 3, 4..."}<br>${leg}</p></div>`;
+}
+
+/* ---------- cases ---------- */
+function viewCases() {
+  if (gen) return viewGen();
+  if (kase) return viewCase();
+  const gcard = (k, n, d) => `<button class="case-card gen-card" data-act="gen-open:${k}"><span class="t">${u(n)}</span><span class="small muted">${u(d)}</span><span class="small num">${u("score")}: ${S.gen[k].c + S.gen[k].w ? N(pct(S.gen[k].c, S.gen[k].c + S.gen[k].w)) + "% (" + N(S.gen[k].c) + "/" + N(S.gen[k].c + S.gen[k].w) + ")" : "—"}</span></button>`;
+  return `<div class="stack-lg">
+    <div class="stack"><h2>${u("prayog")}</h2><p class="muted">${u("gens")}</p></div>
+    <div class="grid2">${gcard("kundali", "gKundali", "gKundaliD")}${gcard("naam", "gNaam", "gNaamD")}${gcard("ank", "gAnk", "gAnkD")}</div>
+    <div class="stack"><h2>${u("cases")}</h2>${S.lang === "sa" ? `<p class="note">${u("saNote")}</p>` : ""}</div>
+    ${BANK.subjects.filter((s) => s.cases.length).map((s) => `<section class="stack"><h3>${t(s.name)}</h3><div class="grid2">${s.cases.map((c) => {
+      const r = S.cases[c.id];
+      return `<button class="case-card" data-act="case-open:${c.id}"><span class="t">${t(c.title)}</span><span class="small muted">${N(c.steps.length)} ${u("steps")}</span>${r ? `<span class="row">${accPill(r.best)}<span class="small muted">${u("best")}</span></span>` : `<span><span class="pill">${u("newC")}</span></span>`}</button>`;
+    }).join("")}</div></section>`).join("")}
+  </div>`;
+}
+function openCase(id) { const c = CASE[id]; if (!c) return; kase = { id, i: 0, picks: [], orders: c.steps.map((st) => shuffle(st.o.map((_, k) => k))), finished: false }; }
+function viewCase() {
+  const K = kase, c = CASE[K.id];
+  const stepHtml = (st, i) => {
+    const pickd = K.picks[i], reveal = pickd != null, ok = reveal && K.orders[i][pickd] === 0;
+    return `<div class="qcard ${reveal && i < K.i ? "step-done" : ""}">
+      <div class="label">${u("step")} ${N(i + 1)}/${N(c.steps.length)}</div>
+      <p class="q-text">${t(st.q)}</p>
+      ${optButtons(st.o, K.orders[i], { picked: pickd, reveal, correct: 0, act: "case-ans:" + i })}
+      ${reveal ? `<div class="fb"><div class="fb-head ${ok ? "ok" : "bad"}">${ok ? u("correct") : u("wrong") + " " + t(st.o[0])}</div><p>${esc(pick(st.w, S.lang === "hg" ? 0 : 1))}</p></div>` : ""}
+    </div>`;
+  };
+  const shown = c.steps.slice(0, K.i + 1).map(stepHtml).join("");
+  const cur = K.picks[K.i] != null;
+  const last = K.i === c.steps.length - 1;
+  const okN = K.picks.filter((p, i) => p != null && K.orders[i][p] === 0).length;
+  return `<div class="stack">
+    <div><button class="btn ghost small" data-act="case-back">← ${u("back")}</button></div>
+    <div class="stack"><div class="label">${t(SUBJ[c.subj].name)}</div><h2>${t(c.title)}</h2><p>${t(c.intro)}</p></div>
+    ${c.facts ? `<div class="card"><div class="label" style="margin-bottom:6px">${u("facts")}</div><dl class="facts">${c.facts.map(([k, v]) => `<dt>${t(k)}</dt><dd>${t(v)}</dd>`).join("")}</dl></div>` : ""}
+    ${c.chart ? `<div class="card">${chartBlock(c.chart.lagna, c.chart.p)}</div>` : ""}
+    ${shown}
+    ${cur && !K.finished ? `<div class="row" style="justify-content:flex-end">${last ? `<button class="btn" data-act="case-finish">${u("finish")}</button>` : `<button class="btn" data-act="case-next" id="nextbtn">${u("next")} →</button>`}</div>` : ""}
+    ${K.finished ? `<div class="qcard center"><div class="label">${u("caseScore")}</div><div class="big-score">${N(okN)}/${N(c.steps.length)}</div></div>
+      <div class="card sumbox"><h3>${u("guru")}</h3><p>${t(c.guru)}</p></div>
+      <div class="card sumbox say"><h3>${u("bolein")}</h3><p>${t(c.bolein)}</p></div>
+      <div class="card sumbox warn"><h3>${u("savdhan")}</h3><p>${t(c.savdhan)}</p></div>
+      <div class="row"><button class="btn" data-act="case-restart">${u("restart")}</button><button class="btn ghost" data-act="case-back">${u("back")}</button></div>` : ""}
+  </div>`;
+}
+
+/* ---------- generators ---------- */
+const L3 = (f) => [0, 1, 2].map(f).join("|");
+const P = (s, i) => pick(s, i);
+const fill = (tpl, v) => tpl.replace(/\{(\w+)\}/g, (_, k) => (v[k] != null ? v[k] : ""));
+function genKundali() {
+  const lagna = rnd(12) + 1, sg = {};
+  sg.Su = rnd(12) + 1; sg.Me = w12(sg.Su + [-1, 0, 0, 1][rnd(4)]); sg.Ve = w12(sg.Su + [-2, -1, 0, 1, 2][rnd(5)]);
+  ["Mo", "Ma", "Ju", "Sa", "Ra"].forEach((p) => { sg[p] = rnd(12) + 1; }); sg.Ke = w12(sg.Ra + 6);
+  const H = (p) => w12(sg[p] - lagna + 1), pmap = {}; PORDER.forEach((p) => { pmap[p] = H(p); });
+  const LN = (i) => P(RA[lagna - 1], i);
+  const types = ["sign", "lord", "lord", "house", "dignity", "dignity", "gaja", "manglik", "aspect", "aspect"];
+  if ([2, 4, 5, 7, 10, 11].includes(lagna)) types.push("yk", "yk");
+  const ty = types[rnd(types.length)];
+  let q, opts, why, hl = null, onlyLagna = false;
+  if (ty === "sign") {
+    const h = rnd(11) + 2, s = w12(lagna + h - 1); hl = h; onlyLagna = true;
+    const cand = [s, w12(s + 1), w12(s - 1), w12(s + 6)];
+    opts = cand.map((x) => RA[x - 1]);
+    q = L3((i) => fill(["Is kundali mein bhav {h} mein kaunsi rashi hai? (sirf lagna ka ank dikhaya hai)", "इस कुंडली में भाव {h} में कौन सी राशि है? (सिर्फ़ लग्न का अंक दिखाया है)", "अस्यां कुण्डल्यां {h} भावे कः राशिः?"][i], { h }));
+    why = L3((i) => fill(["Lagna mein {L} ({Ln}). Har agle bhav mein ank ek badhta hai: bhav {h} mein {s} = {Sn}.", "लग्न में {L} ({Ln})। हर अगले भाव में अंक एक बढ़ता है: भाव {h} में {s} = {Sn}।", "लग्न में {L} ({Ln})। हर अगले भाव में अंक एक बढ़ता है: भाव {h} में {s} = {Sn}।"][i], { L: lagna, Ln: LN(i), h, s, Sn: P(RA[s - 1], i) }));
+  } else if (ty === "lord") {
+    const h = rnd(12) + 1, s = w12(lagna + h - 1), lord = LORD[s - 1]; hl = h;
+    const others = shuffle(["Su", "Mo", "Ma", "Me", "Ju", "Ve", "Sa"].filter((x) => x !== lord)).slice(0, 3);
+    opts = [lord, ...others].map((x) => PL[x]);
+    q = L3((i) => fill(["Bhav {h} ka swami (bhavesh) kaun hai?", "भाव {h} का स्वामी (भावेश) कौन है?", "{h} भावस्य स्वामी कः?"][i], { h }));
+    why = L3((i) => fill(["Bhav {h} mein ank {s} = {Sn}. {Sn} ka swami {P}.", "भाव {h} में अंक {s} = {Sn}। {Sn} का स्वामी {P}।", "भाव {h} में अंक {s} = {Sn}। {Sn} का स्वामी {P}।"][i], { h, s, Sn: P(RA[s - 1], i), P: P(PL[lord], i) }));
+  } else if (ty === "house") {
+    const p = PORDER[rnd(9)], h = pmap[p];
+    const cand = [h, w12(h + 1), w12(h - 1), w12(h + 6)];
+    opts = cand.map((x) => L3((i) => fill(["Bhav {x}", "भाव {x}", "{x} भावः"][i], { x })));
+    q = L3((i) => fill(["{P} kis bhav mein baitha hai?", "{P} किस भाव में बैठा है?", "{P} कस्मिन् भावे स्थितः?"][i], { P: P(PL[p], i) }));
+    why = L3((i) => fill(["Upar beech wala diamond bhav 1, phir ulti ghadi ki disha (anticlockwise) mein ginti. {P} bhav {h} mein hai ({Sn} rashi).", "ऊपर बीच वाला डायमंड भाव 1, फिर उल्टी घड़ी की दिशा में गिनती। {P} भाव {h} में है ({Sn} राशि)।", "ऊपर बीच वाला डायमंड भाव 1, फिर उल्टी घड़ी की दिशा में गिनती। {P} भाव {h} में है ({Sn} राशि)।"][i], { P: P(PL[p], i), h, Sn: P(RA[sg[p] - 1], i) }));
+  } else if (ty === "dignity") {
+    const seven = ["Su", "Mo", "Ma", "Me", "Ju", "Ve", "Sa"];
+    const dig = (p) => { const s0 = sg[p] - 1; if (EXA[p] === s0) return 0; if ((EXA[p] + 6) % 12 === s0) return 1; if (OWN[p].includes(s0)) return 2; return 3; };
+    const special = seven.filter((p) => dig(p) !== 3);
+    const p = special.length && Math.random() < 0.7 ? special[rnd(special.length)] : seven[rnd(7)];
+    const d = dig(p); hl = pmap[p];
+    const names = ["Uchcha|उच्च|उच्चः", "Neecha|नीच|नीचः", "Swagrihi (apni rashi)|स्वगृही (अपनी राशि)|स्वगृही", "Saamanya (na uchcha, na neecha, na swa)|सामान्य (न उच्च, न नीच, न स्व)|सामान्यः"];
+    opts = [names[d], ...names.filter((_, k) => k !== d)];
+    q = L3((i) => fill(["Is kundali mein {P} ki avastha kya hai?", "इस कुंडली में {P} की अवस्था क्या है?", "अस्यां कुण्डल्यां {P} कीदृशः?"][i], { P: P(PL[p], i) }));
+    why = L3((i) => fill(["{P} {Sn} mein hai. {P}: uchcha {E}, neecha {D}, swa-rashi {O}.", "{P} {Sn} में है। {P}: उच्च {E}, नीच {D}, स्व-राशि {O}।", "{P} {Sn} में है। {P}: उच्च {E}, नीच {D}, स्व-राशि {O}।"][i], { P: P(PL[p], i), Sn: P(RA[sg[p] - 1], i), E: P(RA[EXA[p]], i), D: P(RA[(EXA[p] + 6) % 12], i), O: OWN[p].map((x) => P(RA[x], i)).join(", ") }));
+  } else if (ty === "gaja") {
+    const d = w12(sg.Ju - sg.Mo + 1), yes = [1, 4, 7, 10].includes(d); hl = [pmap.Mo, pmap.Ju];
+    opts = yes ? [U.yes, U.no] : [U.no, U.yes];
+    q = L3((i) => ["Kya is kundali mein Gajakesari yoga hai?", "क्या इस कुंडली में गजकेसरी योग है?", "अस्यां कुण्डल्यां गजकेसरीयोगः अस्ति वा?"][i]);
+    why = L3((i) => fill(["Chandra bhav {m} mein, Guru bhav {j} mein. Chandra se ginne par Guru {d}vein sthan par. Kendra (1, 4, 7, 10) {r}.", "चंद्र भाव {m} में, गुरु भाव {j} में। चंद्र से गिनने पर गुरु {d}वें स्थान पर। केंद्र (1, 4, 7, 10) {r}।", "चंद्र भाव {m} में, गुरु भाव {j} में। चंद्र से गिनने पर गुरु {d}वें स्थान पर। केंद्र (1, 4, 7, 10) {r}।"][i], { m: pmap.Mo, j: pmap.Ju, d, r: yes ? ["hai, isliye Gajakesari banta hai", "है, इसलिए गजकेसरी बनता है", "है, इसलिए गजकेसरी बनता है"][i] : ["nahi, isliye Gajakesari nahi", "नहीं, इसलिए गजकेसरी नहीं", "नहीं, इसलिए गजकेसरी नहीं"][i] }));
+  } else if (ty === "manglik") {
+    const h = pmap.Ma, yes = [1, 2, 4, 7, 8, 12].includes(h); hl = h;
+    opts = yes ? [U.yes, U.no] : [U.no, U.yes];
+    q = L3((i) => ["Lagna se dekhne par kya yeh kundali Manglik hai?", "लग्न से देखने पर क्या यह कुंडली मांगलिक है?", "लग्नात् इदं जातकं माङ्गलिकं वा?"][i]);
+    why = L3((i) => fill(["Mangal bhav {h} mein. Manglik bhav: 1, 2, 4, 7, 8, 12. {r} (Chandra aur Shukra se bhi dekhte hain, aur parihar bhi hote hain.)", "मंगल भाव {h} में। मांगलिक भाव: 1, 2, 4, 7, 8, 12। {r} (चंद्र और शुक्र से भी देखते हैं, और परिहार भी होते हैं।)", "मंगल भाव {h} में। मांगलिक भाव: 1, 2, 4, 7, 8, 12। {r}"][i], { h, r: yes ? ["Isliye haan.", "इसलिए हाँ।", "इसलिए हाँ।"][i] : ["Isliye nahi.", "इसलिए नहीं।", "इसलिए नहीं।"][i] }));
+  } else if (ty === "aspect") {
+    const AS = { Ma: [4, 7, 8], Ju: [5, 7, 9], Sa: [3, 7, 10] };
+    const p = ["Ma", "Ju", "Sa"][rnd(3)], h = pmap[p];
+    const setOf = (offs) => offs.map((o) => w12(h + o - 1)).join(", ");
+    const others = ["Ma", "Ju", "Sa"].filter((x) => x !== p).map((x) => AS[x]);
+    const cand = [AS[p], ...others, [6, 7, 8]];
+    opts = cand.map((offs) => L3((i) => fill(["Bhav {x}", "भाव {x}", "{x} भावाः"][i], { x: setOf(offs) })));
+    hl = AS[p].map((o) => w12(h + o - 1));
+    q = L3((i) => fill(["{P} (bhav {h} mein) kin bhavon par drishti daalta hai?", "{P} (भाव {h} में) किन भावों पर दृष्टि डालता है?", "{P} ({h} भावे) कान् भावान् पश्यति?"][i], { P: P(PL[p], i), h }));
+    why = L3((i) => fill(["{P} ki drishti apne se {o} sthan par: bhav {h} se ginne par {x}.", "{P} की दृष्टि अपने से {o} स्थान पर: भाव {h} से गिनने पर {x}।", "{P} की दृष्टि अपने से {o} स्थान पर: भाव {h} से गिनने पर {x}।"][i], { P: P(PL[p], i), o: AS[p].join(", "), h, x: setOf(AS[p]) }));
+  } else {
+    const YK = { 2: "Sa", 7: "Sa", 4: "Ma", 5: "Ma", 10: "Ve", 11: "Ve" }, yk = YK[lagna];
+    const ruled = []; for (let h = 1; h <= 12; h++) if (LORD[w12(lagna + h - 1) - 1] === yk) ruled.push(h);
+    const others = shuffle(["Su", "Mo", "Ma", "Me", "Ju", "Ve", "Sa"].filter((x) => x !== yk)).slice(0, 3);
+    opts = [yk, ...others].map((x) => PL[x]);
+    q = L3((i) => fill(["{Ln} lagna ke liye yogakaraka graha kaun hai?", "{Ln} लग्न के लिए योगकारक ग्रह कौन है?", "{Ln} लग्नस्य योगकारकः कः?"][i], { Ln: LN(i) }));
+    why = L3((i) => fill(["{P} bhav {r} ka swami hai: ek kendra aur ek trikona. Yahi yogakaraka ki shart hai.", "{P} भाव {r} का स्वामी है: एक केंद्र और एक त्रिकोण। यही योगकारक की शर्त है।", "{P} भाव {r} का स्वामी है: एक केंद्र और एक त्रिकोण। यही योगकारक की शर्त है।"][i], { P: P(PL[yk], i), r: ruled.join(" + ") }));
+  }
+  return { q, opts, why, chart: { lagna, p: pmap, opt: { hl, onlyLagna } } };
+}
+const NAK = [
+  ["Ashwini|अश्विनी", "चू चे चो ला"], ["Bharani|भरणी", "ली लू ले लो"], ["Krittika|कृत्तिका", "अ ई उ ए"], ["Rohini|रोहिणी", "ओ वा वी वू"], ["Mrigashira|मृगशिरा", "वे वो का की"], ["Ardra|आर्द्रा", "कू घ ङ छ"], ["Punarvasu|पुनर्वसु", "के को हा ही"], ["Pushya|पुष्य", "हू हे हो डा"], ["Ashlesha|आश्लेषा", "डी डू डे डो"],
+  ["Magha|मघा", "मा मी मू मे"], ["Purva Phalguni|पूर्वा फाल्गुनी", "मो टा टी टू"], ["Uttara Phalguni|उत्तरा फाल्गुनी", "टे टो पा पी"], ["Hasta|हस्त", "पू ष ण ठ"], ["Chitra|चित्रा", "पे पो रा री"], ["Swati|स्वाती", "रू रे रो ता"], ["Vishakha|विशाखा", "ती तू ते तो"], ["Anuradha|अनुराधा", "ना नी नू ने"], ["Jyeshtha|ज्येष्ठा", "नो या यी यू"],
+  ["Mula|मूल", "ये यो भा भी"], ["Purva Ashadha|पूर्वाषाढ़ा", "भू धा फा ढा"], ["Uttara Ashadha|उत्तराषाढ़ा", "भे भो जा जी"], ["Shravana|श्रवण", "खी खू खे खो"], ["Dhanishtha|धनिष्ठा", "गा गी गू गे"], ["Shatabhisha|शतभिषा", "गो सा सी सू"], ["Purva Bhadrapada|पूर्वा भाद्रपद", "से सो दा दी"], ["Uttara Bhadrapada|उत्तरा भाद्रपद", "दू थ झ ञ"], ["Revati|रेवती", "दे दो चा ची"]
+];
+const NAMES = [["Chetan", "चेतन", "चे"], ["Lata", "लता", "ला"], ["Leela", "लीला", "ली"], ["Lokesh", "लोकेश", "लो"], ["Amit", "अमित", "अ"], ["Ishaan", "ईशान", "ई"], ["Uma", "उमा", "उ"], ["Ekta", "एकता", "ए"], ["Om", "ओम", "ओ"], ["Varun", "वरुण", "वा"], ["Vivek", "विवेक", "वी"], ["Vedika", "वेदिका", "वे"],
+  ["Kavita", "कविता", "का"], ["Kiran", "किरण", "की"], ["Kunal", "कुणाल", "कू"], ["Ghanshyam", "घनश्याम", "घ"], ["Chhaya", "छाया", "छ"], ["Ketan", "केतन", "के"], ["Komal", "कोमल", "को"], ["Harish", "हरीश", "हा"], ["Hitesh", "हितेश", "ही"], ["Hemant", "हेमंत", "हे"], ["Hukum", "हुकुम", "हू"], ["Dimple", "डिंपल", "डी"],
+  ["Manoj", "मनोज", "मा"], ["Meera", "मीरा", "मी"], ["Mukesh", "मुकेश", "मू"], ["Mehul", "मेहुल", "मे"], ["Mohan", "मोहन", "मो"], ["Tina", "टीना", "टी"], ["Pankaj", "पंकज", "पा"], ["Pinky", "पिंकी", "पी"], ["Pooja", "पूजा", "पू"], ["Poonam", "पूनम", "पू"],
+  ["Rahul", "राहुल", "रा"], ["Ritu", "रितु", "री"], ["Rupesh", "रूपेश", "रू"], ["Rekha", "रेखा", "रे"], ["Rohit", "रोहित", "रो"], ["Tarun", "तरुण", "ता"], ["Tushar", "तुषार", "तू"], ["Tejas", "तेजस", "ते"], ["Naveen", "नवीन", "ना"], ["Nikhil", "निखिल", "नी"], ["Neha", "नेहा", "ने"], ["Yash", "यश", "या"], ["Yuvraj", "युवराज", "यू"],
+  ["Bharat", "भरत", "भा"], ["Bhupesh", "भूपेश", "भू"], ["Dhanraj", "धनराज", "धा"], ["Falguni", "फाल्गुनी", "फा"], ["Yogesh", "योगेश", "यो"], ["Jatin", "जतिन", "जा"], ["Jitendra", "जितेंद्र", "जी"], ["Khushi", "खुशी", "खू"], ["Ganesh", "गणेश", "गा"], ["Geeta", "गीता", "गी"], ["Bhola", "भोला", "भो"],
+  ["Gunjan", "गुंजन", "गू"], ["Gopal", "गोपाल", "गो"], ["Sagar", "सागर", "सा"], ["Sita", "सीता", "सी"], ["Sunil", "सुनील", "सू"], ["Sonia", "सोनिया", "सो"], ["Daksh", "दक्ष", "दा"], ["Deepak", "दीपक", "दी"], ["Dinesh", "दिनेश", "दी"], ["Dushyant", "दुष्यंत", "दू"], ["Devendra", "देवेंद्र", "दे"], ["Chandan", "चंदन", "चा"], ["Chirag", "चिराग", "ची"], ["Jhanvi", "झान्वी", "झ"]];
+const TRICK = { "दी": 3, "डी": 11, "टी": 6, "ता": 4, "गा": 10, "गू": 9, "दा": 3 };
+function findSyl(syl) { for (let n = 0; n < 27; n++) { const p = NAK[n][1].split(" ").indexOf(syl); if (p >= 0) return { n, p }; } return null; }
+function genNaam() {
+  const [rn, dn, syl] = NAMES[rnd(NAMES.length)], f = findSyl(syl), abs = f.n * 4 + f.p, rashi = Math.floor(abs / 9);
+  const nm = L3((i) => i === 0 ? `${rn} (${dn})` : dn);
+  const showN = (i) => P(nm, i);
+  let q, opts, why;
+  const base = L3((i) => fill(["Pehla akshar '{s}' → {N} ka charan {c} → 108 mein {a}vaan charan → {R}.", "पहला अक्षर '{s}' → {N} का चरण {c} → 108 में {a}वां चरण → {R}।", "पहला अक्षर '{s}' → {N} का चरण {c} → 108 में {a}वां चरण → {R}।"][i], { s: syl, N: P(NAK[f.n][0], i), c: f.p + 1, a: abs + 1, R: P(RA[rashi], i) }));
+  if (Math.random() < 0.65) {
+    const set = [rashi]; if (TRICK[syl] != null && TRICK[syl] !== rashi) set.push(TRICK[syl]);
+    [rashi + 1, rashi - 1, rashi + 6, rashi + 3].forEach((x) => { const y = ((x % 12) + 12) % 12; if (set.length < 4 && !set.includes(y)) set.push(y); });
+    opts = set.map((x) => RA[x]);
+    q = L3((i) => fill(["Naam '{n}' ki naam-rashi kya hai?", "नाम '{n}' की नाम-राशि क्या है?", "'{n}' इति नाम्नः राशिः कः?"][i], { n: showN(i) }));
+    const extra = TRICK[syl] != null ? L3((i) => ["Dhyan dein: dant (द, त) aur moordhanya (ड, ट) akshar alag rashiyon mein jaate hain.", "ध्यान दें: दंत्य (द, त) और मूर्धन्य (ड, ट) अक्षर अलग राशियों में जाते हैं।", "ध्यान दें: दंत्य (द, त) और मूर्धन्य (ड, ट) अक्षर अलग राशियों में जाते हैं।"][i]) : "";
+    why = L3((i) => P(base, i) + (extra ? " " + P(extra, i) : ""));
+  } else {
+    const set = [f.n]; [f.n + 1, f.n - 1, f.n + 9].forEach((x) => { const y = ((x % 27) + 27) % 27; if (!set.includes(y)) set.push(y); });
+    opts = set.map((x) => NAK[x][0]);
+    q = L3((i) => fill(["Naam '{n}' ka naam-nakshatra kaunsa hai?", "नाम '{n}' का नाम-नक्षत्र कौन सा है?", "'{n}' इति नाम्नः नक्षत्रं किम्?"][i], { n: showN(i) }));
+    why = L3((i) => P(base, i) + " " + fill(["{N} ke akshar: {l}.", "{N} के अक्षर: {l}।", "{N} के अक्षर: {l}।"][i], { N: P(NAK[f.n][0], i), l: NAK[f.n][1] }));
+  }
+  return { q, opts, why };
+}
+const ANKP = [null, "Su", "Mo", "Ju", "Ra", "Me", "Ve", "Ke", "Sa", "Ma"];
+function reduceSteps(n) { const steps = [String(n)]; while (n > 9) { n = String(n).split("").reduce((a, d) => a + +d, 0); steps.push(String(n)); } return { val: n, path: steps.join(" → ") }; }
+function genAnk() {
+  const y = 1960 + rnd(53), m = rnd(12) + 1, dim = new Date(y, m, 0).getDate(), d = rnd(dim) + 1;
+  const ds = `${String(d).padStart(2, "0")}-${String(m).padStart(2, "0")}-${y}`;
+  const ty = rnd(3);
+  const mul = reduceSteps(d);
+  const digits = ds.replace(/-/g, "").split("").map(Number), sum = digits.reduce((a, b) => a + b, 0), bh = reduceSteps(sum);
+  const others = (ans) => { const s = new Set([ans]); [mul.val, bh.val, ((ans + 2) % 9) + 1, ((ans + 4) % 9) + 1, ((ans + 6) % 9) + 1].forEach((x) => { if (s.size < 4) s.add(x); }); return [...s]; };
+  if (ty === 0) {
+    const opts = others(mul.val).map(String);
+    return { q: L3((i) => fill(["Janm tithi {d}: mulank kya hai?", "जन्म तिथि {d}: मूलांक क्या है?", "जन्मतिथिः {d}: मूलाङ्कः कः?"][i], { d: ds })), opts, why: L3((i) => fill(["Mulank = sirf tareekh ({t}) ke ank jodo: {p}. Graha: {P}.", "मूलांक = सिर्फ़ तारीख ({t}) के अंक जोड़ो: {p}। ग्रह: {P}।", "मूलांक = सिर्फ़ तारीख ({t}) के अंक जोड़ो: {p}। ग्रह: {P}।"][i], { t: d, p: mul.path, P: P(PL[ANKP[mul.val]], i) })) };
+  }
+  if (ty === 1) {
+    const opts = others(bh.val).map(String);
+    return { q: L3((i) => fill(["Janm tithi {d}: bhagyank kya hai?", "जन्म तिथि {d}: भाग्यांक क्या है?", "जन्मतिथिः {d}: भाग्याङ्कः कः?"][i], { d: ds })), opts, why: L3((i) => fill(["Bhagyank = poori tithi ke saare ank: {e} = {p}. Graha: {P}.", "भाग्यांक = पूरी तिथि के सारे अंक: {e} = {p}। ग्रह: {P}।", "भाग्यांक = पूरी तिथि के सारे अंक: {e} = {p}। ग्रह: {P}।"][i], { e: digits.join("+"), p: bh.path, P: P(PL[ANKP[bh.val]], i) })) };
+  }
+  const g = ANKP[mul.val], rest = shuffle(["Su", "Mo", "Ju", "Ra", "Me", "Ve", "Ke", "Sa", "Ma"].filter((x) => x !== g)).slice(0, 3);
+  return { q: L3((i) => fill(["{t} tareekh ko janm: mulank ka graha kaun?", "{t} तारीख को जन्म: मूलांक का ग्रह कौन?", "{t} तिथौ जन्म: मूलाङ्कस्य ग्रहः कः?"][i], { t: d })), opts: [g, ...rest].map((x) => PL[x]), why: L3((i) => fill(["{p} → mulank {m} → {P}. (1 Surya, 2 Chandra, 3 Guru, 4 Rahu, 5 Budha, 6 Shukra, 7 Ketu, 8 Shani, 9 Mangal)", "{p} → मूलांक {m} → {P}। (1 सूर्य, 2 चंद्र, 3 गुरु, 4 राहु, 5 बुध, 6 शुक्र, 7 केतु, 8 शनि, 9 मंगल)", "{p} → मूलांक {m} → {P}।"][i], { p: mul.path, m: mul.val, P: P(PL[g], i) })) };
+}
+function newGenQ(kind) { const g = kind === "kundali" ? genKundali() : kind === "naam" ? genNaam() : genAnk(); return Object.assign(g, { order: shuffle(g.opts.map((_, k) => k)), picked: null }); }
+function viewGen() {
+  const G = gen, Q = G.q, reveal = Q.picked != null, ok = reveal && Q.order[Q.picked] === 0;
+  const title = { kundali: "gKundali", naam: "gNaam", ank: "gAnk" }[G.kind];
+  return `<div class="stack">
+    <div class="row between"><button class="btn ghost small" data-act="gen-back">← ${u("back")}</button><span class="num small muted">${u("score")}: ${N(G.ok)}/${N(G.n)}</span></div>
+    <h2>${u(title)}</h2>
+    <div class="qcard">
+      ${Q.chart ? chartBlock(Q.chart.lagna, Q.chart.p, Q.chart.opt) : ""}
+      <p class="q-text">${t(Q.q)}</p>
+      ${optButtons(Q.opts, Q.order, { picked: Q.picked, reveal, correct: 0, act: "gen-ans" })}
+      ${reveal ? `<div class="fb"><div class="fb-head ${ok ? "ok" : "bad"}">${ok ? u("correct") : u("wrong") + " " + t(Q.opts[0])}</div><p>${t(Q.why)}</p></div><div class="row" style="justify-content:flex-end"><button class="btn" data-act="gen-next" id="nextbtn">${u("nextQ")} →</button></div>` : ""}
+    </div>
+  </div>`;
+}
+
+/* ---------- 80/20 path ---------- */
+function viewPath() {
+  const R = BANK.roadmap;
+  return `<div class="stack-lg">
+    <div class="stack"><h2>${u("path")}</h2><p class="muted">${u("pathIntro")}</p></div>
+    <section class="card stack"><h3>${u("method")}</h3><ol class="core">${R.method.map((m) => `<li>${t(m)}</li>`).join("")}</ol></section>
+    ${BANK.subjects.map((s) => { const r = R.subjects[s.id], st = stats(pool(s.id, "all")); return `<section class="card path-card">
+      <div class="row between"><div><div class="subj-name">${t(s.name)}</div><div class="subj-tag">${t(s.tag)}</div></div><button class="btn small" data-act="go-learn:${s.id}:all">${u("learnBtn")}</button></div>
+      ${meter(st)}
+      <div><div class="label" style="margin-bottom:6px">${u("core")}</div><ol class="core">${r.core.map((c) => `<li>${t(c)}</li>`).join("")}</ol></div>
+      <div class="meta"><div><div class="label">${u("books")}</div><p>${t(r.books)}</p></div><div><div class="label">${u("practice")}</div><p>${t(r.practice)}</p></div></div>
+    </section>`; }).join("")}
+    <section class="card sumbox warn stack"><h3>${u("redflags")}</h3><ul class="plain">${R.redflags.map((x) => `<li>${t(x)}</li>`).join("")}</ul></section>
+    <section class="card stack"><h3>${u("ethics")}</h3><ul class="plain">${R.ethics.map((x) => `<li>${t(x)}</li>`).join("")}</ul></section>
+  </div>`;
+}
+
+/* ---------- actions ---------- */
+function go(tab) { V.tab = tab; if (location.hash !== "#" + tab) { try { history.replaceState(null, "", "#" + tab); } catch (e) { location.hash = tab; } } render(); window.scrollTo(0, 0); }
+function act(a, el) {
+  const [k, ...rest] = a.split(":"), arg = rest.join(":");
+  switch (k) {
+    case "tab": go(arg); return;
+    case "lang": S.lang = arg; saveLocal(); render(); return;
+    case "today": startLearn("all", "all", false); go("seekho"); return;
+    case "go-learn": { const [s, x] = arg.split(":"); V.learn.subj = s; V.learn.sec = x; V.learn.wrongOnly = false; startLearn(s, x, false); go("seekho"); return; }
+    case "go-exam": { const [s, x] = arg.split(":"); V.exam.subj = s; V.exam.sec = x; exam = null; go("pariksha"); return; }
+    case "lp-subj": V.learn.subj = arg; V.learn.sec = "all"; learn = null; break;
+    case "lp-sec": V.learn.sec = arg; learn = null; break;
+    case "lp-wrong": V.learn.wrongOnly = !V.learn.wrongOnly; learn = null; break;
+    case "learn-start": startLearn(V.learn.subj, V.learn.sec, V.learn.wrongOnly); break;
+    case "learn-ans": {
+      const L = learn; if (!L || L.picked != null) return;
+      L.picked = +arg; const id = L.queue[L.i], ok = L.order[L.picked] === 0;
+      record(id, ok); L.answered++; if (ok) L.ok++; else { L.wrong.push(id); if (!L.requeued.has(id)) { L.requeued.add(id); L.queue.splice(Math.min(L.i + 4, L.queue.length), 0, id); } }
+      save(); break;
+    }
+    case "learn-next": { const L = learn; L.i++; L.picked = null; if (L.i < L.queue.length) L.order = shuffle(ITEM[L.queue[L.i]].o.map((_, j) => j)); window.scrollTo(0, 0); break; }
+    case "learn-again": startLearn(learn.subj, learn.sec, false); break;
+    case "learn-redo": startLearn(learn.subj, learn.sec, false, shuffle([...new Set(learn.wrong)])); break;
+    case "learn-quit": learn = null; break;
+    case "ep-subj": V.exam.subj = arg; V.exam.sec = "all"; break;
+    case "ep-sec": V.exam.sec = arg; break;
+    case "ep-n": V.exam.n = +arg; break;
+    case "ep-timer": V.exam.timer = arg === "1"; break;
+    case "exam-start": startExam(); window.scrollTo(0, 0); break;
+    case "exam-ans": exam.ans[exam.cur] = +arg; exam.confirm = false; break;
+    case "exam-go": exam.cur = +arg; break;
+    case "exam-prev": exam.cur = Math.max(0, exam.cur - 1); break;
+    case "exam-next": exam.cur = Math.min(exam.qs.length - 1, exam.cur + 1); break;
+    case "exam-submit": if (exam.ans.some((x) => x == null)) exam.confirm = true; else { submitExam(); window.scrollTo(0, 0); } break;
+    case "exam-submit-yes": submitExam(); window.scrollTo(0, 0); break;
+    case "exam-submit-no": exam.confirm = false; break;
+    case "exam-new": exam = null; break;
+    case "case-open": openCase(arg); window.scrollTo(0, 0); break;
+    case "case-ans": { const [si, di] = arg.split(":").map(Number); if (kase.picks[si] != null || si !== kase.i) return; kase.picks[si] = di; break; }
+    case "case-next": kase.i++; break;
+    case "case-finish": {
+      const c = CASE[kase.id], okN = kase.picks.filter((p, i) => p != null && kase.orders[i][p] === 0).length, sc = pct(okN, c.steps.length);
+      const prev = S.cases[kase.id] || { best: 0, runs: 0 };
+      S.cases[kase.id] = { best: Math.max(prev.best || 0, sc), last: sc, runs: (prev.runs || 0) + 1, t: Date.now() };
+      kase.finished = true; touchDay(); save(); break;
+    }
+    case "case-restart": openCase(kase.id); window.scrollTo(0, 0); break;
+    case "case-back": kase = null; break;
+    case "gen-open": gen = { kind: arg, n: 0, ok: 0, q: newGenQ(arg) }; window.scrollTo(0, 0); break;
+    case "gen-ans": {
+      const Q = gen.q; if (Q.picked != null) return; Q.picked = +arg; const ok = Q.order[Q.picked] === 0;
+      gen.n++; if (ok) gen.ok++; const g = S.gen[gen.kind]; if (ok) g.c++; else g.w++; touchDay(); save(); break;
+    }
+    case "gen-next": gen.q = newGenQ(gen.kind); break;
+    case "gen-back": gen = null; break;
+    case "reset": V.resetAsk = true; break;
+    case "reset-no": V.resetAsk = false; break;
+    case "reset-yes": { const lang = S.lang; S = fresh(); S.lang = lang; V.resetAsk = false; learn = exam = kase = gen = null; save(); break; }
+    default: return;
+  }
+  render();
+  if (el && el.dataset && el.dataset.act && /-ans:/.test(a)) { const nb = document.getElementById("nextbtn"); if (nb) nb.focus({ preventScroll: true }); }
+}
+document.addEventListener("click", (e) => {
+  const el = e.target.closest("[data-act]"); if (!el) return;
+  if (el.tagName === "A") e.preventDefault();
+  if (el.disabled) return;
+  act(el.dataset.act, el);
+});
+app.addEventListener("toggle", (e) => { const d = e.target; if (d.matches && d.matches("details.subj")) V.open[d.dataset.subj] = d.open; }, true);
+document.addEventListener("keydown", (e) => {
+  if (e.target.closest && e.target.closest("input,textarea,select")) return;
+  if (e.metaKey || e.ctrlKey || e.altKey) return;
+  const n = parseInt(e.key, 10);
+  if (n >= 1 && n <= 5) {
+    const btn = app.querySelectorAll(".qcard .opt:not([disabled])");
+    const live = [...btn]; const target = live.filter((b) => b.dataset.act.endsWith(":" + (n - 1))).pop();
+    if (target) { e.preventDefault(); target.click(); }
+  } else if (e.key === "Enter" && !(e.target.closest && e.target.closest("button,a,summary"))) {
+    const nb = document.getElementById("nextbtn"); if (nb) { e.preventDefault(); nb.click(); }
+  }
+});
+window.addEventListener("hashchange", () => { const h = location.hash.slice(1); if (TABS.includes(h) && h !== V.tab) { V.tab = h; render(); } });
+
+/* ---------- boot ---------- */
+const h0 = location.hash.slice(1); if (TABS.includes(h0)) V.tab = h0;
+paintChrome();
+fetch("data/bank.json").then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); }).then((b) => { indexBank(b); render(); }).catch(() => { app.innerHTML = `<p class="note">${u("loadFail")}</p>`; });
+initSync();
+})();
+</script>
