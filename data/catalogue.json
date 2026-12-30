@@ -1,0 +1,615 @@
+{
+  "rang": {
+    "chuna":     {"naam": "Chuna (lime white)",        "hex": "#F4EFE3"},
+    "shankh":    {"naam": "Shankh (conch cream)",      "hex": "#E9DCC4"},
+    "kajal":     {"naam": "Kajal (lamp black)",        "hex": "#17161A"},
+    "geru":      {"naam": "Geru (red ochre)",          "hex": "#A4502E"},
+    "manjishtha":{"naam": "Manjishtha (madder red)",   "hex": "#8E2A25"},
+    "haldi":     {"naam": "Haldi (turmeric yellow)",   "hex": "#E0A11B"},
+    "kesar":     {"naam": "Kesar (saffron orange)",    "hex": "#DD6E1E"},
+    "neel":      {"naam": "Neel (indigo)",             "hex": "#1F3A68"},
+    "tulsi":     {"naam": "Tulsi (deep leaf green)",   "hex": "#3B6338"},
+    "tota":      {"naam": "Tota (parrot green)",       "hex": "#6C9A34"},
+    "rani":      {"naam": "Rani (hot pink)",           "hex": "#C2275E"},
+    "jamun":     {"naam": "Jamun (black plum purple)", "hex": "#4B2346"},
+    "mitti":     {"naam": "Mitti (terracotta)",        "hex": "#B9754A"},
+    "kansa":     {"naam": "Kansa (bell metal)",        "hex": "#A98748"},
+    "tamba":     {"naam": "Tamba (copper)",            "hex": "#B4643C"},
+    "loha":      {"naam": "Loha (aged iron)",          "hex": "#4A4643"}
+  },
+  "samooh": {
+    "1": "Naashta aur meetha",
+    "2": "Rasoi ka samaan",
+    "3": "Peya, bartan aur pooja",
+    "4": "Sharir",
+    "5": "Ghar",
+    "6": "Padhai",
+    "7": "Sadak",
+    "8": "Seva"
+  },
+  "items": [
+    {
+      "id": "1-01", "item": "Atta biscuit", "brand": "GODHUMA", "dev": "गोधूम", "iast": "godhūma",
+      "arth": "gehun", "jad": "Harappa ki eent, 1:2:4 ka anupaat; pulli kolam ki bindu jaali",
+      "soch": "Biscuit chhoti eent hai: 10 x 20 x 40 mm. Upar ke chhed (jinse bhaap nikalti hai) kolam ke bindu ki tarah saje hain, isliye sajawat hi kaam karti hai. Packet me biscuit eent ki deewar jaise jame hain.",
+      "rang": ["chuna", "geru", "kajal"],
+      "obj": "a pack of thick whole-wheat biscuits. Each biscuit is a small golden-brown brick, 1:2:4 in proportion, with baking holes laid out as an even grid of dots and one continuous looping line pressed around them. The wrapper is matte lime-white paper printed in red ochre, stacked biscuits visible through one torn end",
+      "s1": "on a worn stone kitchen counter in a Pune flat, a steel glass of tea beside it, crumbs on the stone, morning light from a side window",
+      "s2": "a hand dipping one biscuit into a steel glass of tea at a railway platform tea stall, the open pack on the wooden counter"
+    },
+    {
+      "id": "1-02", "item": "Cream biscuit", "brand": "MADHUPARKA", "dev": "मधुपर्क", "iast": "madhuparka",
+      "arth": "shahad-dahi ka mishran jo mehmaan ko swagat me dete the", "jad": "Pathar ki jaali",
+      "soch": "Upar wala biscuit sach me jaali hai: kate hue aakaar se cream dikhti hai, to swaad ka rang bina padhe pata chal jaata hai. Do mehmaan-nawazi wale hisse, beech me meetha.",
+      "rang": ["jamun", "haldi", "shankh"],
+      "obj": "round cream sandwich biscuits. The top biscuit is pierced like a carved stone lattice window, six-fold star geometry, so the pale yellow cream shows through the cut-outs. The pack is a short paper roll, deep plum with one turmeric band",
+      "s1": "spilled from the torn roll onto a steel plate on a printed plastic tablecloth in a Lucknow dining room, late afternoon light, one biscuit twisted open",
+      "s2": "a child's hand lifting one biscuit from an open steel tiffin at a school bench, the roll sticking out of a cloth bag"
+    },
+    {
+      "id": "1-03", "item": "Namkeen", "brand": "CHARVANA", "dev": "चर्वण", "iast": "carvaṇa",
+      "arth": "chabana", "jad": "Kaagaz ka kona (chana jor garam) aur Bagru ka block print",
+      "soch": "Packet phaadte hi khul kar kona ban jaata hai, isliye chalte hue khaya ja sakta hai aur plate nahi lagti. Print me jaan-boojh kar thoda block ka khisakna rakha hai.",
+      "rang": ["shankh", "manjishtha", "kajal"],
+      "obj": "a savoury snack pack made of thick brown-cream paper that opens out into a cone. Hand block-print pattern of small buds in madder red and black, slightly misregistered. Mixed fried lentils, peanuts and sev fill the opened cone",
+      "s1": "held upright in a dented steel tumbler on a tea-shop table in Indore, sev scattered on the table, hard midday light from the open shopfront",
+      "s2": "a man's hand holding the opened cone on a crowded evening ghat, street light and dusk mixed"
+    },
+    {
+      "id": "1-04", "item": "Papad", "brand": "PARPATA", "dev": "पर्पट", "iast": "parpaṭa",
+      "arth": "papad (isi shabd se papad bana)", "jad": "Chhat par charpai ke upar papad sukhane ki parampara",
+      "soch": "Gol packet, beech se sooti dori se bandha. Dori hi handle hai aur khulne ke baad wahi packet ko dobara band karti hai.",
+      "rang": ["chuna", "haldi", "geru"],
+      "obj": "a round stack of raw lentil papads, wrapped in thin white paper with a wide turmeric-yellow paper band, tied through the middle with a twist of red-ochre cotton string that works as a handle",
+      "s1": "on a jute-strung charpai on a rooftop in Bikaner, loose papads drying in the sun around it, strong overhead sun and hard shadows",
+      "s2": "one papad blistering over a gas flame held by steel tongs, the opened string-tied pack next to the stove in a small kitchen"
+    },
+    {
+      "id": "1-05", "item": "Toffee", "brand": "PHANITA", "dev": "फाणित", "iast": "phāṇita",
+      "arth": "ganne ka gaadha paka hua ras (raab)", "jad": "Saree ka niyam: body, border, pallu",
+      "soch": "Wrapper saree ki tarah bana hai. Beech ka hissa saada, dono marode hue sire bhaari border wale. Toffee ka marodna hi pallu ban jaata hai.",
+      "rang": ["rani", "haldi", "tulsi"],
+      "obj": "small hand-twisted toffees made of dark cane syrup. Each paper wrapper has a plain hot-pink body and dense turmeric-and-green woven-sari border patterns only at the two twisted ends, so the twists flare like a sari pallu",
+      "s1": "heaped in an old glass sweet jar with a dented tin lid on a kirana shop counter in Kolhapur, tube light mixed with daylight, a few toffees lying beside it",
+      "s2": "an open palm holding three toffees and a coin, the shopkeeper's counter out of focus behind"
+    },
+    {
+      "id": "1-06", "item": "Chocolate", "brand": "KHANDAVA", "dev": "खाण्डव", "iast": "khāṇḍava",
+      "arth": "khaand se bani mithai", "jad": "Hoysala mandiron ka taara-aakaar chabootra (Belur, Somanathapura)",
+      "soch": "Bar ki tod-rekhayein taara-aakaar naksha par chalti hain, isliye kone wale tukde chhote aur beech wale bade tootte hain. Kisi moorti ya garbhagriha ka chitra nahi, sirf naksha.",
+      "rang": ["kajal", "kansa", "shankh"],
+      "obj": "a dark chocolate bar whose surface is moulded as stepped, many-pointed star ground plans, snapping lines running through the star points. Wrapped in black uncoated paper with a dull bell-metal foil inner layer",
+      "s1": "half unwrapped on a grey soapstone ledge with rain-wet coffee leaves, Chikkamagaluru, overcast monsoon light",
+      "s2": "two hands snapping the bar over an office desk with a steel water bottle and papers, evening tube light"
+    },
+    {
+      "id": "1-07", "item": "Bread", "brand": "PISHTAKA", "dev": "पिष्टक", "iast": "piṣṭaka",
+      "arth": "aate se bana pakwaan", "jad": "Bengal ka alpona, dhaan ki baali",
+      "soch": "Bread ke upar ka cheera alpona ki dhaan-baali hai. Cheera waise bhi zaroori hai taaki bread sahi phoole. Packet mom-kaagaz ka hai jis par wahi baali safed me hai.",
+      "rang": ["mitti", "chuna", "neel"],
+      "obj": "a brown sandwich loaf in translucent waxed paper. The crust is scored with one long curved rice-ear motif in white flour, as in Bengali alpona floor drawing. The waxed paper carries the same motif in white with a narrow indigo end label",
+      "s1": "on a wooden shelf of a neighbourhood bakery in Kolkata at six in the morning, other plain loaves around it, warm bulb light",
+      "s2": "slices being toasted on a black iron tawa at a street breakfast stall, the open wrapper nearby"
+    },
+    {
+      "id": "1-08", "item": "Mukhwas (bina supari, bina tambaku)", "brand": "TAMBULA", "dev": "ताम्बूल", "iast": "tāmbūla",
+      "arth": "paan", "jad": "Paan ka beeda modne ka tareeka",
+      "soch": "Sachet paan ke beede ki tarah tikona muda hai aur kaagaz ke laung se band hai. Ek khuraak, gond nahi, plastic nahi.",
+      "rang": ["tulsi", "chuna", "manjishtha"],
+      "obj": "single-serve mouth freshener sachets of sugared fennel. Each is one leaf-green paper folded into a triangular betel-leaf parcel and pinned shut with a small clove-shaped paper tab, no glue. Fennel seeds in pink and white show in one opened parcel",
+      "s1": "piled in a small brass bowl on the cash counter of a family restaurant in Banaras, bills and a pen nearby, yellow indoor light",
+      "s2": "fingers unfolding one parcel after a meal, a used steel thali in the background"
+    },
+
+    {
+      "id": "2-01", "item": "Atta", "brand": "ADHAKA", "dev": "आढक", "iast": "āḍhaka",
+      "arth": "anaaj naapne ka purana maap", "jad": "Prachin naap-tol: 4 prastha = 1 adhaka, 4 adhaka = 1 drona",
+      "soch": "Bore ke side me lambi naap-patti hai jo batati hai kitna atta bacha. Upar ka mooh running stitch (kantha) se sila hai, ek dhaaga kheencho to khul jaata hai.",
+      "rang": ["chuna", "neel", "geru"],
+      "obj": "a 5 kg flour sack of unbleached cotton with an indigo measuring scale running up one side, marked in even bands. The mouth is closed with a single row of visible running stitch in red-ochre thread",
+      "s1": "standing on the floor of a small kitchen in Meerut beside a steel flour bin, light dusting of flour on the floor, window light",
+      "s2": "a woman pulling the thread to open the sack, dough bowl on the platform, hands and forearms in frame only"
+    },
+    {
+      "id": "2-02", "item": "Chawal", "brand": "VRIHI", "dev": "व्रीहि", "iast": "vrīhi",
+      "arth": "dhaan", "jad": "Odisha aur Telangana ki ikat bunai",
+      "soch": "Bore par ikat jaisi dhundhli kinaari. Khaali bora do silaai kholne par jhola ban jaata hai, isliye handle pehle se sila hua hai.",
+      "rang": ["shankh", "tulsi", "kajal"],
+      "obj": "a 10 kg rice sack in natural jute and cotton with a wide woven band of green and black ikat, edges feathered the way tied-and-dyed yarn blurs. Two folded cloth handles are stitched into the top seam",
+      "s1": "stacked three high in a rice trader's shop in Sambalpur, a steel scoop stuck into an open sack of loose rice, dusty side light",
+      "s2": "the emptied sack reused as a shopping bag full of vegetables, hung from a scooter hook"
+    },
+    {
+      "id": "2-03", "item": "Dal", "brand": "DVIDALA", "dev": "द्विदल", "iast": "dvidala",
+      "arth": "do hisso me banta hua", "jad": "Dal ka apna roop: ek daana, do phaank",
+      "soch": "Packet beech ki rekha se do barabar hisso me tootta hai. Ek aaj khulta hai, doosra band rehta hai aur keede nahi lagte.",
+      "rang": ["haldi", "mitti", "kajal"],
+      "obj": "a 1 kg pack of split yellow pigeon peas in matte paper, shaped as two equal rounded halves joined along a perforated centre line, like a split lentil. Turmeric yellow body, terracotta centre seam",
+      "s1": "on a black granite kitchen platform in Nagpur beside a pressure cooker, one half torn off and open, lentils spilling, tube light",
+      "s2": "lentils being washed in a steel bowl under a tap, the closed second half on the shelf behind"
+    },
+    {
+      "id": "2-04", "item": "Namak", "brand": "TRIKUTA", "dev": "त्रिकूट", "iast": "trikūṭa",
+      "arth": "teen choti; samudri namak ka ek naam bhi", "jad": "Sambhar aur Kutch ke agar me namak ke dher",
+      "soch": "Kaagaz ka dibba upar se teen choti me mudta hai. Beech ki choti dabao to daana girta hai, dono side ki choti band rakhti hain, isliye seelan me jamta nahi.",
+      "rang": ["chuna", "neel", "kajal"],
+      "obj": "a 1 kg salt carton in white board whose top folds into three small peaks, the middle peak being the pouring spout. One flat indigo horizon line runs around the box",
+      "s1": "on a rough wooden table outdoors at the edge of the Sambhar salt pans, white salt heaps far behind, glaring noon light and dust on the carton",
+      "s2": "a hand pouring from the middle peak into a small ceramic salt pot in a kitchen"
+    },
+    {
+      "id": "2-05", "item": "Masala", "brand": "KUSTUMBARI", "dev": "कुस्तुम्बरी", "iast": "kustumbarī",
+      "arth": "dhaniya", "jad": "Masaldani ki saat katori",
+      "soch": "Saat chhote gol dabbe ek bade gol me baithte hain, bilkul masaldani ki tarah. Ek khatam ho to sirf wahi dabba badlo.",
+      "rang": ["loha", "haldi", "manjishtha"],
+      "obj": "a ground spice set: seven small round tins that nest inside one larger round tin, six around one, like an Indian masala dani. Each lid has a flat colour for its spice and a radial coriander-flower line drawing",
+      "s1": "open on a kitchen platform in Kochi, spice powder smeared on two lids, a small spoon inside, soft monsoon window light",
+      "s2": "fingers taking a pinch of turmeric from one tin over a hot kadhai, steam in the air"
+    },
+    {
+      "id": "2-06", "item": "Ghee", "brand": "AJYA", "dev": "आज्य", "iast": "ājya",
+      "arth": "ghee, khaas kar yagya me diya jaane wala", "jad": "Kansa bartan aur lakdi ka kalchhul",
+      "soch": "Dhakkan hi chammach hai: ulta karo to 5 ml ka naap. Dabbe ka peth haath me aata hai, ghee lage haath se bhi nahi phisalta.",
+      "rang": ["kansa", "haldi", "manjishtha"],
+      "obj": "a 500 ml ghee tin with a soft pot-belly shape and a dull bell-metal finish. The lid is a shallow measuring ladle. Grainy golden ghee visible inside the open tin",
+      "s1": "on a wooden kitchen shelf in Karnal next to old steel canisters, oily fingerprints on the metal, morning light",
+      "s2": "the lid-ladle pouring ghee over hot rotis in a steel box, steam rising"
+    },
+    {
+      "id": "2-07", "item": "Achar", "brand": "KANJIKA", "dev": "काञ्जिक", "iast": "kāñjika",
+      "arth": "khatta kiya hua, kanji", "jad": "Chini mitti ki barni, kapde se bandha mooh",
+      "soch": "Barni wahi do-rangi rehti hai. Dhakkan ke upar block-print ka kapda dhaage se bandha hai, jo barni khulne par roomaal ban jaata hai. Barni kabhi phenki nahi jaati, refill aata hai.",
+      "rang": ["shankh", "mitti", "neel"],
+      "obj": "a small two-tone ceramic pickle jar, cream below and brown glaze above, mouth tied with a square of indigo block-printed cotton and thread. Mango pickle in red oil visible in a second open jar",
+      "s1": "on a sunny terrace wall in Bhopal among other old jars left out to mature, oil stain on the cement, harsh sunlight",
+      "s2": "a steel spoon lifting mango pickle onto a plate with parathas at a roadside dhaba"
+    },
+    {
+      "id": "2-08", "item": "Chai patti", "brand": "TIKSHNA", "dev": "तीक्ष्ण", "iast": "tīkṣṇa",
+      "arth": "tez, teekha, paina", "jad": "Kanjivaram ki temple border, tikone daant",
+      "soch": "Packet ka upari sira aari ki tarah tikona kata hai. Yahi tikone border hain aur yahin se packet phatta hai. Naam ka matlab, aakaar aur kaam teeno ek.",
+      "rang": ["manjishtha", "kajal", "kansa"],
+      "obj": "a 250 g loose tea brick pack in dark madder-red paper. The top edge is cut in a row of sharp triangles like the temple border of a Kanjivaram sari, black triangles rising from the base to meet them",
+      "s1": "on the soot-stained counter of a roadside tea stall in Jorhat, a battered aluminium kettle and strainer beside it, steam, early morning light",
+      "s2": "tea leaves being tipped from the torn sawtooth edge into boiling milk"
+    },
+
+    {
+      "id": "3-01", "item": "Doodh ka pouch", "brand": "PAYODHI", "dev": "पयोधि", "iast": "payodhi",
+      "arth": "samudra (payas yaani doodh ya paani, dhi yaani jisme wo rakha ho)", "jad": "Mathni ki rassi aur uska ghoomna",
+      "soch": "Mathni ki lehar ki ek, do ya teen rekhayein fat ka star batati hain. Jo padh nahi sakta wo bhi sahi pouch utha leta hai.",
+      "rang": ["chuna", "neel", "tulsi"],
+      "obj": "half-litre milk pouches, white film with thick indigo wave lines wound like a churning rope. One pouch has one line, one has two, one has three",
+      "s1": "in a wet blue plastic crate outside a closed shop in Anand at five thirty in the morning, condensation on the pouches, street light and first daylight",
+      "s2": "a cut pouch being poured into a steel pan on a gas stove"
+    },
+    {
+      "id": "3-02", "item": "Thanda peya", "brand": "KARAKA", "dev": "करक", "iast": "karaka",
+      "arth": "jal ka paatra; ola", "jad": "Lota aur kamandalu ka kandha",
+      "soch": "Kaanch ki wapas lautne wali botal. Kandha lote jaisa, aur ubhre hue ole jaise daane pasine wali botal ko phisalne nahi dete.",
+      "rang": ["tulsi", "haldi", "chuna"],
+      "obj": "a returnable 200 ml green glass bottle of raw mango drink with a low round shoulder like a lota and small raised hailstone bumps around the grip. Screen-printed one-colour white label, crimped metal cap",
+      "s1": "standing in a red ice box of melting ice at a highway stall near Vijayawada, scuffed glass from many refills, harsh afternoon sun",
+      "s2": "a hand prising the cap off with a wall-mounted opener, crate of empties below"
+    },
+    {
+      "id": "3-03", "item": "Paani ki botal", "brand": "OGHA", "dev": "ओघ", "iast": "ogha",
+      "arth": "bahaav, baadh", "jad": "Rani ki Vav ke saat tal",
+      "soch": "Botal ki saat dhaariyan baavdi ki seedhiyan hain. Wahi use mazboot banati hain aur batati hain kitna paani bacha.",
+      "rang": ["neel", "chuna", "mitti"],
+      "obj": "a one-litre clear water bottle whose body is moulded in seven stepped ledges, narrowing like an inverted stepwell. Small paper label with one indigo band",
+      "s1": "on a train window ledge between Ahmedabad and Patan, water level at the fourth step, dry fields passing outside",
+      "s2": "a construction worker drinking from it in shade, helmet on the ground, bottle in focus and face turned away"
+    },
+    {
+      "id": "3-04", "item": "Pressure cooker", "brand": "UKHA", "dev": "उखा", "iast": "ukhā",
+      "arth": "aag par rakhne wali haandi", "jad": "Mitti ki haandi ka pet",
+      "soch": "Seedhi deewar ki jagah haandi ka gol pet, isliye kinare par daal nahi jalti aur kalchhul sab jagah pahunchti hai. Seeti ka wazan peetal ke ghungroo jaisa.",
+      "rang": ["loha", "tamba", "kajal"],
+      "obj": "a 5 litre stainless steel pressure cooker with a rounded handi belly instead of straight walls, black bakelite handles and a small brass bell-shaped whistle weight. Fine beaten texture on the lower half",
+      "s1": "on a two-burner gas stove in a Nashik kitchen, dal stain down one side, steam escaping, tiled wall behind",
+      "s2": "being opened on the floor by a family sitting to eat, steam rising, hands in frame"
+    },
+    {
+      "id": "3-05", "item": "Tiffin", "brand": "SAMPUTA", "dev": "सम्पुट", "iast": "sampuṭa",
+      "arth": "dhakkan-daar gol dibba", "jad": "Thathera ki haath-peeti dhaatu (Jandiala Guru, Punjab)",
+      "soch": "Har khaane ke kinare par ek, do, teen, chaar rekha. Andhere me ungli se pata chal jaata hai kaunsa roti ka hai. Peetne ke nishaan ungliyon ke daag chhupate hain.",
+      "rang": ["kansa", "loha", "manjishtha"],
+      "obj": "a four-tier brass-lined steel tiffin carrier with hand-beaten hammer marks, a side clamp and handle. Each tier's rim has one, two, three or four engraved lines",
+      "s1": "open on a park bench in Mumbai at lunchtime, rice, dal, sabzi and rotis in the tiers, a newspaper under it, dappled light",
+      "s2": "hanging from a bicycle handlebar among other tiffins in morning traffic"
+    },
+    {
+      "id": "3-06", "item": "Balti aur mug", "brand": "DRONI", "dev": "द्रोणी", "iast": "droṇī",
+      "arth": "lakdi ka paani ka paatra, naand", "jad": "Kolam ki ek hi rekha",
+      "soch": "Balti ke tale par ubhri hui kolam rekha geele farsh par phisalne se rokti hai. Mug ka handle balti ke kinare par atakta hai, isliye doobta nahi.",
+      "rang": ["neel", "chuna", "tota"],
+      "obj": "a 16 litre indigo recycled-plastic bucket with a matching mug hooked over the rim. One continuous raised looping line circles the base and the mug, like a kolam drawn in relief",
+      "s1": "under a dripping brass tap in a tiled bathroom in Tiruchirappalli, wet floor, water marks, light from a small high window",
+      "s2": "a woman carrying the full bucket across a courtyard with a fresh white kolam on the ground"
+    },
+    {
+      "id": "3-07", "item": "Maachis", "brand": "ARANI", "dev": "अरणि", "iast": "araṇi",
+      "arth": "do lakdiyan jinhe ragad kar yagya ki aag nikaalte hain", "jad": "Arani-manthan aur Sivakasi ke litho label",
+      "soch": "Dibbi ke do side do lakdiyan hain: ek par ragadne ki patti, doosre par lakdi ki nas. Label Sivakasi ke purane do-rang chhapai jaisa, sirf ek chingaari ke saath.",
+      "rang": ["haldi", "manjishtha", "kajal"],
+      "obj": "a wooden-splint matchbox. Label printed in two flat inks, slightly off register, in the manner of old Sivakasi litho labels: two crossed sticks and one spark. The striking strip runs along one side, printed wood grain along the other",
+      "s1": "on the edge of a blackened gas stove, a few burnt matches beside it, one unlit match resting on the open tray, dim kitchen light",
+      "s2": "a match being struck in cupped hands during a power cut, face not visible, the box glowing in the light"
+    },
+    {
+      "id": "3-08", "item": "Agarbatti", "brand": "AGURU", "dev": "अगुरु", "iast": "aguru",
+      "arth": "agar ki sugandhit lakdi", "jad": "Ghati: 24 minute ka purana samay-maap",
+      "soch": "Har batti par chhalle bane hain, ek chhalle se doosre tak lagbhag 24 minute, yaani ek ghati. Batti ghadi ban jaati hai. Dibbe par bhagwan ka chitra nahi, kyunki dibba kachre me jaata hai.",
+      "rang": ["jamun", "kansa", "shankh"],
+      "obj": "a slim paper tube of dark incense sticks. Each stick has thin pale rings at regular intervals, dividing it into equal burning times. Plum-coloured tube with a dull metal cap, no pictures of any deity",
+      "s1": "on a wall niche in a Mysuru house, one stick burning in a simple brass stand, ash fallen in a curl, soft side light with visible smoke",
+      "s2": "a shopkeeper lighting a stick beside his cash box at opening time, shutter half raised"
+    },
+
+    {
+      "id": "4-01", "item": "Sabun", "brand": "UDVARTANA", "dev": "उद्वर्तन", "iast": "udvartana",
+      "arth": "ubtan malna", "jad": "Nadi ka ghisa pathar aur ghat ki seedhi",
+      "soch": "Sabun nadi ke ghise pathar jaisa hai. Neeche chaar seedhiyan kati hain, isliye geela sabun khada rehta hai aur galta nahi.",
+      "rang": ["haldi", "chuna", "geru"],
+      "obj": "a turmeric-yellow bath soap shaped like a river-worn stone, its underside cut into four shallow steps so it drains. Wrapped in lime-white paper with a narrow ochre band",
+      "s1": "wet and half used on a stone ledge beside a hand pump in Wai, its torn wrapper drying next to it, early sun",
+      "s2": "hands lathering at a steel washbasin, the soap resting on its steps on the basin edge"
+    },
+    {
+      "id": "4-02", "item": "Toothpaste aur brush", "brand": "DANTYA", "dev": "दन्त्य", "iast": "dantya",
+      "arth": "daanton ke liye theek; ve akshar jo daant se bolte hain (त थ द ध न)", "jad": "Neem ki datun aur Sanskrit varnamala",
+      "soch": "Tube par त थ द ध न ek ke neeche ek hain. Tube neeche se dabaate jao to akshar ek-ek karke mudte hain, paste barbaad nahi hota.",
+      "rang": ["tulsi", "chuna", "kajal"],
+      "obj": "a toothpaste tube in matte leaf green with five large Devanagari letters stacked down its length, and a toothbrush whose handle is uneven and knotted like a neem twig",
+      "s1": "in a steel tumbler on a cement washstand in a backyard in Gorakhpur, tube rolled up from the bottom, dried paste on the cap, morning light",
+      "s2": "a hand squeezing paste onto the twig-shaped brush over an old washbasin with a cracked mirror"
+    },
+    {
+      "id": "4-03", "item": "Baalon ka tel", "brand": "MURDHANYA", "dev": "मूर्धन्य", "iast": "mūrdhanya",
+      "arth": "sir ka; sabse upar; ट ठ ड ढ ण wala varg", "jad": "Champi aur varnamala",
+      "soch": "Botal ka dhakkan haath ki katori hai: ek champi jitna tel. Naam do kaam karta hai, sir ka tel aur sabse ooncha darja.",
+      "rang": ["kajal", "tulsi", "kansa"],
+      "obj": "a heavy dark glass bottle of herbal hair oil with a shallow cup-shaped metal cap that measures one head massage. Label printed directly on glass in dull gold with five large Devanagari letters",
+      "s1": "on a verandah step in Thrissur, oil drip on the glass and a ring of oil on the red cement floor, soft shade",
+      "s2": "a grandmother massaging oil into a child's hair on a verandah, both seen from behind, the bottle in the foreground"
+    },
+    {
+      "id": "4-04", "item": "Kanghi", "brand": "KANKATA", "dev": "कङ्कत", "iast": "kaṅkata",
+      "arth": "kanghi", "jad": "Channapatna ka laakh wala lakdi ka kaam",
+      "soch": "Ek taraf mote daant, doosri taraf mahin, purani do-muhi kanghi ki tarah. Beech ki reedh laakh se rangi hai, isliye tel nahi sokhti.",
+      "rang": ["mitti", "manjishtha", "haldi"],
+      "obj": "a double-sided neem-wood comb, wide teeth on one side and fine teeth on the other, with a central spine lacquered in thin turned bands of red and yellow",
+      "s1": "on a folded cotton towel beside a small mirror in a Ramanagara house, two hairs caught in the teeth, window light",
+      "s2": "a barber combing a customer's wet hair at a roadside shop, seen from behind"
+    },
+    {
+      "id": "4-05", "item": "Kajal aur bindi", "brand": "SAUVIRA", "dev": "सौवीर", "iast": "sauvīra",
+      "arth": "surma, anjan", "jad": "Pulli kolam ki bindu jaali",
+      "soch": "Bindi ka card kolam ki bindu jaali hai. Har bindi nikalne ke baad neeche chhapi rekha dikhti hai, poora card khaali hone par kolam ban jaata hai.",
+      "rang": ["manjishtha", "kajal", "chuna"],
+      "obj": "a small round kajal tin and a bindi card. The card is white with a grid of round maroon felt bindis; where bindis have been peeled off, a printed looping kolam line shows between the remaining dots",
+      "s1": "on a glass-topped dressing table in Madurai with a jasmine string and a few hairpins, half the bindis used, warm bulb light",
+      "s2": "a finger pressing a bindi onto a bathroom mirror where two old ones are already stuck"
+    },
+    {
+      "id": "4-06", "item": "Chhota aaina", "brand": "MUKURA", "dev": "मुकुर", "iast": "mukura",
+      "arth": "aaina", "jad": "Kutch ka abhla (sheeshe ki kadhai) aur Aranmula kannadi",
+      "soch": "Jebi aaina jiska cover kadhai wale kapde ka hai. Tanka hi kabza ka kaam karta hai, plastic ka kabza nahi tootta.",
+      "rang": ["rani", "kajal", "kansa"],
+      "obj": "a round pocket mirror held in a stiff black cloth cover, the mirror fixed by dense hot-pink and yellow interlaced embroidery stitches as in Kutch mirror-work. The cover folds over on a stitched hinge",
+      "s1": "lying open on a wooden bench in a Bhujodi courtyard, reflecting a strip of sky and roof tiles, bright shade",
+      "s2": "a woman on a local train checking her kajal in it, only her hand and the mirror sharp"
+    },
+    {
+      "id": "4-07", "item": "Kapde dhone ka sabun", "brand": "KSHALANA", "dev": "क्षालन", "iast": "kṣālana",
+      "arth": "dhona", "jad": "Rajasthan ki leheriya aur ghat ka pathar",
+      "soch": "Bar ke upar tirchi leheriya dhaariyan hain. Ye ragadne ki sateh bhi hain aur dikhati hain kitna sabun bacha.",
+      "rang": ["neel", "chuna", "haldi"],
+      "obj": "a long blue laundry soap bar with deep diagonal wave ridges moulded across the top, like Rajasthani leheriya cloth. Thin paper wrapper with the same diagonal in indigo and white",
+      "s1": "on a wet stone washing slab in Udaipur, foam and a scrubbing brush beside it, a bucket of clothes, strong sun",
+      "s2": "hands rubbing the bar on a shirt collar at a courtyard tap"
+    },
+    {
+      "id": "4-08", "item": "Chappal", "brand": "UPANAHA", "dev": "उपानह", "iast": "upānah",
+      "arth": "joota, chappal", "jad": "Kolhapuri ki gunthan aur Ajrakh ka taara",
+      "soch": "Rubber ki hawai chappal. Sole ke neeche Ajrakh ki taara-jaali grip deti hai aur geeli mitti par wahi chhaap chhodti hai. Patti gunthi hui hai, isliye ek jagah se nahi tootti.",
+      "rang": ["neel", "manjishtha", "kajal"],
+      "obj": "a pair of rubber flip-flops with an indigo sole and a braided madder-red strap in the manner of Kolhapuri sandals. One is turned over to show an eight-point star tread",
+      "s1": "outside a house door in Satara on wet earth, star-shaped footprints leading to the step, other worn footwear beside it, monsoon light",
+      "s2": "feet walking through a puddle in a lane, printed footprints on the dry side"
+    },
+
+    {
+      "id": "5-01", "item": "Taala", "brand": "ARGALA", "dev": "अर्गला", "iast": "argalā",
+      "arth": "darwaze ki kundi, aagal", "jad": "Dindigul aur Aligarh ke haath ke taale",
+      "soch": "Mota samlamb body, chaabi ke chhed par ghoomne wala dhakkan. Dhakkan khulne ki awaaz bhaari rakhi hai, taala lagne ka bharosa kaan se milta hai.",
+      "rang": ["loha", "kansa", "kajal"],
+      "obj": "a heavy trapezoid iron padlock with a brass face plate and a pivoting brass keyhole cover, thick shackle, two long-shank keys on a red thread. Machining marks visible",
+      "s1": "locked on a faded green wooden shop door in Dindigul, peeling paint and rust streaks, raking morning light",
+      "s2": "a shopkeeper bending to lock a rolling shutter at night under a street lamp"
+    },
+    {
+      "id": "5-02", "item": "Switchboard", "brand": "SPANDA", "dev": "स्पन्द", "iast": "spanda",
+      "arth": "dhadkan, kampan", "jad": "Kolam ke bindu aur rekha",
+      "soch": "Har switch par ubhra nishaan: ek bindu light, rekha pankha, gol plug. Andhere me aur kam nazar walon ke liye ungli se pehchaan.",
+      "rang": ["chuna", "kajal", "haldi"],
+      "obj": "a six-switch wall switchboard in off-white. Each rocker has a small raised tactile mark: a dot, a line or a ring. One fan regulator with a stepped dial",
+      "s1": "on a lime-washed wall in a Jodhpur house, hand smudges around the plate, a calendar nail beside it, side light showing the raised marks",
+      "s2": "an elderly hand finding the switch in near darkness, light from the next room"
+    },
+    {
+      "id": "5-03", "item": "LED bulb", "brand": "BHASVARA", "dev": "भास्वर", "iast": "bhāsvara",
+      "arth": "chamakta hua", "jad": "Akash kandil (Maharashtra ki Diwali laltain)",
+      "soch": "Bulb ka dibba phenkna nahi padta: khol kar ulta karo to kandil ban jaata hai, usi bulb ke upar tang jaata hai.",
+      "rang": ["kesar", "haldi", "chuna"],
+      "obj": "an LED bulb and its carton. The carton is slit and folds out into a small faceted paper lantern in orange and yellow. One carton is still a plain box, the other hangs as a lit lantern",
+      "s1": "hanging from a bare wire in a balcony in Dadar at dusk, clothesline and neighbouring windows behind, lantern glowing",
+      "s2": "a boy's hands folding the carton into a lantern on a tiled floor, the bulb beside him"
+    },
+    {
+      "id": "5-04", "item": "Torch", "brand": "ULKA", "dev": "उल्का", "iast": "ulkā",
+      "arth": "jalti hui lakdi, mashaal; aasman se girta tara", "jad": "Mashaal aur baans ki tokri ki bunai",
+      "soch": "Pakad par tokri ki bunai jaisi knurling, geele haath se bhi nahi chhoot'ti. Peeche ka chhalla khoonti par tangta hai, bijli jaane par haath seedha wahin jaata hai.",
+      "rang": ["loha", "kesar", "kajal"],
+      "obj": "a steel two-cell torch with a flared head and a basket-weave knurled grip, an orange ring at the switch and a hanging loop at the tail",
+      "s1": "hanging from a nail beside a wooden door in a Himachal village house, scratched metal, dim evening light",
+      "s2": "a farmer walking a field path at night with the beam on wet grass, seen from behind"
+    },
+    {
+      "id": "5-05", "item": "Chhat ka pankha", "brand": "VYAJANA", "dev": "व्यजन", "iast": "vyajana",
+      "arth": "pankha jhalna", "jad": "Taad ke patte ka haath-pankha",
+      "soch": "Har pankh me taad-pankhe ki chunnat jaisi teen dhaariyan. Dhaari patli chaadar ko sakht karti hai, isliye halka material chal jaata hai.",
+      "rang": ["mitti", "shankh", "kansa"],
+      "obj": "a three-blade ceiling fan. Each blade is pressed with shallow pleats radiating from the hub like a palm-leaf hand fan, matte clay-brown with a pale edge",
+      "s1": "on a high wooden-beam ceiling in a Karaikudi house, slight dust on the leading edges, daylight from tall windows, fan still",
+      "s2": "running with motion blur above a family asleep on floor mats in the afternoon, seen from the doorway"
+    },
+    {
+      "id": "5-06", "item": "Deewar ghadi", "brand": "GHATIKA", "dev": "घटिका", "iast": "ghaṭikā",
+      "arth": "24 minute ka samay-maap", "jad": "Din ke 60 ghati aur 8 prahar",
+      "soch": "Bahar aam 12 ghante, andar ek patla chhalla jisme 60 ghati aur 8 prahar. Aam ghadi ki tarah turant padhi jaati hai, purana samay jaanne wale ke liye doosri parat hai.",
+      "rang": ["chuna", "manjishtha", "kajal"],
+      "obj": "a round wall clock with a lime-white enamel dial. Normal 12-hour numerals outside, a thin inner ring divided into sixty small marks and eight shaded watches of the day. Plain black hands",
+      "s1": "above the counter of a post office in Ujjain, wall paint uneven, wires clipped along the wall, tube light, time showing ten past ten",
+      "s2": "seen from a kitchen floor above a doorway with a mango-leaf toran"
+    },
+    {
+      "id": "5-07", "item": "Chhata", "brand": "ATAPATRA", "dev": "आतपत्र", "iast": "ātapatra",
+      "arth": "dhoop se bachane wala", "jad": "Pipli ka applique (Odisha)",
+      "soch": "Bahar kaala, andar rang. Baarish me sadak saadi dikhti hai aur chhate ke neeche wale ko Pipli ka chandwa milta hai.",
+      "rang": ["kajal", "kesar", "tulsi"],
+      "obj": "a black umbrella with a curved cane handle. The inside of the canopy is bright appliqué in orange, green, white and yellow concentric bands with simple cut-cloth petals, as in Pipli canopies",
+      "s1": "open and drying on a verandah floor in Puri, raindrops on the black cloth, the bright inside visible, grey rain light",
+      "s2": "a schoolgirl walking in heavy rain, seen from low behind so the inside of the canopy shows"
+    },
+    {
+      "id": "5-08", "item": "Gamchha", "brand": "DUKULA", "dev": "दुकूल", "iast": "dukūla",
+      "arth": "mahin kapda", "jad": "Bihar, Bengal aur Assam ka gamchha",
+      "soch": "Chaarkhana sach me naap hai: har khaana 5 cm. Mistri, darzi, sabzi wala, sab isse naap sakte hain.",
+      "rang": ["manjishtha", "chuna", "neel"],
+      "obj": "a thin handloom cotton towel in red and white checks, every check exactly 5 cm, with small woven tick marks along one selvedge so it doubles as a measuring tape",
+      "s1": "hung over a bamboo pole in a weaver's yard in Bhagalpur, slightly faded, sunlight coming through the weave",
+      "s2": "around the neck of a carpenter who is using one edge to measure a plank, face out of frame"
+    },
+
+    {
+      "id": "6-01", "item": "Hindi varnamala chart (अ से अनार)", "brand": "BHURJA", "dev": "भूर्ज", "iast": "bhūrja",
+      "arth": "bhojpatra", "jad": "Varnamala ka uchcharan-kram: kanth se hoth tak",
+      "soch": "Akshar line me nahi, bolne ki jagah ke hisaab se saje hain. Kanth, taalu, moordha, daant, hoth. Bachcha chart se seekhta hai ki awaaz muh me kahan banti hai. Poori soochi docs/06 me.",
+      "rang": ["chuna", "geru", "neel"],
+      "obj": "a large cloth-backed wall chart of the Hindi alphabet, five columns of letters each with one small flat-colour picture, wooden rods at top and bottom, lime-white ground with ochre and indigo printing",
+      "s1": "hung slightly crooked on the wall of a government primary school in Sehore, chalk dust, wooden benches, morning light through barred windows",
+      "s2": "a teacher's hand pointing at the letter with a stick, backs of children's heads in the foreground"
+    },
+    {
+      "id": "6-02", "item": "ABCD chart", "brand": "BHURJA", "dev": "भूर्ज", "iast": "bhūrja",
+      "arth": "bhojpatra", "jad": "Bharat ki cheezein, Ajrakh se Zero tak",
+      "soch": "A for Ajrakh se Z for Zero. X par das (roman X) aur Z par shoonya: chart ka ant Bharat ki ginti par hota hai. Poori soochi docs/06 me.",
+      "rang": ["neel", "chuna", "haldi"],
+      "obj": "a large cloth-backed English alphabet wall chart, 26 squares, each a letter with one flat-colour picture of an Indian object, indigo ground with lime-white and turmeric printing, wooden rods at top and bottom",
+      "s1": "on a painted wall of an anganwadi in Mayurbhanj, a low shelf of worn toys below, soft daylight from the door",
+      "s2": "a small child's finger on the last square with a zero, chart filling the frame"
+    },
+    {
+      "id": "6-03", "item": "Copy (notebook)", "brand": "BHURJA", "dev": "भूर्ज", "iast": "bhūrja",
+      "arth": "bhojpatra, jis par granth likhe jaate the", "jad": "Pandulipi aur shirorekha",
+      "soch": "Devanagari upar ki rekha se latakti hai, isliye is copy me gehri line upar hai aur halki neeche. English copy me ulta hota hai. Hindi likhne wale bachche ke liye pehli sahi ruling.",
+      "rang": ["mitti", "kajal", "chuna"],
+      "obj": "a stitched school notebook with a pale birch-bark textured cover and visible red thread binding, open to a page where each writing row has a dark top line and a faint lower line, Hindi handwriting hanging from the dark line",
+      "s1": "open on a scratched wooden school desk in Almora, a pencil in the fold, ink-stained page corner, cold window light",
+      "s2": "a child writing in it on a floor mat under a bulb, hand and page only"
+    },
+    {
+      "id": "6-04", "item": "Pencil aur sharpener", "brand": "TANKA", "dev": "टङ्क", "iast": "ṭaṅka",
+      "arth": "pathar kaatne ki chheni", "jad": "Shilpi ki chheni",
+      "soch": "Tikona pencil jo ludhakta nahi. Ek phalak par cm ke nishaan, to chhota scale bhi. Peeche ka sira chheni jaisa kata hua.",
+      "rang": ["geru", "kajal", "chuna"],
+      "obj": "triangular pencils in red ochre with a chisel-cut tail end and centimetre marks along one face, with a small cast-metal block sharpener. Paper sleeve pack of ten",
+      "s1": "scattered on a stone carver's low table in Mahabalipuram beside real iron chisels and stone dust, open shade",
+      "s2": "a child sharpening one over a newspaper, curled shavings in focus"
+    },
+    {
+      "id": "6-05", "item": "Rubber (eraser)", "brand": "LOPA", "dev": "लोप", "iast": "lopa",
+      "arth": "mit jaana; vyakaran me akshar ka gayab hona", "jad": "Panini ka lopa",
+      "soch": "Kaagaz ki patti par लोप baar-baar chhapa hai, har baar halka. Rubber ghiste jao, patti phaadte jao, naam khud mitta jaata hai.",
+      "rang": ["chuna", "kajal", "geru"],
+      "obj": "a white block eraser in a paper sleeve. The same two-letter Devanagari word is printed down the sleeve several times, each fainter than the last until it disappears at the end",
+      "s1": "half used on a page of pencilled sums on a Kota hostel desk, rubber crumbs, desk lamp at night",
+      "s2": "a hand rubbing out one letter on a page, sleeve torn halfway"
+    },
+    {
+      "id": "6-06", "item": "Geometry box", "brand": "SHULBA", "dev": "शुल्ब", "iast": "śulba",
+      "arth": "naapne ki rassi", "jad": "Shulba Sutra, Baudhayana ka karn-niyam",
+      "soch": "Dibbe me aam saamaan ke saath ek 12 gaanth ki dori. 3-4-5 ka tikon banao to samkon ban jaata hai. Pehle haath se samjho, phir formula likho.",
+      "rang": ["neel", "haldi", "loha"],
+      "obj": "an indigo tin geometry box with compass, divider, set squares and scale, plus a knotted cotton cord with twelve equal intervals. The inside of the lid shows a simple line diagram of a rectangle and its diagonal",
+      "s1": "open on a school verandah floor in Nashik, the knotted cord pulled into a 3-4-5 triangle on the stone with three pebbles, sharp sunlight",
+      "s2": "two students holding the cord tight on a playground to mark a right angle"
+    },
+    {
+      "id": "6-07", "item": "Rang (watercolour)", "brand": "RANJAKA", "dev": "रञ्जक", "iast": "rañjaka",
+      "arth": "rangne wala", "jad": "Neel, geru, haldi, kajal, chuna: Bharat ke rang",
+      "soch": "Barah rang, sab ke naam Bharat ki cheezon par: neel, geru, haldi, jamun, mitti. Bachcha rang ka naam aur uski jagah saath me seekhta hai.",
+      "rang": ["geru", "neel", "haldi"],
+      "obj": "a flat tin of twelve watercolour pans in earthy Indian colours: indigo, red ochre, turmeric, lamp black, lime white, madder, leaf green, plum. Each pan is a shallow round like a clay diya",
+      "s1": "open and messy on a mat in Raghurajpur, a glass of dirty water, a brush, half a palm-leaf drawing, courtyard light",
+      "s2": "a child's painted fingers mixing yellow and blue in the lid"
+    },
+    {
+      "id": "6-08", "item": "Calculator", "brand": "GANAKA", "dev": "गणक", "iast": "gaṇaka",
+      "arth": "ganit jaanne wala", "jad": "Shoonya, dashmalav aur lakh-crore ki ginti",
+      "soch": "Comma Bharatiya tareeke se lagta hai: 12,34,567. Screen par lakh aur crore ke nishaan. Shoonya ka button sabse bada.",
+      "rang": ["kajal", "kesar", "chuna"],
+      "obj": "a solar desk calculator in matte black with rounded keys, a large orange zero key, both international and Devanagari digits on each key, and a display reading 12,34,567 with Indian comma grouping",
+      "s1": "on a cloth merchant's ledger in Surat, fabric swatches and a steel tea glass, worn keys, tube light",
+      "s2": "a vegetable vendor tapping the keys beside a weighing scale at an evening market"
+    },
+
+    {
+      "id": "7-01", "item": "Gali ka naam-patta", "brand": "SARANI", "dev": "सरणि", "iast": "saraṇi",
+      "arth": "raasta, path", "jad": "Enamel ke purane naam-patte aur haath ki likhai",
+      "soch": "Sabse upar rajya ki lipi, phir Hindi, phir English. Sirf neeche ki patti me us ilaake ka bunai-namoona. Mohalla rang se nahi, namoone se pehchana jaata hai.",
+      "rang": ["neel", "chuna", "haldi"],
+      "obj": "a deep-blue vitreous enamel street name plate with white lettering in three scripts stacked by size, and a single narrow band of local textile pattern along the bottom edge. Four corner screws, small chips in the enamel",
+      "s1": "on the corner wall of a lane in Old Bhuj, lime plaster peeling, electric wires, a parked cycle, late sun",
+      "s2": "seen from across the lane with a milkman passing, sign small but readable"
+    },
+    {
+      "id": "7-02", "item": "Rukiye (STOP) sign", "brand": "SARANI", "dev": "सरणि", "iast": "saraṇi",
+      "arth": "raasta, path", "jad": "Mandir ki geru-chuna patti",
+      "soch": "Sign ka chehra bilkul waisa jaisa IRC 67 kehta hai: laal ashtkon, safed akshar. Sanskriti sirf khambhe ki neev par, geru aur chune ki patti me, jo raat me khambha bhi dikhati hai.",
+      "rang": ["manjishtha", "chuna", "geru"],
+      "obj": "a standard red octagonal stop sign with white border on a steel pole. The face is entirely standard. Only the concrete foot of the pole is painted in broad ochre and white vertical stripes like a south Indian temple wall",
+      "s1": "at a quiet junction in Kumbakonam, a scooter waiting, dusty road edge, midday light",
+      "s2": "the same junction at dusk in headlights, striped base clearly visible"
+    },
+    {
+      "id": "7-03", "item": "Meel ka pathar", "brand": "SARANI", "dev": "सरणि", "iast": "saraṇi",
+      "arth": "raasta, path", "jad": "Kos minar aur pathar ki khudai",
+      "soch": "Rang ka code wahi jo highway par chalta hai. Ank pathar me khude hain, paint utar jaaye tab bhi padhe jaate hain. Neev baithne layak chaudi, chalne wale ke liye.",
+      "rang": ["chuna", "haldi", "kajal"],
+      "obj": "a rounded-top highway milestone in local stone, yellow head and white body, the numerals and place name carved deep and painted black, with a broad low stone foot wide enough to sit on",
+      "s1": "on the shoulder of a two-lane highway near Orchha, dry grass, tyre dust on the stone, flat noon light",
+      "s2": "an old man resting on the foot of the stone with a cloth bundle, seen from behind"
+    },
+    {
+      "id": "7-04", "item": "Street lamp", "brand": "SARANI", "dev": "सरणि", "iast": "saraṇi",
+      "arth": "raasta, path", "jad": "Maharashtra ke mandiron ka deepstambh",
+      "soch": "Deepstambh bhi raaste ki roshni hi tha. Khambha upar ko patla hota hai, chhoti-chhoti deewat jaisi bhujayein hain aur har LED neeche ko dekhti hai, isliye aankh me nahi chubhti.",
+      "rang": ["loha", "kansa", "kajal"],
+      "obj": "a cast-iron street lamp post that tapers upward with small stepped bracket cups in tiers, like a stone deepstambha lamp tower. Only the top tier carries downward-facing warm LED lamps",
+      "s1": "on a narrow street in Wai just after sunset, wet road reflecting the light, parked scooters, house windows lit",
+      "s2": "in flat daylight with posters stuck on the lower pole and a tea stall at its foot"
+    },
+    {
+      "id": "7-05", "item": "Bus stop", "brand": "SARANI", "dev": "सरणि", "iast": "saraṇi",
+      "arth": "raasta, path", "jad": "Gaon ka mandapa aur jaali",
+      "soch": "Chaar khambhe, bhaari chhat, peeche mitti ki jaali. Jaali hawa aane deti hai aur dhoop rokti hai. Route ki soochi haath se likhi, badalna sasta.",
+      "rang": ["mitti", "chuna", "neel"],
+      "obj": "a small bus shelter built like a village mandapa: four plain stone pillars, a deep flat roof, a back wall of perforated terracotta blocks and a stone bench. A hand-painted route board hangs on one pillar",
+      "s1": "on a state highway near Badami, people waiting in the shade, light through the terracotta lattice on the floor, afternoon",
+      "s2": "in heavy rain with a bus pulling in, headlights on"
+    },
+    {
+      "id": "7-06", "item": "Manhole ka dhakkan", "brand": "SARANI", "dev": "सरणि", "iast": "saraṇi",
+      "arth": "raasta, path", "jad": "Harappa ki dhaki hui naliyan; sikku kolam",
+      "soch": "Kolam ki ubhri rekha har disha me grip deti hai, paani rekhaon ke beech se nikal jaata hai. Beech me ward ka number. Kisi dharmik chinh ka istemal nahi, kyunki log ispar chalte hain.",
+      "rang": ["loha", "kajal", "geru"],
+      "obj": "a round cast-iron manhole cover with one continuous raised looping line woven around a grid of raised dots, as in a sikku kolam. Ward number in the centre, no religious symbols",
+      "s1": "set in a cracked concrete lane in Mylapore, a real white rice-flour kolam at a doorstep nearby, wet from cleaning, early morning",
+      "s2": "close view with a bicycle wheel crossing it and dust in the grooves"
+    },
+    {
+      "id": "7-07", "item": "Ped ka gherav", "brand": "SARANI", "dev": "सरणि", "iast": "saraṇi",
+      "arth": "raasta, path", "jad": "Aalavaal: ped ke neeche paani ka thaala; Khejarli ke Bishnoi",
+      "soch": "1:2:4 ki eenton ka gol thaala jo baarish ka paani jad tak rokta hai, upar baans ki jaali jo tane ke saath khulti jaati hai.",
+      "rang": ["geru", "tulsi", "mitti"],
+      "obj": "a young khejri tree on a footpath inside a low circular basin of red bricks, with an open bamboo lattice guard tied with jute around the trunk. Damp soil in the basin",
+      "s1": "on a Jodhpur footpath beside a parked auto-rickshaw, a stray dog asleep in its shade, hard light",
+      "s2": "a shopkeeper pouring leftover water from a steel jug into the basin in the evening"
+    },
+    {
+      "id": "7-08", "item": "Shauchalay ka sign", "brand": "SARANI", "dev": "सरणि", "iast": "saraṇi",
+      "arth": "raasta, path", "jad": "Bindu aur rekha",
+      "soch": "Mahila, purush, divyang: teeno chitra sirf bindu aur rekha se bane hain. Door se saaf dikhte hain, bina padhe samajh aate hain. Kisi Adivasi kala ki nakal nahi.",
+      "rang": ["neel", "chuna", "kajal"],
+      "obj": "a public toilet sign on blue enamel with three simple white pictograms, woman, man and wheelchair user, each drawn only from dots and single-weight lines, with Hindi and local-script labels",
+      "s1": "on the tiled outer wall of a clean public toilet at a bus stand in Ujjain, people passing, daylight",
+      "s2": "lit from above at night, seen from ten metres away, still readable"
+    },
+
+    {
+      "id": "8-01", "item": "Dawa ki strip", "brand": "BHESHAJA", "dev": "भेषज", "iast": "bheṣaja",
+      "arth": "dawa", "jad": "Din ke prahar",
+      "soch": "Strip me teen line: ugta suraj, sir par suraj, chand. Subah, dopahar, raat. Jo padh nahi sakta wo bhi sahi samay par sahi goli leta hai. Naam ki jagah sirf 'namoona' likha jaayega, koi asli dawa nahi.",
+      "rang": ["chuna", "neel", "kesar"],
+      "obj": "a blister strip of plain white tablets arranged in three rows. The foil is marked with a rising sun, a high sun and a moon, one symbol per row. Clearly labelled as a sample, no drug name",
+      "s1": "on a folded prescription on a bedside stool in Nagpur beside a steel glass of water and spectacles, three tablets already used, lamp light",
+      "s2": "an elderly hand pressing out a tablet from the moon row"
+    },
+    {
+      "id": "8-02", "item": "Patti (bandage)", "brand": "BANDHA", "dev": "बन्ध", "iast": "bandha",
+      "arth": "baandhna, patti", "jad": "Sushruta Samhita me patti baandhne ke kai prakaar",
+      "soch": "Paanch rang, sab Bharat ki twacha ke. Kapda bunai wala, isliye mudne par nahi ukhadta. Dibba tin ka, jo baad me sui-dhaage ka dibba banta hai.",
+      "rang": ["mitti", "tamba", "chuna"],
+      "obj": "a flat tin of woven cotton adhesive bandages in five shades from light wheat to deep brown skin tones. Plain cross mark is absent; the tin has one ochre woven band",
+      "s1": "open on a mechanic's workbench in Coimbatore among spanners and rag, greasy fingerprints on the lid, shop light",
+      "s2": "a brown finger with a matching bandage tightening a bolt"
+    },
+    {
+      "id": "8-03", "item": "Sanitary pad", "brand": "ARTAVA", "dev": "आर्तव", "iast": "ārtava",
+      "arth": "ritu ka; maasik", "jad": "Punjab ki phulkari",
+      "soch": "Packet kaali polythene ya akhbaar me chhupane ke liye nahi bana. Gehra manjishtha rang aur phulkari ki seedhi taar wali jyamiti, shelf par garv se khada. Istemal ke baad lapetne ka kaagaz har pad ke saath.",
+      "rang": ["manjishtha", "haldi", "rani"],
+      "obj": "a paper pack of sanitary pads in deep madder red with bold turmeric and pink phulkari darning-stitch geometry covering the whole front. It stands upright, product name clear, nothing hidden",
+      "s1": "in the front row of a medical shop shelf in Ludhiana between soap and toothpaste, price sticker on it, tube light",
+      "s2": "a young woman paying for it at the counter and putting it in her bag uncovered, her face out of frame"
+    },
+    {
+      "id": "8-04", "item": "Dukaan ka QR stand", "brand": "SHRENI", "dev": "श्रेणि", "iast": "śreṇi",
+      "arth": "vyapariyon aur karigaron ka sangh", "jad": "Harappa ki chaukor mohar",
+      "soch": "Harappa ki mohar bhi chaukor thi aur vyapar ki pehchaan thi. Stand ka frame wahi mohar hai, beech me QR. QR asli file se lagega, AI se nahi, warna scan nahi hoga.",
+      "rang": ["shankh", "kajal", "geru"],
+      "obj": "a small square countertop payment stand in off-white cast stone, bevelled edges like an Indus seal, with a flat white square in the centre holding a printed code and a clear white margin around it",
+      "s1": "on the counter of a sugarcane juice cart in Pune, wet surface, coins and lemons, bright daylight",
+      "s2": "a customer's phone held over it, the shopkeeper's hands crushing cane behind"
+    },
+    {
+      "id": "8-05", "item": "Bus aur rail ka ticket", "brand": "PRASTHANA", "dev": "प्रस्थान", "iast": "prasthāna",
+      "arth": "ravana hona", "jad": "Saree: body, border, pallu",
+      "soch": "Ticket ka body safed aur saaf, sirf jaankari. Phatne wala hissa pallu hai, poora namoona wahin. Conductor phaadta hai to pallu yaatri ke paas rehta hai. Har rajya ka alag pallu.",
+      "rang": ["chuna", "rani", "neel"],
+      "obj": "a long narrow paper bus ticket. Two-thirds is plain white with printed fare and route, then a perforation, then a densely patterned stub in pink and indigo like the end-piece of a sari",
+      "s1": "tucked under a watch strap on a wrist holding the bus rail in Madurai, evening traffic light through the window",
+      "s2": "a strip of tickets in a conductor's leather pouch with coins"
+    },
+    {
+      "id": "8-06", "item": "Auto-rickshaw", "brand": "DRUTA", "dev": "द्रुत", "iast": "druta",
+      "arth": "tez, fauran", "jad": "Gaadi par haath ki likhai aur kinaari",
+      "soch": "Body ka rang wahi jo RTO maangta hai. Sanskriti seat ke kapde, parde ki kinaari aur peeche ke haath se likhe naam me. Kiraya aur number upar, saaf jagah me.",
+      "rang": ["tulsi", "haldi", "kajal"],
+      "obj": "a green and yellow auto-rickshaw in ordinary regulation colours. Seat covers in striped handloom cloth, a scalloped canvas trim along the hood edge, and a hand-lettered back panel with a painted border",
+      "s1": "parked outside a railway station in Ahmedabad, mud on the wheel arches, driver's cloth on the handlebar, low evening sun",
+      "s2": "from behind in slow traffic, the hand-lettered back panel sharp and the road blurred"
+    },
+    {
+      "id": "8-07", "item": "Pyau (paani ka sthaan)", "brand": "PRAPA", "dev": "प्रपा", "iast": "prapā",
+      "arth": "raste me paani pilane ki jagah", "jad": "Pyau ki parampara; mitti ka matka",
+      "soch": "Matke ki deewar aur jaali se hawa paani thanda karti hai, bijli nahi lagti. Do oonchai ke nal: bade aur bachche ya wheelchair. Kisi ki jaati ya dharm ka sawaal nahi, sab ek nal se peete hain.",
+      "rang": ["mitti", "chuna", "neel"],
+      "obj": "a free public drinking-water kiosk: a thick lime-washed wall holding rows of terracotta pots behind a clay lattice, two brass taps at different heights and a stone drain below",
+      "s1": "on a hot footpath in Jaipur, wet stone under the taps, a steel tumbler on a chain, people queuing, white noon light",
+      "s2": "a child at the lower tap and a porter at the upper tap drinking at the same time, seen from the side"
+    },
+    {
+      "id": "8-08", "item": "Kirana dukaan ka board", "brand": "PATTIKA", "dev": "पट्टिका", "iast": "paṭṭikā",
+      "arth": "takhti, pat", "jad": "Painter ki haath ki likhai",
+      "soch": "Flex ki jagah tin par haath ki likhai. Teen line ka pakka dhaancha: naam, kya milta hai, kab se. Painter ka naam kone me zaroor.",
+      "rang": ["haldi", "manjishtha", "neel"],
+      "obj": "a hand-painted sheet-metal signboard above a small grocery shop, thick Devanagari letters with a painted drop shadow, a smaller line listing goods, and the painter's signature in the corner. Brush marks visible",
+      "s1": "above an open kirana shop in the old city of Prayagraj, sacks and jars below, faded edges on the board, morning light",
+      "s2": "a sign painter on a bamboo ladder finishing the last letter, seen from below and behind"
+    }
+  ]
+}
