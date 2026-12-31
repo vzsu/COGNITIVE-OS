@@ -1,0 +1,23 @@
+{
+  "name": "nagar",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node test/town.test.mjs"
+  },
+  "dependencies": {
+    "@dgreenheck/ez-tree": "^1.1.0",
+    "@fontsource/khand": "^6.0.0",
+    "@fontsource/mukta": "^6.0.0",
+    "@fontsource/rozha-one": "^6.0.0",
+    "@fontsource/tiro-devanagari-sanskrit": "^6.0.2",
+    "@fontsource/yatra-one": "^6.0.0",
+    "d3-selection": "^3.0.0",
+    "d3-zoom": "^3.0.0",
+    "epanet-js": "^0.9.0",
+    "esbuild": "^0.28.2",
+    "lucide-static": "^1.97.0",
+    "three": "^0.180.0"
+  }
+}
