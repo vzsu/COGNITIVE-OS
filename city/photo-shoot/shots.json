@@ -1,0 +1,930 @@
+[
+ {
+  "id": "t-nagar",
+  "group": "Town",
+  "title": "nagar",
+  "ratio": "3:2 landscape",
+  "ref": "ref/t-nagar.jpg",
+  "out": "photos/t-nagar.jpg",
+  "must": [],
+  "prompt": "The attached image is a 3D model view of a planned town. Keep the same camera angle, the same buildings in the same places, the same proportions and street widths, and any signboard lettering exactly as it is. Re-photograph it as a completely real place: aerial view of a small Chhattisgarh town at golden hour, terracotta tile and flat concrete roofs, lanes, neem and peepal canopies, paddy fields to the horizon, faint dust haze. Photographic language of the best Indian documentary and architecture photography: colour carries the composition, layered foreground, middle and background, a human scale, natural light with a clear direction, deep but open shadows, true skin and material texture, slight dust in the air. Full-frame or medium-format look. No HDR glow, no oversaturation, no plastic or CGI look, no text overlays, no watermark, no border. People are small and unidentifiable. Aspect ratio 3:2 landscape."
+ },
+ {
+  "id": "t-mandir",
+  "group": "Town",
+  "title": "mandir",
+  "ratio": "3:2 landscape",
+  "ref": "ref/t-mandir.jpg",
+  "out": "photos/t-mandir.jpg",
+  "must": [],
+  "prompt": "The attached image is a 3D model view of a planned town. Keep the same camera angle, the same buildings in the same places, the same proportions and street widths, and any signboard lettering exactly as it is. Re-photograph it as a completely real place: a stone temple with a curvilinear shikhara and saffron flag at sunrise, mist on the courtyard, a few devotees in saris and dhotis far from camera. Photographic language of the best Indian documentary and architecture photography: colour carries the composition, layered foreground, middle and background, a human scale, natural light with a clear direction, deep but open shadows, true skin and material texture, slight dust in the air. Full-frame or medium-format look. No HDR glow, no oversaturation, no plastic or CGI look, no text overlays, no watermark, no border. People are small and unidentifiable. Aspect ratio 3:2 landscape."
+ },
+ {
+  "id": "t-haat",
+  "group": "Town",
+  "title": "haat",
+  "ratio": "3:2 landscape",
+  "ref": "ref/t-haat.jpg",
+  "out": "photos/t-haat.jpg",
+  "must": [],
+  "prompt": "The attached image is a 3D model view of a planned town. Keep the same camera angle, the same buildings in the same places, the same proportions and street widths, and any signboard lettering exactly as it is. Re-photograph it as a completely real place: a weekly village market, sheds with tiled and tin roofs, heaps of vegetables and spices, sellers seated on the ground, late afternoon side light. Photographic language of the best Indian documentary and architecture photography: colour carries the composition, layered foreground, middle and background, a human scale, natural light with a clear direction, deep but open shadows, true skin and material texture, slight dust in the air. Full-frame or medium-format look. No HDR glow, no oversaturation, no plastic or CGI look, no text overlays, no watermark, no border. People are small and unidentifiable. Aspect ratio 3:2 landscape."
+ },
+ {
+  "id": "t-bazaar",
+  "group": "Town",
+  "title": "bazaar",
+  "ratio": "3:2 landscape",
+  "ref": "ref/t-bazaar.jpg",
+  "out": "photos/t-bazaar.jpg",
+  "must": [],
+  "prompt": "The attached image is a 3D model view of a planned town. Keep the same camera angle, the same buildings in the same places, the same proportions and street widths, and any signboard lettering exactly as it is. Re-photograph it as a completely real place: a main street of small shops with hand-painted Devanagari signboards, seen from walking height in warm evening light. Photographic language of the best Indian documentary and architecture photography: colour carries the composition, layered foreground, middle and background, a human scale, natural light with a clear direction, deep but open shadows, true skin and material texture, slight dust in the air. Full-frame or medium-format look. No HDR glow, no oversaturation, no plastic or CGI look, no text overlays, no watermark, no border. People are small and unidentifiable. Aspect ratio 3:2 landscape."
+ },
+ {
+  "id": "t-yog",
+  "group": "Town",
+  "title": "yog",
+  "ratio": "3:2 landscape",
+  "ref": "ref/t-yog.jpg",
+  "out": "photos/t-yog.jpg",
+  "must": [],
+  "prompt": "The attached image is a 3D model view of a planned town. Keep the same camera angle, the same buildings in the same places, the same proportions and street widths, and any signboard lettering exactly as it is. Re-photograph it as a completely real place: a public park at dawn with people doing yoga on a platform and a red-earth wrestling ring, dew and low mist. Photographic language of the best Indian documentary and architecture photography: colour carries the composition, layered foreground, middle and background, a human scale, natural light with a clear direction, deep but open shadows, true skin and material texture, slight dust in the air. Full-frame or medium-format look. No HDR glow, no oversaturation, no plastic or CGI look, no text overlays, no watermark, no border. People are small and unidentifiable. Aspect ratio 3:2 landscape."
+ },
+ {
+  "id": "t-talab",
+  "group": "Town",
+  "title": "talab",
+  "ratio": "3:2 landscape",
+  "ref": "ref/t-talab.jpg",
+  "out": "photos/t-talab.jpg",
+  "must": [],
+  "prompt": "The attached image is a 3D model view of a planned town. Keep the same camera angle, the same buildings in the same places, the same proportions and street widths, and any signboard lettering exactly as it is. Re-photograph it as a completely real place: a village pond with stone ghat steps and two small domed pavilions, morning mist over still green water. Photographic language of the best Indian documentary and architecture photography: colour carries the composition, layered foreground, middle and background, a human scale, natural light with a clear direction, deep but open shadows, true skin and material texture, slight dust in the air. Full-frame or medium-format look. No HDR glow, no oversaturation, no plastic or CGI look, no text overlays, no watermark, no border. People are small and unidentifiable. Aspect ratio 3:2 landscape."
+ },
+ {
+  "id": "t-mall",
+  "group": "Town",
+  "title": "mall",
+  "ratio": "3:2 landscape",
+  "ref": "ref/t-mall.jpg",
+  "out": "photos/t-mall.jpg",
+  "must": [],
+  "prompt": "The attached image is a 3D model view of a planned town. Keep the same camera angle, the same buildings in the same places, the same proportions and street widths, and any signboard lettering exactly as it is. Re-photograph it as a completely real place: a three-floor market building with a pierced brick screen facade at blue hour, lit from inside, wet road in front. Photographic language of the best Indian documentary and architecture photography: colour carries the composition, layered foreground, middle and background, a human scale, natural light with a clear direction, deep but open shadows, true skin and material texture, slight dust in the air. Full-frame or medium-format look. No HDR glow, no oversaturation, no plastic or CGI look, no text overlays, no watermark, no border. People are small and unidentifiable. Aspect ratio 3:2 landscape."
+ },
+ {
+  "id": "t-khet",
+  "group": "Town",
+  "title": "khet",
+  "ratio": "3:2 landscape",
+  "ref": "ref/t-khet.jpg",
+  "out": "photos/t-khet.jpg",
+  "must": [],
+  "prompt": "The attached image is a 3D model view of a planned town. Keep the same camera angle, the same buildings in the same places, the same proportions and street widths, and any signboard lettering exactly as it is. Re-photograph it as a completely real place: a cow shelter with long tiled sheds, white zebu cattle and golden haystacks, paddy fields and morning mist behind. Photographic language of the best Indian documentary and architecture photography: colour carries the composition, layered foreground, middle and background, a human scale, natural light with a clear direction, deep but open shadows, true skin and material texture, slight dust in the air. Full-frame or medium-format look. No HDR glow, no oversaturation, no plastic or CGI look, no text overlays, no watermark, no border. People are small and unidentifiable. Aspect ratio 3:2 landscape."
+ },
+ {
+  "id": "t-raat",
+  "group": "Town",
+  "title": "raat",
+  "ratio": "3:2 landscape",
+  "ref": "ref/t-raat.jpg",
+  "out": "photos/t-raat.jpg",
+  "must": [],
+  "prompt": "The attached image is a 3D model view of a planned town. Keep the same camera angle, the same buildings in the same places, the same proportions and street widths, and any signboard lettering exactly as it is. Re-photograph it as a completely real place: aerial view of the town at dusk, warm street lamps and lit windows under a deep blue sky. Photographic language of the best Indian documentary and architecture photography: colour carries the composition, layered foreground, middle and background, a human scale, natural light with a clear direction, deep but open shadows, true skin and material texture, slight dust in the air. Full-frame or medium-format look. No HDR glow, no oversaturation, no plastic or CGI look, no text overlays, no watermark, no border. People are small and unidentifiable. Aspect ratio 3:2 landscape."
+ },
+ {
+  "id": "t-school",
+  "group": "Town",
+  "title": "school",
+  "ratio": "3:2 landscape",
+  "ref": "ref/t-school.jpg",
+  "out": "photos/t-school.jpg",
+  "must": [],
+  "prompt": "The attached image is a 3D model view of a planned town. Keep the same camera angle, the same buildings in the same places, the same proportions and street widths, and any signboard lettering exactly as it is. Re-photograph it as a completely real place: a long single-storey-and-a-half government school building with a wide playground, bright clear morning. Photographic language of the best Indian documentary and architecture photography: colour carries the composition, layered foreground, middle and background, a human scale, natural light with a clear direction, deep but open shadows, true skin and material texture, slight dust in the air. Full-frame or medium-format look. No HDR glow, no oversaturation, no plastic or CGI look, no text overlays, no watermark, no border. People are small and unidentifiable. Aspect ratio 3:2 landscape."
+ },
+ {
+  "id": "t-ghar-parchhi",
+  "group": "Homes",
+  "title": "ghar-parchhi",
+  "ratio": "3:2 landscape",
+  "ref": "ref/t-ghar-parchhi.jpg",
+  "out": "photos/t-ghar-parchhi.jpg",
+  "must": [],
+  "prompt": "The attached image is a 3D model view of a planned town. Keep the same camera angle, the same buildings in the same places, the same proportions and street widths, and any signboard lettering exactly as it is. Re-photograph it as a completely real place: a Chhattisgarhi mud house with a deep tiled verandah (parchhi), lime-washed walls, painted door. Photographic language of the best Indian documentary and architecture photography: colour carries the composition, layered foreground, middle and background, a human scale, natural light with a clear direction, deep but open shadows, true skin and material texture, slight dust in the air. Full-frame or medium-format look. No HDR glow, no oversaturation, no plastic or CGI look, no text overlays, no watermark, no border. People are small and unidentifiable. Aspect ratio 3:2 landscape."
+ },
+ {
+  "id": "t-ghar-angan",
+  "group": "Homes",
+  "title": "ghar-angan",
+  "ratio": "3:2 landscape",
+  "ref": "ref/t-ghar-angan.jpg",
+  "out": "photos/t-ghar-angan.jpg",
+  "must": [],
+  "prompt": "The attached image is a 3D model view of a planned town. Keep the same camera angle, the same buildings in the same places, the same proportions and street widths, and any signboard lettering exactly as it is. Re-photograph it as a completely real place: a courtyard house with tiled roofs around an open angan, tulsi plant, clay water pots. Photographic language of the best Indian documentary and architecture photography: colour carries the composition, layered foreground, middle and background, a human scale, natural light with a clear direction, deep but open shadows, true skin and material texture, slight dust in the air. Full-frame or medium-format look. No HDR glow, no oversaturation, no plastic or CGI look, no text overlays, no watermark, no border. People are small and unidentifiable. Aspect ratio 3:2 landscape."
+ },
+ {
+  "id": "t-ghar-pakka",
+  "group": "Homes",
+  "title": "ghar-pakka",
+  "ratio": "3:2 landscape",
+  "ref": "ref/t-ghar-pakka.jpg",
+  "out": "photos/t-ghar-pakka.jpg",
+  "must": [],
+  "prompt": "The attached image is a 3D model view of a planned town. Keep the same camera angle, the same buildings in the same places, the same proportions and street widths, and any signboard lettering exactly as it is. Re-photograph it as a completely real place: a flat-roofed brick and plaster family house with a front sit-out and parapet, clothes drying on the roof. Photographic language of the best Indian documentary and architecture photography: colour carries the composition, layered foreground, middle and background, a human scale, natural light with a clear direction, deep but open shadows, true skin and material texture, slight dust in the air. Full-frame or medium-format look. No HDR glow, no oversaturation, no plastic or CGI look, no text overlays, no watermark, no border. People are small and unidentifiable. Aspect ratio 3:2 landscape."
+ },
+ {
+  "id": "t-ghar-domanzila",
+  "group": "Homes",
+  "title": "ghar-domanzila",
+  "ratio": "3:2 landscape",
+  "ref": "ref/t-ghar-domanzila.jpg",
+  "out": "photos/t-ghar-domanzila.jpg",
+  "must": [],
+  "prompt": "The attached image is a 3D model view of a planned town. Keep the same camera angle, the same buildings in the same places, the same proportions and street widths, and any signboard lettering exactly as it is. Re-photograph it as a completely real place: a two-storey town house with balcony and painted iron grille, small front steps. Photographic language of the best Indian documentary and architecture photography: colour carries the composition, layered foreground, middle and background, a human scale, natural light with a clear direction, deep but open shadows, true skin and material texture, slight dust in the air. Full-frame or medium-format look. No HDR glow, no oversaturation, no plastic or CGI look, no text overlays, no watermark, no border. People are small and unidentifiable. Aspect ratio 3:2 landscape."
+ },
+ {
+  "id": "t-ghar-dukan",
+  "group": "Homes",
+  "title": "ghar-dukan",
+  "ratio": "3:2 landscape",
+  "ref": "ref/t-ghar-dukan.jpg",
+  "out": "photos/t-ghar-dukan.jpg",
+  "must": [],
+  "prompt": "The attached image is a 3D model view of a planned town. Keep the same camera angle, the same buildings in the same places, the same proportions and street widths, and any signboard lettering exactly as it is. Re-photograph it as a completely real place: a shop-house: open shop below, family home above, Devanagari signboard, goods at the front. Photographic language of the best Indian documentary and architecture photography: colour carries the composition, layered foreground, middle and background, a human scale, natural light with a clear direction, deep but open shadows, true skin and material texture, slight dust in the air. Full-frame or medium-format look. No HDR glow, no oversaturation, no plastic or CGI look, no text overlays, no watermark, no border. People are small and unidentifiable. Aspect ratio 3:2 landscape."
+ },
+ {
+  "id": "t-bus",
+  "group": "Town",
+  "title": "bus",
+  "ratio": "3:2 landscape",
+  "ref": "ref/t-bus.jpg",
+  "out": "photos/t-bus.jpg",
+  "must": [],
+  "prompt": "The attached image is a 3D model view of a planned town. Keep the same camera angle, the same buildings in the same places, the same proportions and street widths, and any signboard lettering exactly as it is. Re-photograph it as a completely real place: a small town bus stand with a waiting shed, one painted bus, travellers with cloth bags. Photographic language of the best Indian documentary and architecture photography: colour carries the composition, layered foreground, middle and background, a human scale, natural light with a clear direction, deep but open shadows, true skin and material texture, slight dust in the air. Full-frame or medium-format look. No HDR glow, no oversaturation, no plastic or CGI look, no text overlays, no watermark, no border. People are small and unidentifiable. Aspect ratio 3:2 landscape."
+ },
+ {
+  "id": "p-1-01",
+  "group": "Naashta aur meetha",
+  "title": "गोधूम · godhūma",
+  "ratio": "4:5 portrait",
+  "ref": "ref/p-1-01.jpg",
+  "out": "photos/p-1-01.jpg",
+  "must": [
+   "गोधूम"
+  ],
+  "prompt": "The attached image is the exact product design. Keep its shape, proportions, colours, pattern and every printed letter exactly as they are (the name is \"गोधूम\" in Devanagari). Do not redraw, translate or add any lettering or logo. Make a new, completely real photograph of this product: on a worn stone kitchen counter in a Pune flat, a steel glass of tea beside it, crumbs on the stone, morning light from a side window. Light and lens: soft morning side light from the left, 80mm lens, f/4. Photographic language of the best Indian documentary and architecture photography: colour carries the composition, layered foreground, middle and background, a human scale, natural light with a clear direction, deep but open shadows, true skin and material texture, slight dust in the air. Full-frame or medium-format look. No HDR glow, no oversaturation, no plastic or CGI look, no text overlays, no watermark, no border. Aspect ratio 4:5 portrait."
+ },
+ {
+  "id": "p-1-02",
+  "group": "Naashta aur meetha",
+  "title": "मधुपर्क · madhuparka",
+  "ratio": "4:5 portrait",
+  "ref": "ref/p-1-02.jpg",
+  "out": "photos/p-1-02.jpg",
+  "must": [
+   "मधुपर्क"
+  ],
+  "prompt": "The attached image is the exact product design. Keep its shape, proportions, colours, pattern and every printed letter exactly as they are (the name is \"मधुपर्क\" in Devanagari). Do not redraw, translate or add any lettering or logo. Make a new, completely real photograph of this product: spilled from the torn roll onto a steel plate on a printed plastic tablecloth in a Lucknow dining room, late afternoon light, one biscuit twisted open. Light and lens: monsoon overcast light, 90mm macro, f/5.6. Photographic language of the best Indian documentary and architecture photography: colour carries the composition, layered foreground, middle and background, a human scale, natural light with a clear direction, deep but open shadows, true skin and material texture, slight dust in the air. Full-frame or medium-format look. No HDR glow, no oversaturation, no plastic or CGI look, no text overlays, no watermark, no border. Aspect ratio 4:5 portrait."
+ },
+ {
+  "id": "p-1-03",
+  "group": "Naashta aur meetha",
+  "title": "चर्वण · carvaṇa",
+  "ratio": "4:5 portrait",
+  "ref": "ref/p-1-03.jpg",
+  "out": "photos/p-1-03.jpg",
+  "must": [
+   "चर्वण"
+  ],
+  "prompt": "The attached image is the exact product design. Keep its shape, proportions, colours, pattern and every printed letter exactly as they are (the name is \"चर्वण\" in Devanagari). Do not redraw, translate or add any lettering or logo. Make a new, completely real photograph of this product: held upright in a dented steel tumbler on a tea-shop table in Indore, sev scattered on the table, hard midday light from the open shopfront. Light and lens: late afternoon sun raking low, 65mm, f/4. Photographic language of the best Indian documentary and architecture photography: colour carries the composition, layered foreground, middle and background, a human scale, natural light with a clear direction, deep but open shadows, true skin and material texture, slight dust in the air. Full-frame or medium-format look. No HDR glow, no oversaturation, no plastic or CGI look, no text overlays, no watermark, no border. Aspect ratio 4:5 portrait."
+ },
+ {
+  "id": "p-1-04",
+  "group": "Naashta aur meetha",
+  "title": "पर्पट · parpaṭa",
+  "ratio": "4:5 portrait",
+  "ref": "ref/p-1-04.jpg",
+  "out": "photos/p-1-04.jpg",
+  "must": [
+   "पर्पट"
+  ],
+  "prompt": "The attached image is the exact product design. Keep its shape, proportions, colours, pattern and every printed letter exactly as they are (the name is \"पर्पट\" in Devanagari). Do not redraw, translate or add any lettering or logo. Make a new, completely real photograph of this product: on a jute-strung charpai on a rooftop in Bikaner, loose papads drying in the sun around it, strong overhead sun and hard shadows. Light and lens: window light with a warm bounce from brass, 85mm, f/4. Photographic language of the best Indian documentary and architecture photography: colour carries the composition, layered foreground, middle and background, a human scale, natural light with a clear direction, deep but open shadows, true skin and material texture, slight dust in the air. Full-frame or medium-format look. No HDR glow, no oversaturation, no plastic or CGI look, no text overlays, no watermark, no border. Aspect ratio 4:5 portrait."
+ },
+ {
+  "id": "p-1-05",
+  "group": "Naashta aur meetha",
+  "title": "फाणित · phāṇita",
+  "ratio": "4:5 portrait",
+  "ref": "ref/p-1-05.jpg",
+  "out": "photos/p-1-05.jpg",
+  "must": [
+   "फाणित"
+  ],
+  "prompt": "The attached image is the exact product design. Keep its shape, proportions, colours, pattern and every printed letter exactly as they are (the name is \"फाणित\" in Devanagari). Do not redraw, translate or add any lettering or logo. Make a new, completely real photograph of this product: heaped in an old glass sweet jar with a dented tin lid on a kirana shop counter in Kolhapur, tube light mixed with daylight, a few toffees lying beside it. Light and lens: open shade with sunlit background, 50mm, f/2.8. Photographic language of the best Indian documentary and architecture photography: colour carries the composition, layered foreground, middle and background, a human scale, natural light with a clear direction, deep but open shadows, true skin and material texture, slight dust in the air. Full-frame or medium-format look. No HDR glow, no oversaturation, no plastic or CGI look, no text overlays, no watermark, no border. Aspect ratio 4:5 portrait."
+ },
+ {
+  "id": "p-1-06",
+  "group": "Naashta aur meetha",
+  "title": "खाण्डव · khāṇḍava",
+  "ratio": "4:5 portrait",
+  "ref": "ref/p-1-06.jpg",
+  "out": "photos/p-1-06.jpg",
+  "must": [
+   "खाण्डव"
+  ],
+  "prompt": "The attached image is the exact product design. Keep its shape, proportions, colours, pattern and every printed letter exactly as they are (the name is \"खाण्डव\" in Devanagari). Do not redraw, translate or add any lettering or logo. Make a new, completely real photograph of this product: half unwrapped on a grey soapstone ledge with rain-wet coffee leaves, Chikkamagaluru, overcast monsoon light. Light and lens: early sun through a lattice making patterned shadow, 70mm, f/5.6. Photographic language of the best Indian documentary and architecture photography: colour carries the composition, layered foreground, middle and background, a human scale, natural light with a clear direction, deep but open shadows, true skin and material texture, slight dust in the air. Full-frame or medium-format look. No HDR glow, no oversaturation, no plastic or CGI look, no text overlays, no watermark, no border. Aspect ratio 4:5 portrait."
+ },
+ {
+  "id": "p-1-07",
+  "group": "Naashta aur meetha",
+  "title": "पिष्टक · piṣṭaka",
+  "ratio": "4:5 portrait",
+  "ref": "ref/p-1-07.jpg",
+  "out": "photos/p-1-07.jpg",
+  "must": [
+   "पिष्टक"
+  ],
+  "prompt": "The attached image is the exact product design. Keep its shape, proportions, colours, pattern and every printed letter exactly as they are (the name is \"पिष्टक\" in Devanagari). Do not redraw, translate or add any lettering or logo. Make a new, completely real photograph of this product: on a wooden shelf of a neighbourhood bakery in Kolkata at six in the morning, other plain loaves around it, warm bulb light. Light and lens: soft morning side light from the left, 80mm lens, f/4. Photographic language of the best Indian documentary and architecture photography: colour carries the composition, layered foreground, middle and background, a human scale, natural light with a clear direction, deep but open shadows, true skin and material texture, slight dust in the air. Full-frame or medium-format look. No HDR glow, no oversaturation, no plastic or CGI look, no text overlays, no watermark, no border. Aspect ratio 4:5 portrait."
+ },
+ {
+  "id": "p-1-08",
+  "group": "Naashta aur meetha",
+  "title": "ताम्बूल · tāmbūla",
+  "ratio": "4:5 portrait",
+  "ref": "ref/p-1-08.jpg",
+  "out": "photos/p-1-08.jpg",
+  "must": [
+   "ताम्बूल"
+  ],
+  "prompt": "The attached image is the exact product design. Keep its shape, proportions, colours, pattern and every printed letter exactly as they are (the name is \"ताम्बूल\" in Devanagari). Do not redraw, translate or add any lettering or logo. Make a new, completely real photograph of this product: piled in a small brass bowl on the cash counter of a family restaurant in Banaras, bills and a pen nearby, yellow indoor light. Light and lens: monsoon overcast light, 90mm macro, f/5.6. Photographic language of the best Indian documentary and architecture photography: colour carries the composition, layered foreground, middle and background, a human scale, natural light with a clear direction, deep but open shadows, true skin and material texture, slight dust in the air. Full-frame or medium-format look. No HDR glow, no oversaturation, no plastic or CGI look, no text overlays, no watermark, no border. Aspect ratio 4:5 portrait."
+ },
+ {
+  "id": "p-2-01",
+  "group": "Rasoi ka samaan",
+  "title": "आढक · āḍhaka",
+  "ratio": "4:5 portrait",
+  "ref": "ref/p-2-01.jpg",
+  "out": "photos/p-2-01.jpg",
+  "must": [
+   "आढक"
+  ],
+  "prompt": "The attached image is the exact product design. Keep its shape, proportions, colours, pattern and every printed letter exactly as they are (the name is \"आढक\" in Devanagari). Do not redraw, translate or add any lettering or logo. Make a new, completely real photograph of this product: standing on the floor of a small kitchen in Meerut beside a steel flour bin, light dusting of flour on the floor, window light. Light and lens: late afternoon sun raking low, 65mm, f/4. Photographic language of the best Indian documentary and architecture photography: colour carries the composition, layered foreground, middle and background, a human scale, natural light with a clear direction, deep but open shadows, true skin and material texture, slight dust in the air. Full-frame or medium-format look. No HDR glow, no oversaturation, no plastic or CGI look, no text overlays, no watermark, no border. Aspect ratio 4:5 portrait."
+ },
+ {
+  "id": "p-2-02",
+  "group": "Rasoi ka samaan",
+  "title": "व्रीहि · vrīhi",
+  "ratio": "4:5 portrait",
+  "ref": "ref/p-2-02.jpg",
+  "out": "photos/p-2-02.jpg",
+  "must": [
+   "व्रीहि"
+  ],
+  "prompt": "The attached image is the exact product design. Keep its shape, proportions, colours, pattern and every printed letter exactly as they are (the name is \"व्रीहि\" in Devanagari). Do not redraw, translate or add any lettering or logo. Make a new, completely real photograph of this product: stacked three high in a rice trader's shop in Sambalpur, a steel scoop stuck into an open sack of loose rice, dusty side light. Light and lens: window light with a warm bounce from brass, 85mm, f/4. Photographic language of the best Indian documentary and architecture photography: colour carries the composition, layered foreground, middle and background, a human scale, natural light with a clear direction, deep but open shadows, true skin and material texture, slight dust in the air. Full-frame or medium-format look. No HDR glow, no oversaturation, no plastic or CGI look, no text overlays, no watermark, no border. Aspect ratio 4:5 portrait."
+ },
+ {
+  "id": "p-2-03",
+  "group": "Rasoi ka samaan",
+  "title": "द्विदल · dvidala",
+  "ratio": "4:5 portrait",
+  "ref": "ref/p-2-03.jpg",
+  "out": "photos/p-2-03.jpg",
+  "must": [
+   "द्विदल"
+  ],
+  "prompt": "The attached image is the exact product design. Keep its shape, proportions, colours, pattern and every printed letter exactly as they are (the name is \"द्विदल\" in Devanagari). Do not redraw, translate or add any lettering or logo. Make a new, completely real photograph of this product: on a black granite kitchen platform in Nagpur beside a pressure cooker, one half torn off and open, lentils spilling, tube light. Light and lens: open shade with sunlit background, 50mm, f/2.8. Photographic language of the best Indian documentary and architecture photography: colour carries the composition, layered foreground, middle and background, a human scale, natural light with a clear direction, deep but open shadows, true skin and material texture, slight dust in the air. Full-frame or medium-format look. No HDR glow, no oversaturation, no plastic or CGI look, no text overlays, no watermark, no border. Aspect ratio 4:5 portrait."
+ },
+ {
+  "id": "p-2-04",
+  "group": "Rasoi ka samaan",
+  "title": "त्रिकूट · trikūṭa",
+  "ratio": "4:5 portrait",
+  "ref": "ref/p-2-04.jpg",
+  "out": "photos/p-2-04.jpg",
+  "must": [
+   "त्रिकूट"
+  ],
+  "prompt": "The attached image is the exact product design. Keep its shape, proportions, colours, pattern and every printed letter exactly as they are (the name is \"त्रिकूट\" in Devanagari). Do not redraw, translate or add any lettering or logo. Make a new, completely real photograph of this product: on a rough wooden table outdoors at the edge of the Sambhar salt pans, white salt heaps far behind, glaring noon light and dust on the carton. Light and lens: early sun through a lattice making patterned shadow, 70mm, f/5.6. Photographic language of the best Indian documentary and architecture photography: colour carries the composition, layered foreground, middle and background, a human scale, natural light with a clear direction, deep but open shadows, true skin and material texture, slight dust in the air. Full-frame or medium-format look. No HDR glow, no oversaturation, no plastic or CGI look, no text overlays, no watermark, no border. Aspect ratio 4:5 portrait."
+ },
+ {
+  "id": "p-2-05",
+  "group": "Rasoi ka samaan",
+  "title": "कुस्तुम्बरी · kustumbarī",
+  "ratio": "4:5 portrait",
+  "ref": "ref/p-2-05.jpg",
+  "out": "photos/p-2-05.jpg",
+  "must": [
+   "कुस्तुम्बरी"
+  ],
+  "prompt": "The attached image is the exact product design. Keep its shape, proportions, colours, pattern and every printed letter exactly as they are (the name is \"कुस्तुम्बरी\" in Devanagari). Do not redraw, translate or add any lettering or logo. Make a new, completely real photograph of this product: open on a kitchen platform in Kochi, spice powder smeared on two lids, a small spoon inside, soft monsoon window light. Light and lens: soft morning side light from the left, 80mm lens, f/4. Photographic language of the best Indian documentary and architecture photography: colour carries the composition, layered foreground, middle and background, a human scale, natural light with a clear direction, deep but open shadows, true skin and material texture, slight dust in the air. Full-frame or medium-format look. No HDR glow, no oversaturation, no plastic or CGI look, no text overlays, no watermark, no border. Aspect ratio 4:5 portrait."
+ },
+ {
+  "id": "p-2-06",
+  "group": "Rasoi ka samaan",
+  "title": "आज्य · ājya",
+  "ratio": "4:5 portrait",
+  "ref": "ref/p-2-06.jpg",
+  "out": "photos/p-2-06.jpg",
+  "must": [
+   "आज्य"
+  ],
+  "prompt": "The attached image is the exact product design. Keep its shape, proportions, colours, pattern and every printed letter exactly as they are (the name is \"आज्य\" in Devanagari). Do not redraw, translate or add any lettering or logo. Make a new, completely real photograph of this product: on a wooden kitchen shelf in Karnal next to old steel canisters, oily fingerprints on the metal, morning light. Light and lens: monsoon overcast light, 90mm macro, f/5.6. Photographic language of the best Indian documentary and architecture photography: colour carries the composition, layered foreground, middle and background, a human scale, natural light with a clear direction, deep but open shadows, true skin and material texture, slight dust in the air. Full-frame or medium-format look. No HDR glow, no oversaturation, no plastic or CGI look, no text overlays, no watermark, no border. Aspect ratio 4:5 portrait."
+ },
+ {
+  "id": "p-2-07",
+  "group": "Rasoi ka samaan",
+  "title": "काञ्जिक · kāñjika",
+  "ratio": "4:5 portrait",
+  "ref": "ref/p-2-07.jpg",
+  "out": "photos/p-2-07.jpg",
+  "must": [
+   "काञ्जिक"
+  ],
+  "prompt": "The attached image is the exact product design. Keep its shape, proportions, colours, pattern and every printed letter exactly as they are (the name is \"काञ्जिक\" in Devanagari). Do not redraw, translate or add any lettering or logo. Make a new, completely real photograph of this product: on a sunny terrace wall in Bhopal among other old jars left out to mature, oil stain on the cement, harsh sunlight. Light and lens: late afternoon sun raking low, 65mm, f/4. Photographic language of the best Indian documentary and architecture photography: colour carries the composition, layered foreground, middle and background, a human scale, natural light with a clear direction, deep but open shadows, true skin and material texture, slight dust in the air. Full-frame or medium-format look. No HDR glow, no oversaturation, no plastic or CGI look, no text overlays, no watermark, no border. Aspect ratio 4:5 portrait."
+ },
+ {
+  "id": "p-2-08",
+  "group": "Rasoi ka samaan",
+  "title": "तीक्ष्ण · tīkṣṇa",
+  "ratio": "4:5 portrait",
+  "ref": "ref/p-2-08.jpg",
+  "out": "photos/p-2-08.jpg",
+  "must": [
+   "तीक्ष्ण"
+  ],
+  "prompt": "The attached image is the exact product design. Keep its shape, proportions, colours, pattern and every printed letter exactly as they are (the name is \"तीक्ष्ण\" in Devanagari). Do not redraw, translate or add any lettering or logo. Make a new, completely real photograph of this product: on the soot-stained counter of a roadside tea stall in Jorhat, a battered aluminium kettle and strainer beside it, steam, early morning light. Light and lens: window light with a warm bounce from brass, 85mm, f/4. Photographic language of the best Indian documentary and architecture photography: colour carries the composition, layered foreground, middle and background, a human scale, natural light with a clear direction, deep but open shadows, true skin and material texture, slight dust in the air. Full-frame or medium-format look. No HDR glow, no oversaturation, no plastic or CGI look, no text overlays, no watermark, no border. Aspect ratio 4:5 portrait."
+ },
+ {
+  "id": "p-3-01",
+  "group": "Peya, bartan aur pooja",
+  "title": "पयोधि · payodhi",
+  "ratio": "4:5 portrait",
+  "ref": "ref/p-3-01.jpg",
+  "out": "photos/p-3-01.jpg",
+  "must": [
+   "पयोधि"
+  ],
+  "prompt": "The attached image is the exact product design. Keep its shape, proportions, colours, pattern and every printed letter exactly as they are (the name is \"पयोधि\" in Devanagari). Do not redraw, translate or add any lettering or logo. Make a new, completely real photograph of this product: in a wet blue plastic crate outside a closed shop in Anand at five thirty in the morning, condensation on the pouches, street light and first daylight. Light and lens: open shade with sunlit background, 50mm, f/2.8. Photographic language of the best Indian documentary and architecture photography: colour carries the composition, layered foreground, middle and background, a human scale, natural light with a clear direction, deep but open shadows, true skin and material texture, slight dust in the air. Full-frame or medium-format look. No HDR glow, no oversaturation, no plastic or CGI look, no text overlays, no watermark, no border. Aspect ratio 4:5 portrait."
+ },
+ {
+  "id": "p-3-02",
+  "group": "Peya, bartan aur pooja",
+  "title": "करक · karaka",
+  "ratio": "4:5 portrait",
+  "ref": "ref/p-3-02.jpg",
+  "out": "photos/p-3-02.jpg",
+  "must": [
+   "करक"
+  ],
+  "prompt": "The attached image is the exact product design. Keep its shape, proportions, colours, pattern and every printed letter exactly as they are (the name is \"करक\" in Devanagari). Do not redraw, translate or add any lettering or logo. Make a new, completely real photograph of this product: standing in a red ice box of melting ice at a highway stall near Vijayawada, scuffed glass from many refills, harsh afternoon sun. Light and lens: early sun through a lattice making patterned shadow, 70mm, f/5.6. Photographic language of the best Indian documentary and architecture photography: colour carries the composition, layered foreground, middle and background, a human scale, natural light with a clear direction, deep but open shadows, true skin and material texture, slight dust in the air. Full-frame or medium-format look. No HDR glow, no oversaturation, no plastic or CGI look, no text overlays, no watermark, no border. Aspect ratio 4:5 portrait."
+ },
+ {
+  "id": "p-3-03",
+  "group": "Peya, bartan aur pooja",
+  "title": "ओघ · ogha",
+  "ratio": "4:5 portrait",
+  "ref": "ref/p-3-03.jpg",
+  "out": "photos/p-3-03.jpg",
+  "must": [
+   "ओघ"
+  ],
+  "prompt": "The attached image is the exact product design. Keep its shape, proportions, colours, pattern and every printed letter exactly as they are (the name is \"ओघ\" in Devanagari). Do not redraw, translate or add any lettering or logo. Make a new, completely real photograph of this product: on a train window ledge between Ahmedabad and Patan, water level at the fourth step, dry fields passing outside. Light and lens: soft morning side light from the left, 80mm lens, f/4. Photographic language of the best Indian documentary and architecture photography: colour carries the composition, layered foreground, middle and background, a human scale, natural light with a clear direction, deep but open shadows, true skin and material texture, slight dust in the air. Full-frame or medium-format look. No HDR glow, no oversaturation, no plastic or CGI look, no text overlays, no watermark, no border. Aspect ratio 4:5 portrait."
+ },
+ {
+  "id": "p-3-04",
+  "group": "Peya, bartan aur pooja",
+  "title": "उखा · ukhā",
+  "ratio": "4:5 portrait",
+  "ref": "ref/p-3-04.jpg",
+  "out": "photos/p-3-04.jpg",
+  "must": [
+   "उखा"
+  ],
+  "prompt": "The attached image is the exact product design. Keep its shape, proportions, colours, pattern and every printed letter exactly as they are (the name is \"उखा\" in Devanagari). Do not redraw, translate or add any lettering or logo. Make a new, completely real photograph of this product: on a two-burner gas stove in a Nashik kitchen, dal stain down one side, steam escaping, tiled wall behind. Light and lens: monsoon overcast light, 90mm macro, f/5.6. Photographic language of the best Indian documentary and architecture photography: colour carries the composition, layered foreground, middle and background, a human scale, natural light with a clear direction, deep but open shadows, true skin and material texture, slight dust in the air. Full-frame or medium-format look. No HDR glow, no oversaturation, no plastic or CGI look, no text overlays, no watermark, no border. Aspect ratio 4:5 portrait."
+ },
+ {
+  "id": "p-3-05",
+  "group": "Peya, bartan aur pooja",
+  "title": "सम्पुट · sampuṭa",
+  "ratio": "4:5 portrait",
+  "ref": "ref/p-3-05.jpg",
+  "out": "photos/p-3-05.jpg",
+  "must": [
+   "सम्पुट"
+  ],
+  "prompt": "The attached image is the exact product design. Keep its shape, proportions, colours, pattern and every printed letter exactly as they are (the name is \"सम्पुट\" in Devanagari). Do not redraw, translate or add any lettering or logo. Make a new, completely real photograph of this product: open on a park bench in Mumbai at lunchtime, rice, dal, sabzi and rotis in the tiers, a newspaper under it, dappled light. Light and lens: late afternoon sun raking low, 65mm, f/4. Photographic language of the best Indian documentary and architecture photography: colour carries the composition, layered foreground, middle and background, a human scale, natural light with a clear direction, deep but open shadows, true skin and material texture, slight dust in the air. Full-frame or medium-format look. No HDR glow, no oversaturation, no plastic or CGI look, no text overlays, no watermark, no border. Aspect ratio 4:5 portrait."
+ },
+ {
+  "id": "p-3-06",
+  "group": "Peya, bartan aur pooja",
+  "title": "द्रोणी · droṇī",
+  "ratio": "4:5 portrait",
+  "ref": "ref/p-3-06.jpg",
+  "out": "photos/p-3-06.jpg",
+  "must": [
+   "द्रोणी"
+  ],
+  "prompt": "The attached image is the exact product design. Keep its shape, proportions, colours, pattern and every printed letter exactly as they are (the name is \"द्रोणी\" in Devanagari). Do not redraw, translate or add any lettering or logo. Make a new, completely real photograph of this product: under a dripping brass tap in a tiled bathroom in Tiruchirappalli, wet floor, water marks, light from a small high window. Light and lens: window light with a warm bounce from brass, 85mm, f/4. Photographic language of the best Indian documentary and architecture photography: colour carries the composition, layered foreground, middle and background, a human scale, natural light with a clear direction, deep but open shadows, true skin and material texture, slight dust in the air. Full-frame or medium-format look. No HDR glow, no oversaturation, no plastic or CGI look, no text overlays, no watermark, no border. Aspect ratio 4:5 portrait."
+ },
+ {
+  "id": "p-3-07",
+  "group": "Peya, bartan aur pooja",
+  "title": "अरणि · araṇi",
+  "ratio": "4:5 portrait",
+  "ref": "ref/p-3-07.jpg",
+  "out": "photos/p-3-07.jpg",
+  "must": [
+   "अरणि"
+  ],
+  "prompt": "The attached image is the exact product design. Keep its shape, proportions, colours, pattern and every printed letter exactly as they are (the name is \"अरणि\" in Devanagari). Do not redraw, translate or add any lettering or logo. Make a new, completely real photograph of this product: on the edge of a blackened gas stove, a few burnt matches beside it, one unlit match resting on the open tray, dim kitchen light. Light and lens: open shade with sunlit background, 50mm, f/2.8. Photographic language of the best Indian documentary and architecture photography: colour carries the composition, layered foreground, middle and background, a human scale, natural light with a clear direction, deep but open shadows, true skin and material texture, slight dust in the air. Full-frame or medium-format look. No HDR glow, no oversaturation, no plastic or CGI look, no text overlays, no watermark, no border. Aspect ratio 4:5 portrait."
+ },
+ {
+  "id": "p-3-08",
+  "group": "Peya, bartan aur pooja",
+  "title": "अगुरु · aguru",
+  "ratio": "4:5 portrait",
+  "ref": "ref/p-3-08.jpg",
+  "out": "photos/p-3-08.jpg",
+  "must": [
+   "अगुरु"
+  ],
+  "prompt": "The attached image is the exact product design. Keep its shape, proportions, colours, pattern and every printed letter exactly as they are (the name is \"अगुरु\" in Devanagari). Do not redraw, translate or add any lettering or logo. Make a new, completely real photograph of this product: on a wall niche in a Mysuru house, one stick burning in a simple brass stand, ash fallen in a curl, soft side light with visible smoke. Light and lens: early sun through a lattice making patterned shadow, 70mm, f/5.6. Photographic language of the best Indian documentary and architecture photography: colour carries the composition, layered foreground, middle and background, a human scale, natural light with a clear direction, deep but open shadows, true skin and material texture, slight dust in the air. Full-frame or medium-format look. No HDR glow, no oversaturation, no plastic or CGI look, no text overlays, no watermark, no border. Aspect ratio 4:5 portrait."
+ },
+ {
+  "id": "p-4-01",
+  "group": "Sharir",
+  "title": "उद्वर्तन · udvartana",
+  "ratio": "4:5 portrait",
+  "ref": "ref/p-4-01.jpg",
+  "out": "photos/p-4-01.jpg",
+  "must": [
+   "उद्वर्तन"
+  ],
+  "prompt": "The attached image is the exact product design. Keep its shape, proportions, colours, pattern and every printed letter exactly as they are (the name is \"उद्वर्तन\" in Devanagari). Do not redraw, translate or add any lettering or logo. Make a new, completely real photograph of this product: wet and half used on a stone ledge beside a hand pump in Wai, its torn wrapper drying next to it, early sun. Light and lens: soft morning side light from the left, 80mm lens, f/4. Photographic language of the best Indian documentary and architecture photography: colour carries the composition, layered foreground, middle and background, a human scale, natural light with a clear direction, deep but open shadows, true skin and material texture, slight dust in the air. Full-frame or medium-format look. No HDR glow, no oversaturation, no plastic or CGI look, no text overlays, no watermark, no border. Aspect ratio 4:5 portrait."
+ },
+ {
+  "id": "p-4-02",
+  "group": "Sharir",
+  "title": "दन्त्य · dantya",
+  "ratio": "4:5 portrait",
+  "ref": "ref/p-4-02.jpg",
+  "out": "photos/p-4-02.jpg",
+  "must": [
+   "दन्त्य"
+  ],
+  "prompt": "The attached image is the exact product design. Keep its shape, proportions, colours, pattern and every printed letter exactly as they are (the name is \"दन्त्य\" in Devanagari). Do not redraw, translate or add any lettering or logo. Make a new, completely real photograph of this product: in a steel tumbler on a cement washstand in a backyard in Gorakhpur, tube rolled up from the bottom, dried paste on the cap, morning light. Light and lens: monsoon overcast light, 90mm macro, f/5.6. Photographic language of the best Indian documentary and architecture photography: colour carries the composition, layered foreground, middle and background, a human scale, natural light with a clear direction, deep but open shadows, true skin and material texture, slight dust in the air. Full-frame or medium-format look. No HDR glow, no oversaturation, no plastic or CGI look, no text overlays, no watermark, no border. Aspect ratio 4:5 portrait."
+ },
+ {
+  "id": "p-4-03",
+  "group": "Sharir",
+  "title": "मूर्धन्य · mūrdhanya",
+  "ratio": "4:5 portrait",
+  "ref": "ref/p-4-03.jpg",
+  "out": "photos/p-4-03.jpg",
+  "must": [
+   "मूर्धन्य"
+  ],
+  "prompt": "The attached image is the exact product design. Keep its shape, proportions, colours, pattern and every printed letter exactly as they are (the name is \"मूर्धन्य\" in Devanagari). Do not redraw, translate or add any lettering or logo. Make a new, completely real photograph of this product: on a verandah step in Thrissur, oil drip on the glass and a ring of oil on the red cement floor, soft shade. Light and lens: late afternoon sun raking low, 65mm, f/4. Photographic language of the best Indian documentary and architecture photography: colour carries the composition, layered foreground, middle and background, a human scale, natural light with a clear direction, deep but open shadows, true skin and material texture, slight dust in the air. Full-frame or medium-format look. No HDR glow, no oversaturation, no plastic or CGI look, no text overlays, no watermark, no border. Aspect ratio 4:5 portrait."
+ },
+ {
+  "id": "p-4-04",
+  "group": "Sharir",
+  "title": "कङ्कत · kaṅkata",
+  "ratio": "4:5 portrait",
+  "ref": "ref/p-4-04.jpg",
+  "out": "photos/p-4-04.jpg",
+  "must": [
+   "कङ्कत"
+  ],
+  "prompt": "The attached image is the exact product design. Keep its shape, proportions, colours, pattern and every printed letter exactly as they are (the name is \"कङ्कत\" in Devanagari). Do not redraw, translate or add any lettering or logo. Make a new, completely real photograph of this product: on a folded cotton towel beside a small mirror in a Ramanagara house, two hairs caught in the teeth, window light. Light and lens: window light with a warm bounce from brass, 85mm, f/4. Photographic language of the best Indian documentary and architecture photography: colour carries the composition, layered foreground, middle and background, a human scale, natural light with a clear direction, deep but open shadows, true skin and material texture, slight dust in the air. Full-frame or medium-format look. No HDR glow, no oversaturation, no plastic or CGI look, no text overlays, no watermark, no border. Aspect ratio 4:5 portrait."
+ },
+ {
+  "id": "p-4-05",
+  "group": "Sharir",
+  "title": "सौवीर · sauvīra",
+  "ratio": "4:5 portrait",
+  "ref": "ref/p-4-05.jpg",
+  "out": "photos/p-4-05.jpg",
+  "must": [
+   "सौवीर"
+  ],
+  "prompt": "The attached image is the exact product design. Keep its shape, proportions, colours, pattern and every printed letter exactly as they are (the name is \"सौवीर\" in Devanagari). Do not redraw, translate or add any lettering or logo. Make a new, completely real photograph of this product: on a glass-topped dressing table in Madurai with a jasmine string and a few hairpins, half the bindis used, warm bulb light. Light and lens: open shade with sunlit background, 50mm, f/2.8. Photographic language of the best Indian documentary and architecture photography: colour carries the composition, layered foreground, middle and background, a human scale, natural light with a clear direction, deep but open shadows, true skin and material texture, slight dust in the air. Full-frame or medium-format look. No HDR glow, no oversaturation, no plastic or CGI look, no text overlays, no watermark, no border. Aspect ratio 4:5 portrait."
+ },
+ {
+  "id": "p-4-06",
+  "group": "Sharir",
+  "title": "मुकुर · mukura",
+  "ratio": "4:5 portrait",
+  "ref": "ref/p-4-06.jpg",
+  "out": "photos/p-4-06.jpg",
+  "must": [
+   "मुकुर"
+  ],
+  "prompt": "The attached image is the exact product design. Keep its shape, proportions, colours, pattern and every printed letter exactly as they are (the name is \"मुकुर\" in Devanagari). Do not redraw, translate or add any lettering or logo. Make a new, completely real photograph of this product: lying open on a wooden bench in a Bhujodi courtyard, reflecting a strip of sky and roof tiles, bright shade. Light and lens: early sun through a lattice making patterned shadow, 70mm, f/5.6. Photographic language of the best Indian documentary and architecture photography: colour carries the composition, layered foreground, middle and background, a human scale, natural light with a clear direction, deep but open shadows, true skin and material texture, slight dust in the air. Full-frame or medium-format look. No HDR glow, no oversaturation, no plastic or CGI look, no text overlays, no watermark, no border. Aspect ratio 4:5 portrait."
+ },
+ {
+  "id": "p-4-07",
+  "group": "Sharir",
+  "title": "क्षालन · kṣālana",
+  "ratio": "4:5 portrait",
+  "ref": "ref/p-4-07.jpg",
+  "out": "photos/p-4-07.jpg",
+  "must": [
+   "क्षालन"
+  ],
+  "prompt": "The attached image is the exact product design. Keep its shape, proportions, colours, pattern and every printed letter exactly as they are (the name is \"क्षालन\" in Devanagari). Do not redraw, translate or add any lettering or logo. Make a new, completely real photograph of this product: on a wet stone washing slab in Udaipur, foam and a scrubbing brush beside it, a bucket of clothes, strong sun. Light and lens: soft morning side light from the left, 80mm lens, f/4. Photographic language of the best Indian documentary and architecture photography: colour carries the composition, layered foreground, middle and background, a human scale, natural light with a clear direction, deep but open shadows, true skin and material texture, slight dust in the air. Full-frame or medium-format look. No HDR glow, no oversaturation, no plastic or CGI look, no text overlays, no watermark, no border. Aspect ratio 4:5 portrait."
+ },
+ {
+  "id": "p-4-08",
+  "group": "Sharir",
+  "title": "उपानह · upānah",
+  "ratio": "4:5 portrait",
+  "ref": "ref/p-4-08.jpg",
+  "out": "photos/p-4-08.jpg",
+  "must": [
+   "उपानह"
+  ],
+  "prompt": "The attached image is the exact product design. Keep its shape, proportions, colours, pattern and every printed letter exactly as they are (the name is \"उपानह\" in Devanagari). Do not redraw, translate or add any lettering or logo. Make a new, completely real photograph of this product: outside a house door in Satara on wet earth, star-shaped footprints leading to the step, other worn footwear beside it, monsoon light. Light and lens: monsoon overcast light, 90mm macro, f/5.6. Photographic language of the best Indian documentary and architecture photography: colour carries the composition, layered foreground, middle and background, a human scale, natural light with a clear direction, deep but open shadows, true skin and material texture, slight dust in the air. Full-frame or medium-format look. No HDR glow, no oversaturation, no plastic or CGI look, no text overlays, no watermark, no border. Aspect ratio 4:5 portrait."
+ },
+ {
+  "id": "p-5-01",
+  "group": "Ghar",
+  "title": "अर्गला · argalā",
+  "ratio": "4:5 portrait",
+  "ref": "ref/p-5-01.jpg",
+  "out": "photos/p-5-01.jpg",
+  "must": [
+   "अर्गला"
+  ],
+  "prompt": "The attached image is the exact product design. Keep its shape, proportions, colours, pattern and every printed letter exactly as they are (the name is \"अर्गला\" in Devanagari). Do not redraw, translate or add any lettering or logo. Make a new, completely real photograph of this product: locked on a faded green wooden shop door in Dindigul, peeling paint and rust streaks, raking morning light. Light and lens: late afternoon sun raking low, 65mm, f/4. Photographic language of the best Indian documentary and architecture photography: colour carries the composition, layered foreground, middle and background, a human scale, natural light with a clear direction, deep but open shadows, true skin and material texture, slight dust in the air. Full-frame or medium-format look. No HDR glow, no oversaturation, no plastic or CGI look, no text overlays, no watermark, no border. Aspect ratio 4:5 portrait."
+ },
+ {
+  "id": "p-5-02",
+  "group": "Ghar",
+  "title": "स्पन्द · spanda",
+  "ratio": "4:5 portrait",
+  "ref": "ref/p-5-02.jpg",
+  "out": "photos/p-5-02.jpg",
+  "must": [
+   "स्पन्द"
+  ],
+  "prompt": "The attached image is the exact product design. Keep its shape, proportions, colours, pattern and every printed letter exactly as they are (the name is \"स्पन्द\" in Devanagari). Do not redraw, translate or add any lettering or logo. Make a new, completely real photograph of this product: on a lime-washed wall in a Jodhpur house, hand smudges around the plate, a calendar nail beside it, side light showing the raised marks. Light and lens: window light with a warm bounce from brass, 85mm, f/4. Photographic language of the best Indian documentary and architecture photography: colour carries the composition, layered foreground, middle and background, a human scale, natural light with a clear direction, deep but open shadows, true skin and material texture, slight dust in the air. Full-frame or medium-format look. No HDR glow, no oversaturation, no plastic or CGI look, no text overlays, no watermark, no border. Aspect ratio 4:5 portrait."
+ },
+ {
+  "id": "p-5-03",
+  "group": "Ghar",
+  "title": "भास्वर · bhāsvara",
+  "ratio": "4:5 portrait",
+  "ref": "ref/p-5-03.jpg",
+  "out": "photos/p-5-03.jpg",
+  "must": [
+   "भास्वर"
+  ],
+  "prompt": "The attached image is the exact product design. Keep its shape, proportions, colours, pattern and every printed letter exactly as they are (the name is \"भास्वर\" in Devanagari). Do not redraw, translate or add any lettering or logo. Make a new, completely real photograph of this product: hanging from a bare wire in a balcony in Dadar at dusk, clothesline and neighbouring windows behind, lantern glowing. Light and lens: open shade with sunlit background, 50mm, f/2.8. Photographic language of the best Indian documentary and architecture photography: colour carries the composition, layered foreground, middle and background, a human scale, natural light with a clear direction, deep but open shadows, true skin and material texture, slight dust in the air. Full-frame or medium-format look. No HDR glow, no oversaturation, no plastic or CGI look, no text overlays, no watermark, no border. Aspect ratio 4:5 portrait."
+ },
+ {
+  "id": "p-5-04",
+  "group": "Ghar",
+  "title": "उल्का · ulkā",
+  "ratio": "4:5 portrait",
+  "ref": "ref/p-5-04.jpg",
+  "out": "photos/p-5-04.jpg",
+  "must": [
+   "उल्का"
+  ],
+  "prompt": "The attached image is the exact product design. Keep its shape, proportions, colours, pattern and every printed letter exactly as they are (the name is \"उल्का\" in Devanagari). Do not redraw, translate or add any lettering or logo. Make a new, completely real photograph of this product: hanging from a nail beside a wooden door in a Himachal village house, scratched metal, dim evening light. Light and lens: early sun through a lattice making patterned shadow, 70mm, f/5.6. Photographic language of the best Indian documentary and architecture photography: colour carries the composition, layered foreground, middle and background, a human scale, natural light with a clear direction, deep but open shadows, true skin and material texture, slight dust in the air. Full-frame or medium-format look. No HDR glow, no oversaturation, no plastic or CGI look, no text overlays, no watermark, no border. Aspect ratio 4:5 portrait."
+ },
+ {
+  "id": "p-5-05",
+  "group": "Ghar",
+  "title": "व्यजन · vyajana",
+  "ratio": "4:5 portrait",
+  "ref": "ref/p-5-05.jpg",
+  "out": "photos/p-5-05.jpg",
+  "must": [
+   "व्यजन"
+  ],
+  "prompt": "The attached image is the exact product design. Keep its shape, proportions, colours, pattern and every printed letter exactly as they are (the name is \"व्यजन\" in Devanagari). Do not redraw, translate or add any lettering or logo. Make a new, completely real photograph of this product: on a high wooden-beam ceiling in a Karaikudi house, slight dust on the leading edges, daylight from tall windows, fan still. Light and lens: soft morning side light from the left, 80mm lens, f/4. Photographic language of the best Indian documentary and architecture photography: colour carries the composition, layered foreground, middle and background, a human scale, natural light with a clear direction, deep but open shadows, true skin and material texture, slight dust in the air. Full-frame or medium-format look. No HDR glow, no oversaturation, no plastic or CGI look, no text overlays, no watermark, no border. Aspect ratio 4:5 portrait."
+ },
+ {
+  "id": "p-5-06",
+  "group": "Ghar",
+  "title": "घटिका · ghaṭikā",
+  "ratio": "4:5 portrait",
+  "ref": "ref/p-5-06.jpg",
+  "out": "photos/p-5-06.jpg",
+  "must": [
+   "घटिका"
+  ],
+  "prompt": "The attached image is the exact product design. Keep its shape, proportions, colours, pattern and every printed letter exactly as they are (the name is \"घटिका\" in Devanagari). Do not redraw, translate or add any lettering or logo. Make a new, completely real photograph of this product: above the counter of a post office in Ujjain, wall paint uneven, wires clipped along the wall, tube light, time showing ten past ten. Light and lens: monsoon overcast light, 90mm macro, f/5.6. Photographic language of the best Indian documentary and architecture photography: colour carries the composition, layered foreground, middle and background, a human scale, natural light with a clear direction, deep but open shadows, true skin and material texture, slight dust in the air. Full-frame or medium-format look. No HDR glow, no oversaturation, no plastic or CGI look, no text overlays, no watermark, no border. Aspect ratio 4:5 portrait."
+ },
+ {
+  "id": "p-5-07",
+  "group": "Ghar",
+  "title": "आतपत्र · ātapatra",
+  "ratio": "4:5 portrait",
+  "ref": "ref/p-5-07.jpg",
+  "out": "photos/p-5-07.jpg",
+  "must": [
+   "आतपत्र"
+  ],
+  "prompt": "The attached image is the exact product design. Keep its shape, proportions, colours, pattern and every printed letter exactly as they are (the name is \"आतपत्र\" in Devanagari). Do not redraw, translate or add any lettering or logo. Make a new, completely real photograph of this product: open and drying on a verandah floor in Puri, raindrops on the black cloth, the bright inside visible, grey rain light. Light and lens: late afternoon sun raking low, 65mm, f/4. Photographic language of the best Indian documentary and architecture photography: colour carries the composition, layered foreground, middle and background, a human scale, natural light with a clear direction, deep but open shadows, true skin and material texture, slight dust in the air. Full-frame or medium-format look. No HDR glow, no oversaturation, no plastic or CGI look, no text overlays, no watermark, no border. Aspect ratio 4:5 portrait."
+ },
+ {
+  "id": "p-5-08",
+  "group": "Ghar",
+  "title": "दुकूल · dukūla",
+  "ratio": "4:5 portrait",
+  "ref": "ref/p-5-08.jpg",
+  "out": "photos/p-5-08.jpg",
+  "must": [
+   "दुकूल"
+  ],
+  "prompt": "The attached image is the exact product design. Keep its shape, proportions, colours, pattern and every printed letter exactly as they are (the name is \"दुकूल\" in Devanagari). Do not redraw, translate or add any lettering or logo. Make a new, completely real photograph of this product: hung over a bamboo pole in a weaver's yard in Bhagalpur, slightly faded, sunlight coming through the weave. Light and lens: window light with a warm bounce from brass, 85mm, f/4. Photographic language of the best Indian documentary and architecture photography: colour carries the composition, layered foreground, middle and background, a human scale, natural light with a clear direction, deep but open shadows, true skin and material texture, slight dust in the air. Full-frame or medium-format look. No HDR glow, no oversaturation, no plastic or CGI look, no text overlays, no watermark, no border. Aspect ratio 4:5 portrait."
+ },
+ {
+  "id": "p-6-01",
+  "group": "Padhai",
+  "title": "भूर्ज · bhūrja",
+  "ratio": "4:5 portrait",
+  "ref": "ref/p-6-01.jpg",
+  "out": "photos/p-6-01.jpg",
+  "must": [
+   "भूर्ज"
+  ],
+  "prompt": "The attached image is the exact product design. Keep its shape, proportions, colours, pattern and every printed letter exactly as they are (the name is \"भूर्ज\" in Devanagari). Do not redraw, translate or add any lettering or logo. Make a new, completely real photograph of this product: hung slightly crooked on the wall of a government primary school in Sehore, chalk dust, wooden benches, morning light through barred windows. Light and lens: open shade with sunlit background, 50mm, f/2.8. Photographic language of the best Indian documentary and architecture photography: colour carries the composition, layered foreground, middle and background, a human scale, natural light with a clear direction, deep but open shadows, true skin and material texture, slight dust in the air. Full-frame or medium-format look. No HDR glow, no oversaturation, no plastic or CGI look, no text overlays, no watermark, no border. Aspect ratio 4:5 portrait."
+ },
+ {
+  "id": "p-6-02",
+  "group": "Padhai",
+  "title": "भूर्ज · bhūrja",
+  "ratio": "4:5 portrait",
+  "ref": "ref/p-6-02.jpg",
+  "out": "photos/p-6-02.jpg",
+  "must": [
+   "भूर्ज"
+  ],
+  "prompt": "The attached image is the exact product design. Keep its shape, proportions, colours, pattern and every printed letter exactly as they are (the name is \"भूर्ज\" in Devanagari). Do not redraw, translate or add any lettering or logo. Make a new, completely real photograph of this product: on a painted wall of an anganwadi in Mayurbhanj, a low shelf of worn toys below, soft daylight from the door. Light and lens: early sun through a lattice making patterned shadow, 70mm, f/5.6. Photographic language of the best Indian documentary and architecture photography: colour carries the composition, layered foreground, middle and background, a human scale, natural light with a clear direction, deep but open shadows, true skin and material texture, slight dust in the air. Full-frame or medium-format look. No HDR glow, no oversaturation, no plastic or CGI look, no text overlays, no watermark, no border. Aspect ratio 4:5 portrait."
+ },
+ {
+  "id": "p-6-03",
+  "group": "Padhai",
+  "title": "भूर्ज · bhūrja",
+  "ratio": "4:5 portrait",
+  "ref": "ref/p-6-03.jpg",
+  "out": "photos/p-6-03.jpg",
+  "must": [
+   "भूर्ज"
+  ],
+  "prompt": "The attached image is the exact product design. Keep its shape, proportions, colours, pattern and every printed letter exactly as they are (the name is \"भूर्ज\" in Devanagari). Do not redraw, translate or add any lettering or logo. Make a new, completely real photograph of this product: open on a scratched wooden school desk in Almora, a pencil in the fold, ink-stained page corner, cold window light. Light and lens: soft morning side light from the left, 80mm lens, f/4. Photographic language of the best Indian documentary and architecture photography: colour carries the composition, layered foreground, middle and background, a human scale, natural light with a clear direction, deep but open shadows, true skin and material texture, slight dust in the air. Full-frame or medium-format look. No HDR glow, no oversaturation, no plastic or CGI look, no text overlays, no watermark, no border. Aspect ratio 4:5 portrait."
+ },
+ {
+  "id": "p-6-04",
+  "group": "Padhai",
+  "title": "टङ्क · ṭaṅka",
+  "ratio": "4:5 portrait",
+  "ref": "ref/p-6-04.jpg",
+  "out": "photos/p-6-04.jpg",
+  "must": [
+   "टङ्क"
+  ],
+  "prompt": "The attached image is the exact product design. Keep its shape, proportions, colours, pattern and every printed letter exactly as they are (the name is \"टङ्क\" in Devanagari). Do not redraw, translate or add any lettering or logo. Make a new, completely real photograph of this product: scattered on a stone carver's low table in Mahabalipuram beside real iron chisels and stone dust, open shade. Light and lens: monsoon overcast light, 90mm macro, f/5.6. Photographic language of the best Indian documentary and architecture photography: colour carries the composition, layered foreground, middle and background, a human scale, natural light with a clear direction, deep but open shadows, true skin and material texture, slight dust in the air. Full-frame or medium-format look. No HDR glow, no oversaturation, no plastic or CGI look, no text overlays, no watermark, no border. Aspect ratio 4:5 portrait."
+ },
+ {
+  "id": "p-6-05",
+  "group": "Padhai",
+  "title": "लोप · lopa",
+  "ratio": "4:5 portrait",
+  "ref": "ref/p-6-05.jpg",
+  "out": "photos/p-6-05.jpg",
+  "must": [
+   "लोप"
+  ],
+  "prompt": "The attached image is the exact product design. Keep its shape, proportions, colours, pattern and every printed letter exactly as they are (the name is \"लोप\" in Devanagari). Do not redraw, translate or add any lettering or logo. Make a new, completely real photograph of this product: half used on a page of pencilled sums on a Kota hostel desk, rubber crumbs, desk lamp at night. Light and lens: late afternoon sun raking low, 65mm, f/4. Photographic language of the best Indian documentary and architecture photography: colour carries the composition, layered foreground, middle and background, a human scale, natural light with a clear direction, deep but open shadows, true skin and material texture, slight dust in the air. Full-frame or medium-format look. No HDR glow, no oversaturation, no plastic or CGI look, no text overlays, no watermark, no border. Aspect ratio 4:5 portrait."
+ },
+ {
+  "id": "p-6-06",
+  "group": "Padhai",
+  "title": "शुल्ब · śulba",
+  "ratio": "4:5 portrait",
+  "ref": "ref/p-6-06.jpg",
+  "out": "photos/p-6-06.jpg",
+  "must": [
+   "शुल्ब"
+  ],
+  "prompt": "The attached image is the exact product design. Keep its shape, proportions, colours, pattern and every printed letter exactly as they are (the name is \"शुल्ब\" in Devanagari). Do not redraw, translate or add any lettering or logo. Make a new, completely real photograph of this product: open on a school verandah floor in Nashik, the knotted cord pulled into a 3-4-5 triangle on the stone with three pebbles, sharp sunlight. Light and lens: window light with a warm bounce from brass, 85mm, f/4. Photographic language of the best Indian documentary and architecture photography: colour carries the composition, layered foreground, middle and background, a human scale, natural light with a clear direction, deep but open shadows, true skin and material texture, slight dust in the air. Full-frame or medium-format look. No HDR glow, no oversaturation, no plastic or CGI look, no text overlays, no watermark, no border. Aspect ratio 4:5 portrait."
+ },
+ {
+  "id": "p-6-07",
+  "group": "Padhai",
+  "title": "रञ्जक · rañjaka",
+  "ratio": "4:5 portrait",
+  "ref": "ref/p-6-07.jpg",
+  "out": "photos/p-6-07.jpg",
+  "must": [
+   "रञ्जक"
+  ],
+  "prompt": "The attached image is the exact product design. Keep its shape, proportions, colours, pattern and every printed letter exactly as they are (the name is \"रञ्जक\" in Devanagari). Do not redraw, translate or add any lettering or logo. Make a new, completely real photograph of this product: open and messy on a mat in Raghurajpur, a glass of dirty water, a brush, half a palm-leaf drawing, courtyard light. Light and lens: open shade with sunlit background, 50mm, f/2.8. Photographic language of the best Indian documentary and architecture photography: colour carries the composition, layered foreground, middle and background, a human scale, natural light with a clear direction, deep but open shadows, true skin and material texture, slight dust in the air. Full-frame or medium-format look. No HDR glow, no oversaturation, no plastic or CGI look, no text overlays, no watermark, no border. Aspect ratio 4:5 portrait."
+ },
+ {
+  "id": "p-6-08",
+  "group": "Padhai",
+  "title": "गणक · gaṇaka",
+  "ratio": "4:5 portrait",
+  "ref": "ref/p-6-08.jpg",
+  "out": "photos/p-6-08.jpg",
+  "must": [
+   "गणक"
+  ],
+  "prompt": "The attached image is the exact product design. Keep its shape, proportions, colours, pattern and every printed letter exactly as they are (the name is \"गणक\" in Devanagari). Do not redraw, translate or add any lettering or logo. Make a new, completely real photograph of this product: on a cloth merchant's ledger in Surat, fabric swatches and a steel tea glass, worn keys, tube light. Light and lens: early sun through a lattice making patterned shadow, 70mm, f/5.6. Photographic language of the best Indian documentary and architecture photography: colour carries the composition, layered foreground, middle and background, a human scale, natural light with a clear direction, deep but open shadows, true skin and material texture, slight dust in the air. Full-frame or medium-format look. No HDR glow, no oversaturation, no plastic or CGI look, no text overlays, no watermark, no border. Aspect ratio 4:5 portrait."
+ },
+ {
+  "id": "p-7-01",
+  "group": "Sadak",
+  "title": "सरणि · saraṇi",
+  "ratio": "4:5 portrait",
+  "ref": "ref/p-7-01.jpg",
+  "out": "photos/p-7-01.jpg",
+  "must": [
+   "सरणि"
+  ],
+  "prompt": "The attached image is the exact product design. Keep its shape, proportions, colours, pattern and every printed letter exactly as they are (the name is \"सरणि\" in Devanagari). Do not redraw, translate or add any lettering or logo. Make a new, completely real photograph of this product: on the corner wall of a lane in Old Bhuj, lime plaster peeling, electric wires, a parked cycle, late sun. Light and lens: soft morning side light from the left, 80mm lens, f/4. Photographic language of the best Indian documentary and architecture photography: colour carries the composition, layered foreground, middle and background, a human scale, natural light with a clear direction, deep but open shadows, true skin and material texture, slight dust in the air. Full-frame or medium-format look. No HDR glow, no oversaturation, no plastic or CGI look, no text overlays, no watermark, no border. Aspect ratio 4:5 portrait."
+ },
+ {
+  "id": "p-7-02",
+  "group": "Sadak",
+  "title": "सरणि · saraṇi",
+  "ratio": "4:5 portrait",
+  "ref": "ref/p-7-02.jpg",
+  "out": "photos/p-7-02.jpg",
+  "must": [
+   "सरणि"
+  ],
+  "prompt": "The attached image is the exact product design. Keep its shape, proportions, colours, pattern and every printed letter exactly as they are (the name is \"सरणि\" in Devanagari). Do not redraw, translate or add any lettering or logo. Make a new, completely real photograph of this product: at a quiet junction in Kumbakonam, a scooter waiting, dusty road edge, midday light. Light and lens: monsoon overcast light, 90mm macro, f/5.6. Photographic language of the best Indian documentary and architecture photography: colour carries the composition, layered foreground, middle and background, a human scale, natural light with a clear direction, deep but open shadows, true skin and material texture, slight dust in the air. Full-frame or medium-format look. No HDR glow, no oversaturation, no plastic or CGI look, no text overlays, no watermark, no border. Aspect ratio 4:5 portrait."
+ },
+ {
+  "id": "p-7-03",
+  "group": "Sadak",
+  "title": "सरणि · saraṇi",
+  "ratio": "4:5 portrait",
+  "ref": "ref/p-7-03.jpg",
+  "out": "photos/p-7-03.jpg",
+  "must": [
+   "सरणि"
+  ],
+  "prompt": "The attached image is the exact product design. Keep its shape, proportions, colours, pattern and every printed letter exactly as they are (the name is \"सरणि\" in Devanagari). Do not redraw, translate or add any lettering or logo. Make a new, completely real photograph of this product: on the shoulder of a two-lane highway near Orchha, dry grass, tyre dust on the stone, flat noon light. Light and lens: late afternoon sun raking low, 65mm, f/4. Photographic language of the best Indian documentary and architecture photography: colour carries the composition, layered foreground, middle and background, a human scale, natural light with a clear direction, deep but open shadows, true skin and material texture, slight dust in the air. Full-frame or medium-format look. No HDR glow, no oversaturation, no plastic or CGI look, no text overlays, no watermark, no border. Aspect ratio 4:5 portrait."
+ },
+ {
+  "id": "p-7-04",
+  "group": "Sadak",
+  "title": "सरणि · saraṇi",
+  "ratio": "4:5 portrait",
+  "ref": "ref/p-7-04.jpg",
+  "out": "photos/p-7-04.jpg",
+  "must": [
+   "सरणि"
+  ],
+  "prompt": "The attached image is the exact product design. Keep its shape, proportions, colours, pattern and every printed letter exactly as they are (the name is \"सरणि\" in Devanagari). Do not redraw, translate or add any lettering or logo. Make a new, completely real photograph of this product: on a narrow street in Wai just after sunset, wet road reflecting the light, parked scooters, house windows lit. Light and lens: window light with a warm bounce from brass, 85mm, f/4. Photographic language of the best Indian documentary and architecture photography: colour carries the composition, layered foreground, middle and background, a human scale, natural light with a clear direction, deep but open shadows, true skin and material texture, slight dust in the air. Full-frame or medium-format look. No HDR glow, no oversaturation, no plastic or CGI look, no text overlays, no watermark, no border. Aspect ratio 4:5 portrait."
+ },
+ {
+  "id": "p-7-05",
+  "group": "Sadak",
+  "title": "सरणि · saraṇi",
+  "ratio": "4:5 portrait",
+  "ref": "ref/p-7-05.jpg",
+  "out": "photos/p-7-05.jpg",
+  "must": [
+   "सरणि"
+  ],
+  "prompt": "The attached image is the exact product design. Keep its shape, proportions, colours, pattern and every printed letter exactly as they are (the name is \"सरणि\" in Devanagari). Do not redraw, translate or add any lettering or logo. Make a new, completely real photograph of this product: on a state highway near Badami, people waiting in the shade, light through the terracotta lattice on the floor, afternoon. Light and lens: open shade with sunlit background, 50mm, f/2.8. Photographic language of the best Indian documentary and architecture photography: colour carries the composition, layered foreground, middle and background, a human scale, natural light with a clear direction, deep but open shadows, true skin and material texture, slight dust in the air. Full-frame or medium-format look. No HDR glow, no oversaturation, no plastic or CGI look, no text overlays, no watermark, no border. Aspect ratio 4:5 portrait."
+ },
+ {
+  "id": "p-7-06",
+  "group": "Sadak",
+  "title": "सरणि · saraṇi",
+  "ratio": "4:5 portrait",
+  "ref": "ref/p-7-06.jpg",
+  "out": "photos/p-7-06.jpg",
+  "must": [
+   "सरणि"
+  ],
+  "prompt": "The attached image is the exact product design. Keep its shape, proportions, colours, pattern and every printed letter exactly as they are (the name is \"सरणि\" in Devanagari). Do not redraw, translate or add any lettering or logo. Make a new, completely real photograph of this product: set in a cracked concrete lane in Mylapore, a real white rice-flour kolam at a doorstep nearby, wet from cleaning, early morning. Light and lens: early sun through a lattice making patterned shadow, 70mm, f/5.6. Photographic language of the best Indian documentary and architecture photography: colour carries the composition, layered foreground, middle and background, a human scale, natural light with a clear direction, deep but open shadows, true skin and material texture, slight dust in the air. Full-frame or medium-format look. No HDR glow, no oversaturation, no plastic or CGI look, no text overlays, no watermark, no border. Aspect ratio 4:5 portrait."
+ },
+ {
+  "id": "p-7-07",
+  "group": "Sadak",
+  "title": "सरणि · saraṇi",
+  "ratio": "4:5 portrait",
+  "ref": "ref/p-7-07.jpg",
+  "out": "photos/p-7-07.jpg",
+  "must": [
+   "सरणि"
+  ],
+  "prompt": "The attached image is the exact product design. Keep its shape, proportions, colours, pattern and every printed letter exactly as they are (the name is \"सरणि\" in Devanagari). Do not redraw, translate or add any lettering or logo. Make a new, completely real photograph of this product: on a Jodhpur footpath beside a parked auto-rickshaw, a stray dog asleep in its shade, hard light. Light and lens: soft morning side light from the left, 80mm lens, f/4. Photographic language of the best Indian documentary and architecture photography: colour carries the composition, layered foreground, middle and background, a human scale, natural light with a clear direction, deep but open shadows, true skin and material texture, slight dust in the air. Full-frame or medium-format look. No HDR glow, no oversaturation, no plastic or CGI look, no text overlays, no watermark, no border. Aspect ratio 4:5 portrait."
+ },
+ {
+  "id": "p-7-08",
+  "group": "Sadak",
+  "title": "सरणि · saraṇi",
+  "ratio": "4:5 portrait",
+  "ref": "ref/p-7-08.jpg",
+  "out": "photos/p-7-08.jpg",
+  "must": [
+   "सरणि"
+  ],
+  "prompt": "The attached image is the exact product design. Keep its shape, proportions, colours, pattern and every printed letter exactly as they are (the name is \"सरणि\" in Devanagari). Do not redraw, translate or add any lettering or logo. Make a new, completely real photograph of this product: on the tiled outer wall of a clean public toilet at a bus stand in Ujjain, people passing, daylight. Light and lens: monsoon overcast light, 90mm macro, f/5.6. Photographic language of the best Indian documentary and architecture photography: colour carries the composition, layered foreground, middle and background, a human scale, natural light with a clear direction, deep but open shadows, true skin and material texture, slight dust in the air. Full-frame or medium-format look. No HDR glow, no oversaturation, no plastic or CGI look, no text overlays, no watermark, no border. Aspect ratio 4:5 portrait."
+ },
+ {
+  "id": "p-8-01",
+  "group": "Seva",
+  "title": "भेषज · bheṣaja",
+  "ratio": "4:5 portrait",
+  "ref": "ref/p-8-01.jpg",
+  "out": "photos/p-8-01.jpg",
+  "must": [
+   "भेषज"
+  ],
+  "prompt": "The attached image is the exact product design. Keep its shape, proportions, colours, pattern and every printed letter exactly as they are (the name is \"भेषज\" in Devanagari). Do not redraw, translate or add any lettering or logo. Make a new, completely real photograph of this product: on a folded prescription on a bedside stool in Nagpur beside a steel glass of water and spectacles, three tablets already used, lamp light. Light and lens: late afternoon sun raking low, 65mm, f/4. Photographic language of the best Indian documentary and architecture photography: colour carries the composition, layered foreground, middle and background, a human scale, natural light with a clear direction, deep but open shadows, true skin and material texture, slight dust in the air. Full-frame or medium-format look. No HDR glow, no oversaturation, no plastic or CGI look, no text overlays, no watermark, no border. Aspect ratio 4:5 portrait."
+ },
+ {
+  "id": "p-8-02",
+  "group": "Seva",
+  "title": "बन्ध · bandha",
+  "ratio": "4:5 portrait",
+  "ref": "ref/p-8-02.jpg",
+  "out": "photos/p-8-02.jpg",
+  "must": [
+   "बन्ध"
+  ],
+  "prompt": "The attached image is the exact product design. Keep its shape, proportions, colours, pattern and every printed letter exactly as they are (the name is \"बन्ध\" in Devanagari). Do not redraw, translate or add any lettering or logo. Make a new, completely real photograph of this product: open on a mechanic's workbench in Coimbatore among spanners and rag, greasy fingerprints on the lid, shop light. Light and lens: window light with a warm bounce from brass, 85mm, f/4. Photographic language of the best Indian documentary and architecture photography: colour carries the composition, layered foreground, middle and background, a human scale, natural light with a clear direction, deep but open shadows, true skin and material texture, slight dust in the air. Full-frame or medium-format look. No HDR glow, no oversaturation, no plastic or CGI look, no text overlays, no watermark, no border. Aspect ratio 4:5 portrait."
+ },
+ {
+  "id": "p-8-03",
+  "group": "Seva",
+  "title": "आर्तव · ārtava",
+  "ratio": "4:5 portrait",
+  "ref": "ref/p-8-03.jpg",
+  "out": "photos/p-8-03.jpg",
+  "must": [
+   "आर्तव"
+  ],
+  "prompt": "The attached image is the exact product design. Keep its shape, proportions, colours, pattern and every printed letter exactly as they are (the name is \"आर्तव\" in Devanagari). Do not redraw, translate or add any lettering or logo. Make a new, completely real photograph of this product: in the front row of a medical shop shelf in Ludhiana between soap and toothpaste, price sticker on it, tube light. Light and lens: open shade with sunlit background, 50mm, f/2.8. Photographic language of the best Indian documentary and architecture photography: colour carries the composition, layered foreground, middle and background, a human scale, natural light with a clear direction, deep but open shadows, true skin and material texture, slight dust in the air. Full-frame or medium-format look. No HDR glow, no oversaturation, no plastic or CGI look, no text overlays, no watermark, no border. Aspect ratio 4:5 portrait."
+ },
+ {
+  "id": "p-8-04",
+  "group": "Seva",
+  "title": "श्रेणि · śreṇi",
+  "ratio": "4:5 portrait",
+  "ref": "ref/p-8-04.jpg",
+  "out": "photos/p-8-04.jpg",
+  "must": [
+   "श्रेणि"
+  ],
+  "prompt": "The attached image is the exact product design. Keep its shape, proportions, colours, pattern and every printed letter exactly as they are (the name is \"श्रेणि\" in Devanagari). Do not redraw, translate or add any lettering or logo. Make a new, completely real photograph of this product: on the counter of a sugarcane juice cart in Pune, wet surface, coins and lemons, bright daylight. Light and lens: early sun through a lattice making patterned shadow, 70mm, f/5.6. Photographic language of the best Indian documentary and architecture photography: colour carries the composition, layered foreground, middle and background, a human scale, natural light with a clear direction, deep but open shadows, true skin and material texture, slight dust in the air. Full-frame or medium-format look. No HDR glow, no oversaturation, no plastic or CGI look, no text overlays, no watermark, no border. Aspect ratio 4:5 portrait."
+ },
+ {
+  "id": "p-8-05",
+  "group": "Seva",
+  "title": "प्रस्थान · prasthāna",
+  "ratio": "4:5 portrait",
+  "ref": "ref/p-8-05.jpg",
+  "out": "photos/p-8-05.jpg",
+  "must": [
+   "प्रस्थान"
+  ],
+  "prompt": "The attached image is the exact product design. Keep its shape, proportions, colours, pattern and every printed letter exactly as they are (the name is \"प्रस्थान\" in Devanagari). Do not redraw, translate or add any lettering or logo. Make a new, completely real photograph of this product: tucked under a watch strap on a wrist holding the bus rail in Madurai, evening traffic light through the window. Light and lens: soft morning side light from the left, 80mm lens, f/4. Photographic language of the best Indian documentary and architecture photography: colour carries the composition, layered foreground, middle and background, a human scale, natural light with a clear direction, deep but open shadows, true skin and material texture, slight dust in the air. Full-frame or medium-format look. No HDR glow, no oversaturation, no plastic or CGI look, no text overlays, no watermark, no border. Aspect ratio 4:5 portrait."
+ },
+ {
+  "id": "p-8-06",
+  "group": "Seva",
+  "title": "द्रुत · druta",
+  "ratio": "4:5 portrait",
+  "ref": "ref/p-8-06.jpg",
+  "out": "photos/p-8-06.jpg",
+  "must": [
+   "द्रुत"
+  ],
+  "prompt": "The attached image is the exact product design. Keep its shape, proportions, colours, pattern and every printed letter exactly as they are (the name is \"द्रुत\" in Devanagari). Do not redraw, translate or add any lettering or logo. Make a new, completely real photograph of this product: parked outside a railway station in Ahmedabad, mud on the wheel arches, driver's cloth on the handlebar, low evening sun. Light and lens: monsoon overcast light, 90mm macro, f/5.6. Photographic language of the best Indian documentary and architecture photography: colour carries the composition, layered foreground, middle and background, a human scale, natural light with a clear direction, deep but open shadows, true skin and material texture, slight dust in the air. Full-frame or medium-format look. No HDR glow, no oversaturation, no plastic or CGI look, no text overlays, no watermark, no border. Aspect ratio 4:5 portrait."
+ },
+ {
+  "id": "p-8-07",
+  "group": "Seva",
+  "title": "प्रपा · prapā",
+  "ratio": "4:5 portrait",
+  "ref": "ref/p-8-07.jpg",
+  "out": "photos/p-8-07.jpg",
+  "must": [
+   "प्रपा"
+  ],
+  "prompt": "The attached image is the exact product design. Keep its shape, proportions, colours, pattern and every printed letter exactly as they are (the name is \"प्रपा\" in Devanagari). Do not redraw, translate or add any lettering or logo. Make a new, completely real photograph of this product: on a hot footpath in Jaipur, wet stone under the taps, a steel tumbler on a chain, people queuing, white noon light. Light and lens: late afternoon sun raking low, 65mm, f/4. Photographic language of the best Indian documentary and architecture photography: colour carries the composition, layered foreground, middle and background, a human scale, natural light with a clear direction, deep but open shadows, true skin and material texture, slight dust in the air. Full-frame or medium-format look. No HDR glow, no oversaturation, no plastic or CGI look, no text overlays, no watermark, no border. Aspect ratio 4:5 portrait."
+ },
+ {
+  "id": "p-8-08",
+  "group": "Seva",
+  "title": "पट्टिका · paṭṭikā",
+  "ratio": "4:5 portrait",
+  "ref": "ref/p-8-08.jpg",
+  "out": "photos/p-8-08.jpg",
+  "must": [
+   "पट्टिका"
+  ],
+  "prompt": "The attached image is the exact product design. Keep its shape, proportions, colours, pattern and every printed letter exactly as they are (the name is \"पट्टिका\" in Devanagari). Do not redraw, translate or add any lettering or logo. Make a new, completely real photograph of this product: above an open kirana shop in the old city of Prayagraj, sacks and jars below, faded edges on the board, morning light. Light and lens: window light with a warm bounce from brass, 85mm, f/4. Photographic language of the best Indian documentary and architecture photography: colour carries the composition, layered foreground, middle and background, a human scale, natural light with a clear direction, deep but open shadows, true skin and material texture, slight dust in the air. Full-frame or medium-format look. No HDR glow, no oversaturation, no plastic or CGI look, no text overlays, no watermark, no border. Aspect ratio 4:5 portrait."
+ }
+]
