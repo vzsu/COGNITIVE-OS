@@ -25,5 +25,5 @@ Do these four first and report them before continuing: `p-1-01`, `p-1-02`, `t-ma
 - Do not remove or crop away any watermark.
 - No real brand logos and no recognisable people.
 - Commit after every ten photographs and push to `claude/relaxed-dijkstra-33kys2` (never force). Only add files under `city/photos/`.
-- After the first four, after each forty and at the end, send a short report to the cloud session `session_01DLuMiCfkiyX1p5wtYpEf62` (ids done, ids with wrong text, anything blocking).
+- After the first four, after each forty and at the end, send a short report to the cloud session `session_01DLuMiCfkiyX1p5wtYpEf62` (ids done, ids with wrong text, anything blocking). If sending is refused, skip it: the pushed commits are the report.
 - It is resumable: skip ids already `ok` in `status.json`.

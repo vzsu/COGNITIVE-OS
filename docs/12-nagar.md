@@ -62,3 +62,13 @@ Code badalne par: `cd city && npm install && node build.mjs`. Jaanch: `npm test`
 - URDPFI aur CPHEEO ke number yaad se liye gaye hain, asli kitaab se milana baaki hai.
 - Shlok yaad se likhe hain. Chhapne se pehle Sanskrit jaankar se jaanch karwao.
 - Naksha code ka banaya hai, Taroud ka survey nahi.
+
+## Catalogue book and photo shoot
+
+The moodboard has a picture book: a Book button, a Catalogue section and PDF export (119 pages).
+It shows the files in `city/photos/` where they exist, and the screenshot with a "photo pending" tag where they do not.
+As committed here, no photograph has been made yet.
+
+`city/photo-shoot/` holds 80 reference screenshots, one prompt each (`shots.json`) and the steps (`SHOTS.md`) for making the photographs
+in Gemini or ChatGPT from a browser session on the owner's computer. After new photographs arrive: `node build.mjs moodboard`.
+

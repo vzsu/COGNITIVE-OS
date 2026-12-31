@@ -5,7 +5,7 @@ export const fonts = () => Promise.all([...['Yatra One', 'Rozha One', 'Khand', '
 let dl; export const ready = (async () => { try { dl = await globalThis.claude?.use?.('downloads'); } catch { dl = null; } })();
 /** Saves a canvas (PNG) or text. Uses the viewer's download service where there is one. */
 export async function save(data, filename) {
-  const blob = data instanceof HTMLCanvasElement ? await new Promise(r => data.toBlob(r, 'image/png')) : new Blob([data], { type: 'text/plain' }); await ready;
+  const blob = data instanceof Blob ? data : data instanceof HTMLCanvasElement ? await new Promise(r => data.toBlob(r, 'image/png')) : new Blob([data], { type: 'text/plain' }); await ready;
   if (dl) { await dl.save({ filename, data: blob }); return; } const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = filename; document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 4e4);
 }
 export const cv = (w, h, f) => { const c = document.createElement('canvas'); c.width = Math.round(w); c.height = Math.round(h); f?.(c.getContext('2d'), c.width, c.height); return c; };
