@@ -2,7 +2,7 @@
 
 Biscuit se lekar gali ke naam-patte tak, 64 chhoti cheezon ka design jisme Bharat aur Hindu sanskriti sajawat ki tarah nahi, dhaanche ki tarah baithi ho.
 
-Abhi sirf planning hui hai. Koi photo nahi bani.
+Ab inhi cheezon se bhara ek 3D shehar bhi hai: `city/dist/nagar.html` aur `city/dist/moodboard.html` browser me kholo. Pura byora [12 Nagar](docs/12-nagar.md) me.
 
 ## Kahan kya hai
 
@@ -19,6 +19,8 @@ Abhi sirf planning hui hai. Koi photo nahi bani.
 | [09 Canvas](docs/09-canvas.md) | Infinite canvas ka naksha |
 | [10 Rukavat](docs/10-rukavat.md) | Kya atak sakta hai aur tab kya karna hai |
 | [11 Sources](docs/11-sources.md) | Jaankari kahan se aayi |
+| [12 Nagar](docs/12-nagar.md) | 3D shehar, naksha, paani, bijli, moodboard |
+| [Naksha PNG](city/naksha) | 20 drawing aur DXF |
 
 `bharat-design-plan.zip` me yahi sab ek saath hai.
 

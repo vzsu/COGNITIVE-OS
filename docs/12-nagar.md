@@ -20,17 +20,45 @@ Taroud, zila Balod, Chhattisgarh. Census 2011: 2,604 log, 571 ghar, 515.66 hecta
 | Paani ka dabaav | EPANET 2.2 (epanet-js, wasm). US EPA ka engine |
 | Ped ka dhaancha | ez-tree |
 | Moodboard ka zoom | d3-zoom |
-| Icon | Lucide |
 | Roshni (GI) | Apna C code, wasm me |
-| Dhundh, material, log, jaanwar, naksha, label | Apna code |
+| Dhundh, material, log, jaanwar, naksha, label, icon | Apna code |
 
-## 4 GB RAM ka budget
+## 4 GB RAM ka hisaab
 
-| Cheez | Hadd |
+Ye naape hue number hain (1280 x 720, bina GPU wale server par, 31 December 2026).
+
+| Cheez | Naapa |
 |---|---|
-| Triangle ek frame me | 9 lakh |
-| Draw call | 180 |
-| GPU texture | 120 MB |
-| JS heap | 250 MB |
+| Triangle ek frame me, parchhai jod kar | 14 se 17 lakh |
+| Draw call | 106 se 124 |
+| Geometry, GPU par | 103 MB |
+| JS heap | 117 MB |
+| GI ka wasm hissa | 35 MB |
+| Page ka size | nagar 2.9 MB, moodboard 6.1 MB |
 
-Quality apne aap ghatti-badhti hai: pehle resolution, phir parchhai, phir dhundh ke kadam.
+Pehle 9 lakh triangle ka lakshya tha, wo poora nahi hua. FPS asli graphics card par naapna baaki hai. Quality "Auto" par apne aap ghatti-badhti hai: pehle resolution, phir parchhai, phir dhundh ke kadam.
+
+## Kaise chalayein
+
+`city/dist/nagar.html` aur `city/dist/moodboard.html` seedha browser me khol lo. Internet nahi chahiye.
+
+| Kaam | Kaise |
+|---|---|
+| Ghoomna | Drag se khisko, right-drag se ghumao, wheel se paas aao |
+| Paidal | Walk dabao, phir W A S D. Phone par gol pad |
+| Product utaarna | Product par right-click (phone par dabaye rakho), phir "Download ..." |
+| Naksha | Plan dabao. Layers me paani, sewer, naali, bijli, zameen ka upyog |
+| Chhat uthana | Ghar chuno, "Lift roof" |
+| Manzil jodna | Ghar chuno, Floors me +. Paani aur bijli ka load dobara nikalta hai |
+| Paani band karna | Water layer me pipe chuno, valve band karo. EPANET turant hal karta hai |
+| CAD me kholna | Drawings me "Plan as DXF for CAD" |
+
+Code badalne par: `cd city && npm install && node build.mjs`. Jaanch: `npm test`. Naksha PNG: `node scripts/export.mjs`, sab `city/naksha/` me jaate hain.
+
+## Kya pakka hai, kya nahi
+
+- Pakka jaancha: 609 ghar me koi ek doosre par nahi chadhta, 5,582 kamron me sab tak raasta hai, sewer har jagah dhalaan par hai, sabse kam paani ka dabaav 14.9 m.
+- Mandir ke anupaat doosre darje ke srot se mile. Shikhar ki golai karigar parampara se hai, granth me iska number nahi mila.
+- URDPFI aur CPHEEO ke number yaad se liye gaye hain, asli kitaab se milana baaki hai.
+- Shlok yaad se likhe hain. Chhapne se pehle Sanskrit jaankar se jaanch karwao.
+- Naksha code ka banaya hai, Taroud ka survey nahi.

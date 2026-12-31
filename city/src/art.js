@@ -2,6 +2,7 @@
 // the texture in the town, the moodboard tile and the PNG that is downloaded.
 import { ITEMS, RANG } from './products.js';
 import { rng } from './town.js';
+export const HEX = Object.fromEntries(Object.entries(RANG).map(([k, v]) => [k, v.hex]));
 const P2 = Math.PI * 2, sin = Math.sin, cos = Math.cos, H = Object.fromEntries(Object.entries(RANG).map(([k, v]) => [k, v.hex]));
 export const F = { yatra: '"Yatra One"', rozha: '"Rozha One"', khand: 'Khand', mukta: 'Mukta', tiro: '"Tiro Devanagari Sanskrit"' }, SYS = '-apple-system,BlinkMacSystemFont,"SF Pro Text",Inter,"Segoe UI",Roboto,sans-serif';
 export const mono = 'ui-monospace,"SF Mono",Menlo,Consolas,monospace';

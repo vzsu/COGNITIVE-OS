@@ -21,7 +21,7 @@ in vec3 position;in vec4 normal;in vec4 color;in vec2 uv;in vec2 data;
 #ifdef INST
 in vec4 iP,iC,iE;
 #endif
-out vec3 vP,vN,vC;out vec2 vU;out float vH,vA;flat out int vM;flat out vec2 vD;
+out vec3 vP,vN,vC;out vec2 vU;out float vH,vA;flat out int vM;flat out vec2 vD;uniform float uGone[8];
 void main(){vec3 p=(modelMatrix*vec4(position,1.)).xyz,n=normal.xyz;vec4 k=color;vM=int(normal.w*127.+.5);vD=data;vU=uv;
 #ifdef INST
 p=position*iE.w*8.;
@@ -38,6 +38,7 @@ if(iC.w>.5)k.rgb=mix(k.rgb,iC.rgb,step(.93,min(k.r,min(k.g,k.b))));
 float c=cos(iP.w),s=sin(iP.w);p=vec3(p.x*c+p.z*s,p.y,-p.x*s+p.z*c)+vec3(iP.x,iP.y,iP.z);n=vec3(n.x*c+n.z*s,n.y,-n.x*s+n.z*c);
 vH=p.y;p.y+=H(iP.xz);
 #else
+for(int i=0;i<8;i++)if(uGone[i]>0.&&data.x==uGone[i])p=vec3(0.,-900.,0.);
 vH=p.y;
 #ifndef FLAT
 p.y+=H(p.xz)*smoothstep(6800.,3800.,length(p.xz));
@@ -59,7 +60,7 @@ in vec3 vP,vN,vC;in vec2 vU;in float vH,vA;flat in int vM;flat in vec2 vD;out ve
 vec4 N(vec2 p){return texture(uNoise,p);}
 float aa(float d,float w){float f=fwidth(d);return smoothstep(w+f,w-f,abs(d))*sat(1.6-f*1.2/max(w,.001)*.25);}
 vec3 crop(float c,float r){return c<.5?vec3(.115,.235,.03):c<1.5?vec3(.50,.33,.075):c<2.5?vec3(.42,.30,.14):c<3.5?vec3(.075,.11,.075):c<4.5?vec3(.52,.42,.03):c<5.5?vec3(.07,.18,.035):vec3(.15,.23,.06);}
-void main(){vec3 n=normalize(vN),V=uCam-vP;float dist=length(V);V/=dist;int m=vM;bool nf=m==9||(m>4&&m<9);if(!gl_FrontFacing&&!nf)n=-n;
+uniform vec2 uWorn;void main(){vec3 n=normalize(vN),V=uCam-vP;float dist=length(V);V/=dist;int m=vM;bool nf=m==9||(m>4&&m<9);if(!gl_FrontFacing&&!nf)n=-n;
 #ifndef INST
 if(uCut>0.&&vD.x==uSel&&vH>uCut&&m!=5&&m!=7)discard;
 #endif
@@ -93,9 +94,10 @@ else if(m==19){vec2 t=vec2(q.x*4.2,q.y*12.);t.x+=.5*mod(floor(t.y),2.);vec2 f=fr
 else if(m==20){me=1.;ro=.32;a*=.85+.2*n2.r;a=mix(a,vec3(.16,.07,.03),.4*uAge*smoothstep(.62,.8,n1.g));}
 else if(m==23){float g=N(vU*3.+vP.xz*2.7+vP.y*1.9).g;a*=.45+1.0*g;a=mix(a,vec3(dot(a,vec3(.33))),.12);b=g*.003;}
 #ifndef FIG
+if(uWorn.x>0.&&vD.x==1.){vec2 k=(vP.xy+vP.zy*vec2(.7,.3))*uWorn.y;float w=uWorn.x,f1=N(k*.5).r,f2=N(k*1.7+.3).g,cr=smoothstep(.05,.0,abs(N(k*.33+.2).r-.5))+.7*smoothstep(.04,.0,abs(N(k*.6+.6).b-.5)),st=smoothstep(.45,.75,N(k*.21+.7).b);a=mix(a,vec3(dot(a,vec3(.3,.6,.1)))*.95+.05,.38*w);if(m==20||m==18||m==4)a=mix(a,vec3(.17,.065,.028)*(.6+.9*f2),smoothstep(.42,.6,f1*.7+f2*.3)*w);else a=mix(a,vec3(.60,.53,.41),sat(cr)*.5*w);a*=mix(vec3(1.),vec3(.60,.46,.31),st*.75*w);a=mix(a,vec3(.36,.27,.17),(.18+.5*max(n.y,0.))*(.4+.9*f2)*w);if(m==15){float ed=min(min(vU.x,1.-vU.x),min(vU.y,1.-vU.y));a=mix(a,vec3(.60,.53,.42),smoothstep(.045,.0,ed+(f2-.5)*.09)*.85*w);}b=-(cr*.12+f1*.2)*.03/uWorn.y;ro=max(ro,.62);me*=.5;nr=1.;}
 if(b!=0.&&nr>0.){vec3 dx=dFdx(vP),dy=dFdy(vP);float hx=dFdx(b),hy=dFdy(b);vec3 r1=cross(dy,n),r2=cross(n,dx);float dt=dot(dx,r1);vec3 g=sign(dt)*(hx*r1+hy*r2);n=normalize(mix(n,normalize(abs(dt)*n-g),nr*.9));}
 #endif
-float nl=dot(n,uSun),sh=0.;vec3 gn=normalize(vN)*(gl_FrontFacing||nf?1.:-1.);if(nl>0.||tr>0.)sh=shadow(vP,gn);vec3 sc=uSunC*sh;
+float nl=dot(n,uSun),sh=0.;vec3 gn=normalize(vN)*(gl_FrontFacing||nf?1.:-1.);if(nl>0.||tr>0.)sh=shadow(vP,gn);if(m==8)sh=mix(sh,1.,.68);vec3 sc=uSunC*sh;
 vec3 E=amb(vP,vH,n);if(tr>0.)E=mix(E,amb(vP,vH,-n),tr*.5);
 vec3 c=a*(1.-me)*(sc*(max(nl,0.)*(1.-tr*.4)+tr*.55*sat(-nl*.8+.2))/PI+E*ao);
 vec3 F0=mix(vec3(.04),a,me),R=reflect(-V,n);float nv=max(dot(n,V),.02);vec3 F=F0+(max(vec3(1.-ro),F0)-F0)*pow(1.-nv,5.);
@@ -111,7 +113,7 @@ o=vec4(max(c,0.),1.);}`;
 export const SKY_F = `${PRE}in vec3 vP;out vec4 o;void main(){vec3 d=normalize(vP);vec3 c=sky(d);float s=dot(d,uSun);
 c+=uSunC*(smoothstep(.99985,.99996,s)*mix(12.,60.,1.-uNight)+.05*pow(max(s,0.),420.));
 if(d.y>.015){vec2 p=d.xz/(d.y+.09);vec2 w=p*.045+uT*.0004;float f=texture(uNoise,w).r*.6+texture(uNoise,w*3.1+.3).r*.28+texture(uNoise,w*9.).g*.12,k=smoothstep(.55,.74,f)*smoothstep(.015,.16,d.y);float l=texture(uNoise,w+uSun.xz*.012).r;vec3 cc=(uHor*.8+uZen*.2)*1.25+uSunC*(.22+.6*sat(f-l+.12))/PI*(.55+.6*pow(max(s,0.),6.));c=mix(c,cc,k*.78);
-if(uNight>.2){vec2 g=floor(d.xz/(d.y+.35)*230.);float r=h1(g+17.);c+=vec3(.9,.95,1.)*step(.9975,r)*uNight*.16*(1.-k)*(.4+.6*sin(uT*2.+r*900.));}}
+if(uNight>.2){vec2 g=floor(d.xz/(d.y+.35)*230.);float r=h1(g+17.);c+=vec3(.9,.95,1.)*step(.9975,r)*uNight*.16*(1.-k)*(.62+.38*sin(uT*2.+r*900.));}}
 o=vec4(c,1.);}`;
 const FS = `in vec2 uv;out vec4 o;`;
 export const QUAD_V = `in vec3 position;out vec2 uv;void main(){uv=position.xy*.5+.5;gl_Position=vec4(position.xy,1.,1.);}`;
@@ -131,7 +133,7 @@ export const DOWN_F = `precision highp float;${FS}uniform sampler2D uA;uniform v
 export const UP_F = `precision highp float;${FS}uniform sampler2D uA,uB;uniform vec2 uPx;void main(){vec3 c=vec3(0.);for(int i=0;i<8;i++){float a=float(i)*.7854;c+=texture(uA,uv+uPx*1.6*vec2(cos(a),sin(a))).rgb*(i%2==0?1.:2.);}o=vec4(c/12.*.85+texture(uB,uv).rgb,1.);}`;
 export const COMP_F = `precision highp float;precision highp int;${FS}uniform sampler2D uA,uAO,uFg,uBl;uniform highp sampler2D uDepth;uniform vec2 uHp,uNF;uniform float uExp,uNight,uFx;float lin(float z){return uNF.x*uNF.y/(uNF.y-z*(uNF.y-uNF.x));}
 vec3 agx(vec3 v){v=mat3(.842479062253094,.0423282422610123,.0423756549057051,.0784335999999992,.878468636469772,.0784336,.0792237451477643,.0791661274605434,.879142973793104)*v;v=(clamp(log2(max(v,1e-10)),-12.47393,4.026069)+12.47393)/16.5;vec3 x=v*v,y=x*x;v=15.5*y*x-40.14*y*v+31.96*y-6.868*x*v+.4298*x+.1191*v-.00232;v=pow(max(v,0.),vec3(1.34));float l=dot(v,vec3(.2126,.7152,.0722));v=l+(v-l)*1.24;return mat3(1.19687900512017,-.0528968517574562,-.0529716355144438,-.0980208811401368,1.15190312990417,-.0980434501171241,-.0990297440797205,-.0989611768448433,1.15107367264116)*v;}
-void main(){float z=texture(uDepth,uv).r,l=lin(z);vec3 c=texture(uA,uv).rgb;if(uFx>.5){vec2 p=uv/uHp-.5,f=fract(p);p=floor(p)+.5;vec4 fg=vec4(0.);float ao=0.,w=0.;for(int i=0;i<4;i++){vec2 k=vec2(i&1,i>>1),u=(p+k)*uHp;vec2 a=textureLod(uAO,u,0.).rg;vec2 b=mix(1.-f,f,k);float e=(b.x*b.y+.02)/(1e-3+abs(a.g-l)/l);w+=e;fg+=textureLod(uFg,u,0.)*e;ao+=a.r*e;}fg/=w;ao/=w;c=c*ao*fg.a+fg.rgb;c+=texture(uBl,uv).rgb*mix(.05,.13,uNight);}c=agx(c*uExp);float g=fract(52.9829189*fract(dot(gl_FragCoord.xy,vec2(.06711056,.00583715))));c+=(g-.5)/255.;vec2 vq=uv-.5;c*=1.-.28*dot(vq,vq);o=vec4(c,dot(c,vec3(.299,.587,.114)));}`;
+void main(){float z=texture(uDepth,uv).r,l=lin(z);vec3 c=texture(uA,uv).rgb;if(uFx>.5){vec2 p=uv/uHp-.5,f=fract(p);p=floor(p)+.5;vec4 fg=vec4(0.);float ao=0.,w=0.;for(int i=0;i<4;i++){vec2 k=vec2(i&1,i>>1),u=(p+k)*uHp;vec2 a=textureLod(uAO,u,0.).rg;vec2 b=mix(1.-f,f,k);float e=(b.x*b.y+.02)/(1e-3+abs(a.g-l)/l);w+=e;fg+=textureLod(uFg,u,0.)*e;ao+=a.r*e;}fg/=w;ao/=w;c=c*ao*fg.a+fg.rgb;c+=texture(uBl,uv).rgb*mix(.05,.13,uNight);}{float lu=dot(c,vec3(.25,.65,.1));c=mix(c,lu*vec3(.62,.86,1.5),uNight*.78*(1.-smoothstep(.05,.55,lu*uExp)));}c=agx(c*uExp);float g=fract(52.9829189*fract(dot(gl_FragCoord.xy,vec2(.06711056,.00583715))));c+=(g-.5)/255.;vec2 vq=uv-.5;c*=1.-.28*dot(vq,vq);o=vec4(c,dot(c,vec3(.299,.587,.114)));}`;
 export const FXAA_F = `precision highp float;${FS}uniform sampler2D uA;uniform vec2 uPx;uniform float uSharp;void main(){vec4 m=texture(uA,uv);float a=texture(uA,uv+vec2(-1.,-1.)*uPx).a,b=texture(uA,uv+vec2(1.,-1.)*uPx).a,c=texture(uA,uv+vec2(-1.,1.)*uPx).a,d=texture(uA,uv+vec2(1.,1.)*uPx).a,lo=min(m.a,min(min(a,b),min(c,d))),hi=max(m.a,max(max(a,b),max(c,d)));vec3 r=m.rgb;if(hi-lo>max(.035,hi*.1)){vec2 g=vec2(-((a+b)-(c+d)),(a+c)-(b+d));float k=max((a+b+c+d)*.03125,.0078);g=clamp(g/(min(abs(g.x),abs(g.y))+k),-8.,8.)*uPx;vec3 A=.5*(texture(uA,uv+g*(1./3.-.5)).rgb+texture(uA,uv+g*(2./3.-.5)).rgb),B=A*.5+.25*(texture(uA,uv-g*.5).rgb+texture(uA,uv+g*.5).rgb);float lb=dot(B,vec3(.299,.587,.114));r=lb<lo||lb>hi?A:B;}o=vec4(r,1.);}`;
 // CAD lines: each segment is a screen-facing ribbon. Hidden parts stay visible but faint.
 export const LINE_V = `precision highp float;in vec3 position;in vec3 iA;in vec3 iB;in vec4 iC;in vec4 iD;uniform mat4 viewMatrix,projectionMatrix;uniform vec2 uRes;uniform float uW,uT;${H_GLSL}out vec4 vC;out vec2 vQ;out float vL,vS,vZ,vR;flat out vec4 vI;
